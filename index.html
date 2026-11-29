@@ -6,8 +6,8 @@
 <title>idiomaster</title>
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#FBF6E9;--surface:#FFFFFF;--ink:#2F2A3B;--sub:#7A7388;--yellow:#FBE59A;--sage:#CFE0CC;--lav:#DCD3F2;--lav-d:#6C5BA8;--line:#EDE6D3;--err:#B3402F}
-@media (prefers-color-scheme:dark){:root{--bg:#1F1C28;--surface:#2A2636;--ink:#F1EDF7;--sub:#A9A2BA;--yellow:#6B5E22;--sage:#35503A;--lav:#473E6B;--lav-d:#CBBEFF;--line:#3A3548;--err:#FF9C8A}}
+:root{--bg:#FBF6E9;--surface:#FFFFFF;--ink:#2F2A3B;--sub:#7A7388;--yellow:#FBE59A;--sage:#CFE0CC;--sage-d:#4F7A52;--lav:#DCD3F2;--lav-d:#6C5BA8;--line:#EDE6D3;--err:#B3402F;--badbg:#F7D4CC}
+@media (prefers-color-scheme:dark){:root{--bg:#1F1C28;--surface:#2A2636;--ink:#F1EDF7;--sub:#A9A2BA;--yellow:#6B5E22;--sage:#35503A;--sage-d:#9CC89E;--lav:#473E6B;--lav-d:#CBBEFF;--line:#3A3548;--err:#FF9C8A;--badbg:#6B3328}}
 *{box-sizing:border-box}
 html,body{height:100%;margin:0}
 body{background:var(--bg);color:var(--ink);font-family:"Gowun Dodum","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;font-size:16px;line-height:1.55;display:flex;justify-content:center;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -17,15 +17,20 @@ header{padding:14px 18px;display:flex;align-items:center;gap:12px;border-bottom:
 header b{font-size:18px;flex:1}
 .link{border:0;background:none;color:var(--lav-d);font:inherit;cursor:pointer;padding:6px}
 main{flex:1;overflow-y:auto;padding:16px}
-h1{font-size:28px;margin:30px 0 4px}p.sub{color:var(--sub);margin:0 0 22px}
+h1{font-size:28px;margin:30px 0 4px}h2{font-size:20px;margin:6px 0 8px}p.sub{color:var(--sub);margin:0 0 16px}
 label{display:block;font-size:14px;color:var(--sub);margin:12px 0 4px}
 input,select{width:100%;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:14px;padding:12px 14px;font:inherit}
-.btn{width:100%;border:0;background:var(--lav);color:var(--ink);padding:13px;border-radius:16px;font:inherit;margin-top:18px;cursor:pointer}
+.btn{width:100%;border:0;background:var(--lav);color:var(--ink);padding:13px;border-radius:16px;font:inherit;margin-top:14px;cursor:pointer}
+.btn.alt{background:var(--surface);border:1px solid var(--line)}
 .btn:disabled{opacity:.6}
 .err{color:var(--err);min-height:1.5em;margin-top:10px;font-size:14px}
 .person{display:flex;align-items:center;gap:12px;width:100%;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:18px;padding:12px 14px;margin-bottom:10px;font:inherit;cursor:pointer;text-align:left}
-.av{width:42px;height:42px;border-radius:50%;background:var(--lav);display:grid;place-items:center;font-size:18px}
 .person small{display:block;color:var(--sub)}
+.av{width:42px;height:42px;border-radius:50%;background:var(--lav);display:grid;place-items:center;font-size:18px}
+.gcard{display:block;width:100%;text-align:left;border:0;border-radius:22px;padding:18px;margin-bottom:12px;font:inherit;color:var(--ink);cursor:pointer}
+.gcard b{font-size:18px;display:block}.gcard span{color:var(--sub);font-size:14px}
+.gcard:nth-of-type(1){background:var(--yellow)}.gcard:nth-of-type(2){background:var(--sage)}.gcard:nth-of-type(3){background:var(--lav)}
+.gcard.soon{background:var(--surface);border:1px dashed var(--line);cursor:default}
 .msg{max-width:82%;margin:0 0 12px;padding:10px 14px;border-radius:20px;word-break:break-word}
 .msg.in{background:var(--surface);border:1px solid var(--line);border-bottom-left-radius:6px}
 .msg.out{background:var(--yellow);margin-left:auto;border-bottom-right-radius:6px}
@@ -33,6 +38,19 @@ input,select{width:100%;border:1px solid var(--line);background:var(--surface);c
 .compose{display:flex;gap:8px;padding:10px 14px;border-top:1px solid var(--line)}
 .compose input{border-radius:999px}.compose .btn{width:auto;margin:0;padding:0 18px;border-radius:999px;background:var(--sage)}
 .empty{color:var(--sub);text-align:center;margin-top:40px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{display:block;width:100%;border:2px solid var(--line);background:var(--surface);color:var(--ink);border-radius:16px;padding:14px 8px;margin-bottom:10px;font:inherit;cursor:pointer;text-align:center}
+.tile.wide{text-align:left;padding:14px 16px}
+.tile.sel{border-color:var(--lav-d);background:var(--lav)}
+.tile.ok{border-color:var(--sage-d);background:var(--sage);opacity:.85}
+.tile.bad{border-color:var(--err);background:var(--badbg)}
+.q{font-size:24px;margin:18px 0 6px}
+.bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--sage-d)}
+.slot{min-height:58px;border:2px dashed var(--line);border-radius:16px;padding:8px;display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pool{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+.chip{border:0;background:var(--lav);color:var(--ink);padding:10px 14px;border-radius:999px;font:inherit;cursor:pointer}
+.fb{min-height:1.6em;margin-top:8px;font-size:15px}
+.result{text-align:center;margin-top:50px}.result h2{font-size:28px}
 button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--lav-d);outline-offset:2px}
 </style>
 </head>
@@ -56,8 +74,25 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
     </main>
   </section>
 
+  <section class="screen" id="s-home">
+    <header><b id="hello"></b><button class="link" id="go-chat">대화</button><button class="link" id="out1">로그아웃</button></header>
+    <main>
+      <h2>오늘의 학습 게임</h2>
+      <p class="sub">게임으로 단어와 문장을 익혀 보세요</p>
+      <button class="gcard" data-g="match"><b>단어 짝 맞추기</b><span>같은 뜻의 단어를 연결해요</span></button>
+      <button class="gcard" data-g="fill"><b>빈칸 채우기</b><span>문장에 알맞은 표현을 골라요</span></button>
+      <button class="gcard" data-g="order"><b>문장 순서 배열</b><span>흩어진 단어로 문장을 완성해요</span></button>
+      <div class="gcard soon"><b>2인 실시간 대결 퀴즈</b><span>파트너와 함께 푸는 대결, 곧 열려요</span></div>
+    </main>
+  </section>
+
+  <section class="screen" id="s-game">
+    <header><button class="link" id="gback" aria-label="홈으로">←</button><b id="game-title"></b></header>
+    <main id="area"></main>
+  </section>
+
   <section class="screen" id="s-people">
-    <header><b>대화 상대</b><button class="link" id="out1">로그아웃</button></header>
+    <header><button class="link" id="pback" aria-label="홈으로">←</button><b>대화 상대</b></header>
     <main><div id="people"></div></main>
   </section>
 
@@ -77,9 +112,26 @@ const $=s=>document.querySelector(s);
 const LANG={ko:"한국어",es:"Español"};
 let me=null,partner=null,signup=false,channel=null;
 
+/* ---------- 학습 데이터 (스페인어, 한국어) ---------- */
+const WORDS=[["hola","안녕"],["gracias","고마워요"],["agua","물"],["manzana","사과"],["mercado","시장"],["casa","집"],["amigo","친구"],["libro","책"],["comida","음식"],["hoy","오늘"],["rico","맛있는"],["perro","개"],["café","커피"],["escuela","학교"],["tren","기차"],["ayuda","도움"]];
+const FILL=[
+ ["Yo ___ agua.","quiero",["quieres","quiere","queremos"],"나는 물을 원해요."],
+ ["Ella ___ una manzana.","come",["como","comes","comen"],"그녀는 사과를 먹어요."],
+ ["Nosotros ___ al mercado.","vamos",["voy","va","van"],"우리는 시장에 가요."],
+ ["¿Dónde ___ el baño?","está",["estás","están","estoy"],"화장실이 어디예요?"],
+ ["Tú ___ muy amable.","eres",["soy","es","son"],"너는 정말 친절해."],
+ ["Ellos ___ coreano.","hablan",["hablo","hablas","hablamos"],"그들은 한국어를 말해요."]];
+const ORDER=[
+ ["Me gusta la comida coreana.","나는 한국 음식을 좋아해요."],
+ ["¿Cómo te llamas?","이름이 뭐예요?"],
+ ["Quiero ir al mercado hoy.","오늘 시장에 가고 싶어요."],
+ ["Ella come una manzana.","그녀는 사과를 먹어요."],
+ ["Mucho gusto en conocerte.","만나서 반가워요."]];
+
 function show(id){document.querySelectorAll(".screen").forEach(s=>s.classList.toggle("on",s.id===id))}
 function el(html){const d=document.createElement("div");d.innerHTML=html;return d.firstElementChild}
 function txt(s){const d=document.createElement("div");d.textContent=s;return d.innerHTML}
+function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 
 /* ---------- 로그인 / 가입 ---------- */
 function setMode(){
@@ -116,7 +168,91 @@ async function start(user){
     if(ins.error){$("#auth-err").textContent="프로필 생성 실패: "+ins.error.message;show("s-auth");return}
     p=ins.data;
   }
-  me=p;await loadPeople();show("s-people");listen();
+  me=p;$("#hello").textContent=me.display_name+"님, 안녕하세요";
+  await loadPeople();show("s-home");listen();
+}
+
+/* ---------- 홈 / 게임 ---------- */
+const area=$("#area");
+const TITLES={match:"단어 짝 맞추기",fill:"빈칸 채우기",order:"문장 순서 배열"};
+document.querySelectorAll(".gcard[data-g]").forEach(b=>b.onclick=()=>openGame(b.dataset.g));
+$("#gback").onclick=()=>show("s-home");
+$("#go-chat").onclick=()=>show("s-people");
+$("#pback").onclick=()=>show("s-home");
+function openGame(g){$("#game-title").textContent=TITLES[g];show("s-game");({match:gMatch,fill:gFill,order:gOrder})[g]()}
+function guard(){
+  if(me.native_lang==="ko")return false;
+  area.innerHTML='<p class="empty">이 게임은 지금 한국어 사용자용 스페인어 문제만 준비되어 있어요.<br>스페인어 사용자용 한국어 문제는 곧 추가할게요.</p>';return true;
+}
+function finish(score,total,again){
+  area.innerHTML=`<div class="result"><h2>완료!</h2><p class="sub">${txt(score)}</p><button class="btn" id="again">다시 하기</button><button class="btn alt" id="home">홈으로</button></div>`;
+  $("#again").onclick=again;$("#home").onclick=()=>show("s-home");
+}
+
+/* 1) 단어 짝 맞추기 */
+function gMatch(){
+  const t=me.native_lang==="ko"?0:1,n=1-t,set=shuffle(WORDS).slice(0,5);
+  let sel=null,found=0,miss=0;
+  area.innerHTML='<p class="sub">같은 뜻끼리 짝을 지어 보세요</p><div class="grid2"><div id="L"></div><div id="R"></div></div><p class="sub" id="stat"></p>';
+  const mk=(box,idx,side)=>shuffle(set.map((w,i)=>[w[idx],i])).forEach(([label,i])=>{
+    const b=el(`<button class="tile">${txt(label)}</button>`);b.onclick=()=>pick(b,side,i);$(box).appendChild(b);
+  });
+  mk("#L",t,"L");mk("#R",n,"R");
+  function pick(b,side,i){
+    if(b.disabled)return;
+    if(sel&&sel.side!==side){
+      const a=sel.b;
+      if(sel.i===i){[a,b].forEach(x=>{x.classList.remove("sel");x.classList.add("ok");x.disabled=true});found++}
+      else{miss++;[a,b].forEach(x=>x.classList.add("bad"));setTimeout(()=>[a,b].forEach(x=>x.classList.remove("bad","sel")),450)}
+      sel=null;$("#stat").textContent=`맞춘 짝 ${found}/5 · 실수 ${miss}번`;
+      if(found===5)setTimeout(()=>finish(`실수 ${miss}번으로 모든 짝을 맞췄어요`,5,gMatch),400);
+    }else{if(sel)sel.b.classList.remove("sel");b.classList.add("sel");sel={b,side,i}}
+  }
+}
+
+/* 2) 빈칸 채우기 */
+function gFill(){
+  if(guard())return;
+  const qs=shuffle(FILL).slice(0,5);let k=0,score=0;
+  (function q(){
+    if(k===qs.length)return finish(`${qs.length}문제 중 ${score}문제 정답`,qs.length,gFill);
+    const [s,ans,wr,ko]=qs[k];
+    area.innerHTML=`<div class="bar"><i style="width:${k/qs.length*100}%"></i></div><h2 class="q">${txt(s.replace("___","＿＿＿"))}</h2><p class="sub">${txt(ko)}</p><div id="o"></div><div class="fb" id="fb"></div>`;
+    shuffle([ans,...wr]).forEach(o=>{
+      const b=el(`<button class="tile wide">${txt(o)}</button>`);
+      b.onclick=()=>{
+        const all=[...document.querySelectorAll("#o .tile")];all.forEach(x=>x.disabled=true);
+        const ok=o===ans;if(ok)score++;b.classList.add(ok?"ok":"bad");
+        if(!ok)all.find(x=>x.textContent===ans).classList.add("ok");
+        $("#fb").innerHTML=(ok?"정답이에요! ":"아쉬워요. ")+txt(s.replace("___",ans));
+        const nx=el('<button class="btn">'+(k+1===qs.length?"결과 보기":"다음")+'</button>');nx.onclick=()=>{k++;q()};$("#fb").after(nx);
+      };
+      $("#o").appendChild(b);
+    });
+  })();
+}
+
+/* 3) 문장 순서 배열 */
+function gOrder(){
+  if(guard())return;
+  const qs=shuffle(ORDER).slice(0,4);let k=0,score=0;
+  (function q(){
+    if(k===qs.length)return finish(`${qs.length}문제 중 ${score}문제 정답`,qs.length,gOrder);
+    const [s,ko]=qs[k];
+    area.innerHTML=`<div class="bar"><i style="width:${k/qs.length*100}%"></i></div><h2 class="q">${txt(ko)}</h2><p class="sub">스페인어로 올바른 순서가 되도록 단어를 눌러 주세요</p><div class="slot" id="ans" aria-label="내 답"></div><div class="pool" id="pool"></div><div class="fb" id="fb"></div><button class="btn" id="chk">확인</button>`;
+    shuffle(s.split(" ")).forEach(w=>{
+      const b=el(`<button class="chip">${txt(w)}</button>`);
+      b.onclick=()=>{(b.parentElement.id==="pool"?$("#ans"):$("#pool")).appendChild(b)};
+      $("#pool").appendChild(b);
+    });
+    $("#chk").onclick=()=>{
+      const mine=[...$("#ans").children].map(b=>b.textContent).join(" "),ok=mine===s;
+      document.querySelectorAll(".chip").forEach(x=>x.disabled=true);
+      if(ok)score++;
+      $("#fb").innerHTML=ok?"정답이에요!":"정답: "+txt(s);
+      const c=$("#chk");c.textContent=k+1===qs.length?"결과 보기":"다음";c.onclick=()=>{k++;q()};
+    };
+  })();
 }
 
 /* ---------- 대화 상대 목록 ---------- */
@@ -137,7 +273,7 @@ function bubble(m){
   const sub=mine?m.translated_text:(m.translated_text?m.original_text:null);
   return el(`<div class="msg ${mine?"out":"in"}">${txt(main)}${sub?`<span class="orig">${txt(sub)}</span>`:""}</div>`);
 }
-function add(m){const box=$("#msgs");const b=bubble(m);box.appendChild(b);box.scrollTop=box.scrollHeight}
+function add(m){const box=$("#msgs");box.appendChild(bubble(m));box.scrollTop=box.scrollHeight}
 async function openChat(u){
   partner=u;$("#chat-title").textContent=u.display_name;$("#msgs").innerHTML="";show("s-chat");
   const {data}=await db.from("messages").select("*")
@@ -156,14 +292,12 @@ async function send(){
 }
 $("#send").onclick=send;
 $("#inp").addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.isComposing)send()});
-
 function listen(){
   if(channel)db.removeChannel(channel);
   channel=db.channel("incoming").on("postgres_changes",{event:"INSERT",schema:"public",table:"messages",filter:`receiver_id=eq.${me.id}`},
     payload=>{if(partner&&payload.new.sender_id===partner.id){$("#none")?.remove();add(payload.new)}}).subscribe();
 }
 
-/* ---------- 시작 ---------- */
 setMode();
 db.auth.getSession().then(({data})=>{if(data.session)start(data.session.user)});
 </script>
