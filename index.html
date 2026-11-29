@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>idiomaster</title>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FBF6E9;--surface:#FFFFFF;--ink:#2F2A3B;--sub:#7A7388;--yellow:#FBE59A;--sage:#CFE0CC;--lav:#DCD3F2;--lav-d:#6C5BA8;--line:#EDE6D3;--err:#B3402F}
+@media (prefers-color-scheme:dark){:root{--bg:#1F1C28;--surface:#2A2636;--ink:#F1EDF7;--sub:#A9A2BA;--yellow:#6B5E22;--sage:#35503A;--lav:#473E6B;--lav-d:#CBBEFF;--line:#3A3548;--err:#FF9C8A}}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:"Gowun Dodum","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;font-size:16px;line-height:1.55;display:flex;justify-content:center;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.app{width:100%;max-width:430px;height:100%;display:flex;flex-direction:column}
+.screen{display:none;flex-direction:column;height:100%}.screen.on{display:flex}
+header{padding:14px 18px;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line)}
+header b{font-size:18px;flex:1}
+.link{border:0;background:none;color:var(--lav-d);font:inherit;cursor:pointer;padding:6px}
+main{flex:1;overflow-y:auto;padding:16px}
+h1{font-size:28px;margin:30px 0 4px}p.sub{color:var(--sub);margin:0 0 22px}
+label{display:block;font-size:14px;color:var(--sub);margin:12px 0 4px}
+input,select{width:100%;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:14px;padding:12px 14px;font:inherit}
+.btn{width:100%;border:0;background:var(--lav);color:var(--ink);padding:13px;border-radius:16px;font:inherit;margin-top:18px;cursor:pointer}
+.btn:disabled{opacity:.6}
+.err{color:var(--err);min-height:1.5em;margin-top:10px;font-size:14px}
+.person{display:flex;align-items:center;gap:12px;width:100%;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:18px;padding:12px 14px;margin-bottom:10px;font:inherit;cursor:pointer;text-align:left}
+.av{width:42px;height:42px;border-radius:50%;background:var(--lav);display:grid;place-items:center;font-size:18px}
+.person small{display:block;color:var(--sub)}
+.msg{max-width:82%;margin:0 0 12px;padding:10px 14px;border-radius:20px;word-break:break-word}
+.msg.in{background:var(--surface);border:1px solid var(--line);border-bottom-left-radius:6px}
+.msg.out{background:var(--yellow);margin-left:auto;border-bottom-right-radius:6px}
+.msg .orig{display:block;font-size:13px;color:var(--sub);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line)}
+.compose{display:flex;gap:8px;padding:10px 14px;border-top:1px solid var(--line)}
+.compose input{border-radius:999px}.compose .btn{width:auto;margin:0;padding:0 18px;border-radius:999px;background:var(--sage)}
+.empty{color:var(--sub);text-align:center;margin-top:40px}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--lav-d);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="app">
+
+  <section class="screen on" id="s-auth">
+    <main>
+      <h1>idiomaster</h1>
+      <p class="sub">대화로 이해하고, 배움으로 연결되다</p>
+      <div id="signup-only">
+        <label for="name">이름</label><input id="name" autocomplete="nickname">
+        <label for="lang">내 모국어</label>
+        <select id="lang"><option value="ko">한국어</option><option value="es">Español</option></select>
+      </div>
+      <label for="email">이메일</label><input id="email" type="email" autocomplete="email">
+      <label for="pw">비밀번호 (6자 이상)</label><input id="pw" type="password" autocomplete="current-password">
+      <button class="btn" id="go">로그인</button>
+      <div class="err" id="auth-err" role="alert"></div>
+      <button class="link" id="toggle">처음이세요? 가입하기</button>
+    </main>
+  </section>
+
+  <section class="screen" id="s-people">
+    <header><b>대화 상대</b><button class="link" id="out1">로그아웃</button></header>
+    <main><div id="people"></div></main>
+  </section>
+
+  <section class="screen" id="s-chat">
+    <header><button class="link" id="back" aria-label="뒤로">←</button><b id="chat-title"></b></header>
+    <main id="msgs"></main>
+    <div class="compose"><input id="inp" placeholder="메시지 입력" aria-label="메시지 입력"><button class="btn" id="send">보내기</button></div>
+  </section>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.0/dist/umd/supabase.js"></script>
+<script>
+const SUPABASE_URL="https://awzlnouoikspzqywcqoo.supabase.co";
+const SUPABASE_KEY="sb_publishable_EhOnFzKFx17IqWT64gvJcg_ptwWjC3Q";
+const db=supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
+const $=s=>document.querySelector(s);
+const LANG={ko:"한국어",es:"Español"};
+let me=null,partner=null,signup=false,channel=null;
+
+function show(id){document.querySelectorAll(".screen").forEach(s=>s.classList.toggle("on",s.id===id))}
+function el(html){const d=document.createElement("div");d.innerHTML=html;return d.firstElementChild}
+function txt(s){const d=document.createElement("div");d.textContent=s;return d.innerHTML}
+
+/* ---------- 로그인 / 가입 ---------- */
+function setMode(){
+  $("#signup-only").style.display=signup?"block":"none";
+  $("#go").textContent=signup?"가입하기":"로그인";
+  $("#toggle").textContent=signup?"이미 계정이 있어요":"처음이세요? 가입하기";
+  $("#auth-err").textContent="";
+}
+$("#toggle").onclick=()=>{signup=!signup;setMode()};
+$("#go").onclick=async()=>{
+  const email=$("#email").value.trim(),password=$("#pw").value,err=$("#auth-err");
+  err.textContent="";
+  if(!email||password.length<6){err.textContent="이메일과 6자 이상의 비밀번호를 입력해 주세요.";return}
+  if(signup&&!$("#name").value.trim()){err.textContent="이름을 입력해 주세요.";return}
+  $("#go").disabled=true;
+  let r;
+  if(signup){
+    r=await db.auth.signUp({email,password,options:{data:{display_name:$("#name").value.trim(),native_lang:$("#lang").value}}});
+    if(!r.error&&!r.data.session){err.textContent="가입 확인 메일을 보냈어요. 메일의 링크를 누른 뒤 로그인해 주세요.";$("#go").disabled=false;return}
+  }else{
+    r=await db.auth.signInWithPassword({email,password});
+  }
+  $("#go").disabled=false;
+  if(r.error){err.textContent="실패: "+r.error.message;return}
+  await start(r.data.session.user);
+};
+$("#out1").onclick=async()=>{await db.auth.signOut();location.reload()};
+
+async function start(user){
+  let {data:p}=await db.from("profiles").select("*").eq("id",user.id).maybeSingle();
+  if(!p){
+    const m=user.user_metadata||{};
+    const ins=await db.from("profiles").insert({id:user.id,display_name:m.display_name||user.email.split("@")[0],native_lang:m.native_lang||"ko"}).select().single();
+    if(ins.error){$("#auth-err").textContent="프로필 생성 실패: "+ins.error.message;show("s-auth");return}
+    p=ins.data;
+  }
+  me=p;await loadPeople();show("s-people");listen();
+}
+
+/* ---------- 대화 상대 목록 ---------- */
+async function loadPeople(){
+  const {data,error}=await db.from("profiles").select("*").neq("id",me.id).order("created_at");
+  const box=$("#people");box.innerHTML="";
+  if(error||!data.length){box.innerHTML='<p class="empty">아직 대화 상대가 없어요.<br>친구에게 이 주소를 보내 가입하도록 해 주세요.</p>';return}
+  data.forEach(u=>{
+    const b=el(`<button class="person"><span class="av">${txt(u.display_name.slice(0,1))}</span><span>${txt(u.display_name)}<small>모국어: ${LANG[u.native_lang]||u.native_lang}</small></span></button>`);
+    b.onclick=()=>openChat(u);box.appendChild(b);
+  });
+}
+
+/* ---------- 채팅 ---------- */
+function bubble(m){
+  const mine=m.sender_id===me.id;
+  const main=mine?m.original_text:(m.translated_text||m.original_text);
+  const sub=mine?m.translated_text:(m.translated_text?m.original_text:null);
+  return el(`<div class="msg ${mine?"out":"in"}">${txt(main)}${sub?`<span class="orig">${txt(sub)}</span>`:""}</div>`);
+}
+function add(m){const box=$("#msgs");const b=bubble(m);box.appendChild(b);box.scrollTop=box.scrollHeight}
+async function openChat(u){
+  partner=u;$("#chat-title").textContent=u.display_name;$("#msgs").innerHTML="";show("s-chat");
+  const {data}=await db.from("messages").select("*")
+    .or(`and(sender_id.eq.${me.id},receiver_id.eq.${u.id}),and(sender_id.eq.${u.id},receiver_id.eq.${me.id})`)
+    .order("created_at");
+  (data||[]).forEach(add);
+  if(!(data||[]).length)$("#msgs").innerHTML='<p class="empty" id="none">첫 메시지를 보내 보세요.</p>';
+}
+$("#back").onclick=()=>{partner=null;show("s-people")};
+async function send(){
+  const v=$("#inp").value.trim();if(!v||!partner)return;
+  $("#inp").value="";
+  const {data,error}=await db.from("messages").insert({sender_id:me.id,receiver_id:partner.id,original_text:v,source_lang:me.native_lang}).select().single();
+  if(error){alert("보내기 실패: "+error.message);return}
+  $("#none")?.remove();add(data);
+}
+$("#send").onclick=send;
+$("#inp").addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.isComposing)send()});
+
+function listen(){
+  if(channel)db.removeChannel(channel);
+  channel=db.channel("incoming").on("postgres_changes",{event:"INSERT",schema:"public",table:"messages",filter:`receiver_id=eq.${me.id}`},
+    payload=>{if(partner&&payload.new.sender_id===partner.id){$("#none")?.remove();add(payload.new)}}).subscribe();
+}
+
+/* ---------- 시작 ---------- */
+setMode();
+db.auth.getSession().then(({data})=>{if(data.session)start(data.session.user)});
+</script>
+</body>
+</html>
