@@ -1,4 +1,3 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -30,7 +29,7 @@ input,select{width:100%;border:1px solid var(--line);background:var(--surface);c
 .av{width:42px;height:42px;border-radius:50%;background:var(--lav);display:grid;place-items:center;font-size:18px}
 .gcard{display:block;width:100%;text-align:left;border:0;border-radius:22px;padding:18px;margin-bottom:12px;font:inherit;color:var(--ink);cursor:pointer}
 .gcard b{font-size:18px;display:block}.gcard span{color:var(--sub);font-size:14px}
-.gcard[data-g=match],.gcard[data-g=listen]{background:var(--yellow)}.gcard[data-g=fill],.gcard[data-g=review]{background:var(--sage)}.gcard[data-g=order]{background:var(--lav)}
+.gcard[data-g=match],.gcard[data-g=listen]{background:var(--yellow)}.gcard[data-g=fill],.gcard[data-g=review]{background:var(--sage)}.gcard[data-g=situation]{background:var(--lav)}.gcard[data-g=order]{background:var(--lav)}
 .gcard[data-g=duel]{background:var(--surface);border:1px solid var(--line)}
 .stats{display:flex;justify-content:space-between;font-size:15px;margin:2px 0 6px}
 .goal small{color:var(--sub)}.goal{margin-bottom:14px}
@@ -40,6 +39,7 @@ input,select{width:100%;border:1px solid var(--line);background:var(--surface);c
 .lv{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
 .lvb{border:2px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 14px;font:inherit;cursor:pointer}
 .lvb.on{background:var(--lav-d);border-color:var(--lav-d);color:var(--bg)}
+.lvb:disabled{opacity:.4;cursor:default}
 .lvinfo{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:12px 14px}
 .lvinfo small{color:var(--sub)}
 .vrow{display:flex;justify-content:space-between;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:8px}
@@ -81,33 +81,37 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
       <div id="signup-only">
         <label for="name">이름</label><input id="name" autocomplete="nickname">
         <label for="lang">내 모국어</label>
-        <select id="lang"><option value="ko">한국어</option><option value="es">Español</option></select>
+        <select id="lang"><option value="en">English</option><option value="es">Español</option><option value="ko">한국어</option></select>
       </div>
       <label for="email">이메일</label><input id="email" type="email" autocomplete="email">
       <label for="pw">비밀번호 (6자 이상)</label><input id="pw" type="password" autocomplete="current-password">
       <button class="btn" id="go">로그인</button>
       <div class="err" id="auth-err" role="alert"></div>
       <button class="link" id="toggle">처음이세요? 가입하기</button>
+      <label for="glang">체험 모드 · 내 모국어</label>
+      <select id="glang"><option value="en">English (한국어 배우기)</option><option value="es">Español (한국어 배우기)</option><option value="ko">한국어 (스페인어 배우기)</option></select>
       <button class="btn alt" id="guest">가입 없이 먼저 체험하기</button>
     </main>
   </section>
 
   <section class="screen" id="s-home">
-    <header><b id="hello"></b><button class="link" id="go-chat">대화</button><button class="link" id="out1">로그아웃</button></header>
+    <header><b id="hello"></b><button class="link" id="out1">로그아웃</button></header>
     <main>
       <h2>오늘의 학습 게임</h2>
       <p class="sub">내 수준을 고르고 게임으로 익혀 보세요</p>
       <div id="stats"></div>
       <div class="hprow"><span class="hp"></span><button class="link" id="inv-home">친구 초대하고 하트 +2</button></div>
       <div class="lv" id="lv"></div><div class="lvinfo" id="lvinfo"></div>
-      <p class="note">나이는 공식 기준이 아니라, 원어민 아이의 말 발달에 빗댄 대략적인 비유예요.</p>
+      <p class="note" id="agenote">나이는 공식 기준이 아니라, 원어민 아이의 말 발달에 빗댄 대략적인 비유예요.</p>
       <button class="gcard" data-g="review"><b>오늘의 복습</b><span>복습할 단어가 아직 없어요</span></button>
       <button class="gcard" data-g="match"><b>단어 짝 맞추기</b><span>같은 뜻의 단어를 연결해요</span></button>
       <button class="gcard" data-g="listen"><b>듣기 퀴즈</b><span>소리를 듣고 알맞은 단어를 골라요</span></button>
+      <button class="gcard" data-g="situation"><b>상황 대화</b><span>한마디에 알맞게 대답해요</span></button>
       <button class="gcard" data-g="fill"><b>빈칸 채우기</b><span>문장에 알맞은 표현을 골라요</span></button>
       <button class="gcard" data-g="order"><b>문장 순서 배열</b><span>흩어진 단어로 문장을 완성해요</span></button>
       <button class="gcard" data-g="duel"><b>대결 퀴즈</b><span>봇과 연습하거나, 친구와 실시간으로 겨뤄요</span></button>
       <button class="btn alt" id="go-vocab">내 단어장</button>
+      <button class="btn alt" id="go-chat">친구와 메시지 (번역 대화)</button>
     </main>
   </section>
 
@@ -139,7 +143,7 @@ const SUPABASE_URL="https://awzlnouoikspzqywcqoo.supabase.co";
 const SUPABASE_KEY="sb_publishable_EhOnFzKFx17IqWT64gvJcg_ptwWjC3Q";
 const db=supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
 const $=s=>document.querySelector(s);
-const LANG={ko:"한국어",es:"Español"};
+const LANG={ko:"한국어",es:"Español",en:"English"};
 let me=null,partner=null,signup=false,channel=null,GUEST=false;
 
 /* ---------- 진행 데이터 (XP · 연속 출석 · 간격 반복) — 이 기기의 localStorage에 저장 ---------- */
@@ -227,6 +231,33 @@ const ORDERX={
  C1:[["Conviene matizar esa afirmación antes de publicarla.","그 주장은 발표하기 전에 세밀히 다듬는 게 좋아요."],["Su silencio no hizo más que agravar la situación.","그의 침묵은 상황을 악화시켰을 뿐이에요."]],
  C2:[["Nadie supo explicar la razón de su repentina marcha.","아무도 그가 갑자기 떠난 이유를 설명하지 못했어요."],["Aquel recuerdo, lejano pero nítido, seguía persiguiéndola.","멀지만 선명한 그 기억은 계속 그녀를 따라다녔어요."]]};
 Object.keys(WORDSX).forEach(k=>{WORDS[k].push(...WORDSX[k]);FILL[k].push(...FILLX[k]);ORDER[k].push(...ORDERX[k])});
+/* ---------- 한국어 학습 트랙 (영어/스페인어 사용자) · TOPIK 급수별 JSON ---------- */
+const KLEVELS=[["T1","TOPIK 1급","한글과 인사, 숫자, 가족, 음식처럼 가장 기본적인 말",true],["T2","TOPIK 2급","준비 중",false],["T3","TOPIK 3급","준비 중",false],["T4","TOPIK 4급","준비 중",false],["T5","TOPIK 5급","준비 중",false],["T6","TOPIK 6급","준비 중",false]];
+const KFILES={T1:"data/topik1.json"},KLOADED={},ROMAN={};
+const isKo=()=>!!me&&me.native_lang!=="ko";            /* 한국어를 배우는 사용자인지 */
+const lvName=()=>isKo()?LV.slice(1)+"급":LV;
+const EASY=()=>LV==="A1"||LV==="T1"||LV==="T2";         /* 쉬운 수준은 모국어 힌트를 바로 보여줌 */
+const rm=w=>ROMAN[w]?` [${ROMAN[w]}]`:"";
+async function loadLevelData(lv){
+  const L=me.native_lang==="es"?"es":"en";
+  if(!KFILES[lv])return false;
+  if(KLOADED[lv+L])return true;
+  try{
+    const r=await fetch(KFILES[lv]);if(!r.ok)return false;
+    const d=await r.json();
+    WORDS[lv]=Object.values(d.words).flat().map(w=>{ROMAN[w[0]]=w[1];return[L==="es"?w[3]:w[2],w[0]]});
+    FILL[lv]=(d.fill||[]).map(f=>[f[0],f[1],f[2],L==="es"?f[4]:f[3]]);
+    ORDER[lv]=(d.order||[]).map(o=>[o[0],L==="es"?o[2]:o[1],o[3]||[]]);
+    SIT[lv]=(d.situation||[]).map(x=>[x[0],x[1],x[2],L==="es"?x[4]:x[3]]);
+    KLOADED[lv+L]=true;return true;
+  }catch(e){return false}
+}
+async function setTrack(){
+  let s=null;try{s=localStorage.getItem(isKo()?"klv":"lv")}catch(e){}
+  LV=isKo()?(KLEVELS.some(l=>l[0]===s&&l[3])?s:"T1"):(s&&LEVELS.some(l=>l[0]===s)?s:"A1");
+  if(isKo())await loadLevelData(LV);
+  renderLevels();
+}
 const SEEN={};
 function drawN(list,key,n){const s=SEEN[key]||(SEEN[key]=[]);let f=list.filter(x=>!s.includes(x));if(f.length<n){s.length=0;f=list}const o=shuffle(f).slice(0,n);s.push(...o);return o}
 
@@ -261,11 +292,11 @@ $("#go").onclick=async()=>{
   await start(r.data.session.user);
 };
 $("#out1").onclick=async()=>{if(!GUEST)await db.auth.signOut();location.reload()};
-$("#guest").onclick=()=>{
-  GUEST=true;me={id:null,display_name:"손님",native_lang:"ko",guest:true};
+$("#guest").onclick=async()=>{
+  GUEST=true;me={id:null,display_name:"손님",native_lang:$("#glang").value,guest:true};
   $("#hello").textContent="체험 중이에요";$("#out1").textContent="가입/로그인";
   $("#go-chat").style.display="none";$("#inv-home").style.display="none";
-  initLocal();loadVoc();show("s-home");
+  initLocal();await loadVoc();await setTrack();show("s-home");
 };
 
 async function start(user){
@@ -277,25 +308,26 @@ async function start(user){
     p=ins.data;
     try{const r=localStorage.getItem("ref");if(r){await db.rpc("redeem_invite",{code:r});localStorage.removeItem("ref")}}catch(e){}
   }
-  me=p;initLocal();$("#hello").textContent=me.display_name+"님, 안녕하세요";await loadHearts();await loadVoc();
+  me=p;initLocal();$("#hello").textContent=me.display_name+"님, 안녕하세요";await loadHearts();await loadVoc();await setTrack();
   await loadPeople();show("s-home");listen();
 }
 
 /* ---------- 홈 / 게임 ---------- */
 const area=$("#area");
-const TITLES={match:"단어 짝 맞추기",fill:"빈칸 채우기",order:"문장 순서 배열",duel:"대결 퀴즈",listen:"듣기 퀴즈",review:"오늘의 복습"};
+const TITLES={match:"단어 짝 맞추기",fill:"빈칸 채우기",order:"문장 순서 배열",duel:"대결 퀴즈",listen:"듣기 퀴즈",review:"오늘의 복습",situation:"상황 대화"};
 document.querySelectorAll(".gcard[data-g]").forEach(b=>b.onclick=()=>openGame(b.dataset.g));
 $("#gback").onclick=()=>{leaveDuel();show("s-home")};
 $("#go-chat").onclick=()=>show("s-people");
 $("#pback").onclick=()=>show("s-home");
 async function openGame(g){
-  leaveDuel();$("#game-title").textContent=TITLES[g]+" · "+LV;area.innerHTML="";show("s-game");
+  leaveDuel();$("#game-title").textContent=TITLES[g]+" · "+lvName();area.innerHTML="";show("s-game");
+  if(isKo()&&!WORDS[LV]&&!(await loadLevelData(LV))){area.innerHTML='<p class="empty">학습 데이터를 불러오지 못했어요.<br>인터넷 연결을 확인하고 다시 시도해 주세요.</p>';return}
   if(g!=="duel"){await loadHearts();if(HP.hearts<=0)return noHearts()}
-  ({match:gMatch,fill:gFill,order:gOrder,duel:gDuel,listen:gListen,review:gReview})[g]();
+  ({match:gMatch,fill:gFill,order:gOrder,duel:gDuel,listen:gListen,review:gReview,situation:gSituation})[g]();
 }
-function guard(){
-  if(me.native_lang==="ko")return false;
-  area.innerHTML='<p class="empty">이 게임은 지금 한국어 사용자용 스페인어 문제만 준비되어 있어요.<br>스페인어 사용자용 한국어 문제는 곧 추가할게요.</p>';return true;
+function guard(tbl){
+  if((tbl||FILL)[LV])return false;
+  area.innerHTML='<p class="empty">이 수준의 문제는 아직 준비 중이에요.<br>다른 게임을 먼저 해 보세요.</p>';return true;
 }
 function finish(score,total,again){
   area.innerHTML=`<div class="result"><h2>완료!</h2><p class="sub">${txt(score)}</p><button class="btn" id="again">다시 하기</button><button class="btn alt" id="home">홈으로</button>${guestNote()}</div>`;
@@ -308,7 +340,7 @@ function gMatch(){
   let sel=null,found=0,miss=0;
   area.innerHTML='<p class="sub">같은 뜻끼리 짝을 지어 보세요</p><div class="grid2"><div id="L"></div><div id="R"></div></div><p class="sub" id="stat"></p>';
   const mk=(box,idx,side)=>shuffle(set.map((w,i)=>[w[idx],i])).forEach(([label,i])=>{
-    const b=el(`<button class="tile">${txt(label)}</button>`);b.onclick=()=>pick(b,side,i);$(box).appendChild(b);
+    const b=el(`<button class="tile">${txt(label)}${ROMAN[label]?`<br><small>${txt(ROMAN[label])}</small>`:""}</button>`);b.onclick=()=>pick(b,side,i);$(box).appendChild(b);
   });
   mk("#L",t,"L");mk("#R",n,"R");
   function pick(b,side,i){
@@ -331,7 +363,7 @@ function gFill(){
   (function q(){
     if(k===qs.length)return finish(`${qs.length}문제 중 ${score}문제 정답`,qs.length,gFill);
     const [s,ans,wr,ko]=qs[k];
-    area.innerHTML=`<div class="bar"><i style="width:${k/qs.length*100}%"></i></div><h2 class="q">${txt(s.replace("___","＿＿＿"))}</h2>${LV==="A1"?`<p class="sub">${txt(ko)}</p>`:`<button class="link" id="hint">한국어 힌트 보기</button><p class="sub" id="hintp" hidden>${txt(ko)}</p>`}<div id="o"></div><div class="fb" id="fb"></div>`;
+    area.innerHTML=`<div class="bar"><i style="width:${k/qs.length*100}%"></i></div><h2 class="q">${txt(s.replace("___","＿＿＿"))}</h2>${EASY()?`<p class="sub">${txt(ko)}</p>`:`<button class="link" id="hint">한국어 힌트 보기</button><p class="sub" id="hintp" hidden>${txt(ko)}</p>`}<div id="o"></div><div class="fb" id="fb"></div>`;
     if($("#hint"))$("#hint").onclick=()=>{$("#hintp").hidden=false;$("#hint").hidden=true};
     shuffle([ans,...wr]).forEach(o=>{
       const b=el(`<button class="tile wide">${txt(o)}</button>`);
@@ -349,24 +381,55 @@ function gFill(){
 
 /* 3) 문장 순서 배열 */
 function gOrder(){
-  if(guard())return;
+  if(guard(ORDER))return;
   const qs=drawN(ORDER[LV],"o"+LV,4);let k=0,score=0;
   (function q(){
     if(k===qs.length)return finish(`${qs.length}문제 중 ${score}문제 정답`,qs.length,gOrder);
-    const [s,ko]=qs[k];
-    area.innerHTML=`<div class="bar"><i style="width:${k/qs.length*100}%"></i></div><h2 class="q">${txt(ko)}</h2><p class="sub">문장 첫 단어는 대문자로 시작해요. 단어를 눌러 순서를 맞춰 보세요</p><div class="slot" id="ans" aria-label="내 답"></div><div class="pool" id="pool"></div><div class="fb" id="fb"></div><button class="btn" id="chk">확인</button>`;
+    const [s,ko,alts]=qs[k];
+    area.innerHTML=`<div class="bar"><i style="width:${k/qs.length*100}%"></i></div><h2 class="q">${txt(ko)}</h2><p class="sub">${isKo()?"":"문장 첫 단어는 대문자로 시작해요. "}단어를 눌러 순서를 맞춰 보세요</p><div class="slot" id="ans" aria-label="내 답"></div><div class="pool" id="pool"></div><div class="fb" id="fb"></div><button class="btn" id="chk">확인</button>`;
     shuffle(s.split(" ")).forEach(w=>{
       const b=el(`<button class="chip">${txt(w)}</button>`);
       b.onclick=()=>{(b.parentElement.id==="pool"?$("#ans"):$("#pool")).appendChild(b)};
       $("#pool").appendChild(b);
     });
     $("#chk").onclick=()=>{
-      const mine=[...$("#ans").children].map(b=>b.textContent).join(" "),ok=mine===s;
+      const mine=[...$("#ans").children].map(b=>b.textContent).join(" "),ok=mine===s||(alts||[]).includes(mine);
       document.querySelectorAll(".chip").forEach(x=>x.disabled=true);
       if(ok){score++;addXp(15)}else spend();
       $("#fb").innerHTML=(ok?"정답이에요!":"정답: "+txt(s))+' <button class="link" id="spk">🔊 듣기</button>';$("#spk").onclick=()=>speak(s,TL());
       const c=$("#chk");c.textContent=k+1===qs.length?"결과 보기":"다음";c.onclick=()=>{if(HP.hearts<=0)return noHearts();k++;q()};
     };
+  })();
+}
+
+/* 상황 대화 — 스페인어 한마디를 듣고 알맞은 대답을 고르는 게임 [말, 정답, 오답들, 한국어 뜻] */
+const SIT={
+ A1:[["¡Hola! ¿Cómo estás?","Bien, gracias.",["Me llamo Ana.","Tengo un gato.","Es mi casa."],"안녕! 어떻게 지내?"],["¿Cómo te llamas?","Me llamo Luis.",["Muy bien, gracias.","Es una mesa.","Vivo en Seúl."],"이름이 뭐예요?"],["¿Quieres agua?","Sí, por favor.",["Me llamo Rosa.","Es un libro.","Tengo un perro grande."],"물 마실래요?"]],
+ A2:[["¿Dónde vives?","Vivo cerca del mercado.",["Tengo veinte años.","Me gusta el pan.","Voy mañana."],"어디에 살아요?"],["¿Cuánto cuestan estos zapatos?","Cuestan treinta euros.",["Hoy hace mucho sol.","Vivo con mi madre.","Mi cumpleaños es en mayo."],"이 신발은 얼마예요?"],["¿Qué tiempo hace hoy?","Hace frío y llueve.",["Me llamo Carlos.","Es mi hermano mayor.","Voy en tren a la escuela."],"오늘 날씨 어때요?"]],
+ B1:[["¿Qué hiciste el fin de semana?","Fui a la playa con mis amigos.",["Me gusta mucho el café.","Mi hermana vive en Madrid.","Es muy caro para mí."],"주말에 뭐 했어요?"],["¿Podrías ayudarme con la tarea?","Claro, con mucho gusto.",["No, ayer llovió mucho.","Sí, es mi cumpleaños.","El tren sale a las ocho."],"숙제 좀 도와줄 수 있어요?"],["¿Desde cuándo estudias español?","Llevo dos años estudiándolo.",["Me mudé a una ciudad grande.","Tengo mucha hambre.","Es muy caro para mí."],"스페인어는 언제부터 공부했어요?"]],
+ B2:[["Me temo que no podré asistir a la reunión.","No se preocupe, la reprogramaremos.",["Qué suerte, es mi fiesta favorita.","Sí, el perro está en casa.","Perfecto, hoy compro pan."],"회의에 참석하지 못할 것 같아요."],["¿Qué opinas de la nueva propuesta?","Creo que tiene ventajas, pero hay riesgos.",["Ayer fui al mercado.","Me llamo Pablo.","Está a dos calles de aquí."],"새 제안에 대해 어떻게 생각해요?"],["¿Cómo piensas alcanzar tus objetivos este año?","Voy a mantener la constancia y evaluar mi progreso.",["Ayer alcancé el tren por poco.","Los zapatos son baratos.","Mi madre cocina muy bien."],"올해 목표를 어떻게 달성할 거예요?"]],
+ C1:[["A tenor de los resultados, ¿deberíamos replantear la estrategia?","Sin duda, convendría revisarla cuanto antes.",["Sí, el tren llega mañana.","No me gusta el postre.","Tengo hambre desde ayer."],"결과를 보면 전략을 다시 짜야 할까요?"],["No te lo tomes a mal, pero esa idea no me convence.","Tranquilo, agradezco tu franqueza.",["Gracias, ¡feliz cumpleaños!","Vale, compraré más leche.","Estoy de acuerdo, hace calor."],"기분 나쁘게 듣지 마, 그 아이디어는 와닿지 않아."],["¿Crees que el acuerdo mermará nuestra ventaja?","No necesariamente, pero conviene matizar las cláusulas.",["Me gusta pasear junto al río.","Hoy es martes, ¿verdad?","Mi vecino tiene un gato."],"그 합의가 우리 우위를 줄일까요?"]],
+ C2:[["Dicen que a quien madruga Dios le ayuda.","Eso dicen, pero yo rindo más por la noche.",["Sí, mañana compro el billete de tren.","Me temo que no tengo hermanos.","Ese refrán lo escribí con tinta roja."],"일찍 일어나는 사람을 하늘이 돕는다고들 하죠."],["No hay mal que por bien no venga.","Cierto, a veces los tropiezos nos enseñan más.",["Qué rico, quiero más pan.","No, la ventana está cerrada.","Mi vecino tiene un gato."],"전화위복이라고들 하죠."],["Aquel silencio resultaba casi insondable.","Sí, parecía esconder algo inefable.",["Sí, compré pan y leche.","No, el mercado cierra hoy.","Mi vecino tiene un gato."],"그 침묵은 거의 헤아릴 수 없을 정도였어요."]]};
+function gSituation(){
+  if(guard(SIT))return;
+  const qs=drawN(SIT[LV],"s"+LV,3);let k=0,score=0;
+  (function q(){
+    if(k===qs.length)return finish(`${qs.length}문제 중 ${score}문제 정답`,qs.length,gSituation);
+    const [p,ans,wr,ko]=qs[k];
+    area.innerHTML=`<div class="bar"><i style="width:${k/qs.length*100}%"></i></div><h2 class="q">💬 ${txt(p)}</h2><button class="link" id="dsp">🔊 듣기</button>${EASY()?`<p class="sub">${txt(ko)}</p>`:`<button class="link" id="hint">한국어 힌트 보기</button><p class="sub" id="hintp" hidden>${txt(ko)}</p>`}<p class="sub">알맞은 대답을 골라 보세요</p><div id="o"></div><div class="fb" id="fb"></div>`;
+    $("#dsp").onclick=()=>speak(p,TL());setTimeout(()=>speak(p,TL()),250);
+    if($("#hint"))$("#hint").onclick=()=>{$("#hintp").hidden=false;$("#hint").hidden=true};
+    shuffle([ans,...wr]).forEach(o=>{
+      const b=el(`<button class="tile wide">${txt(o)}</button>`);
+      b.onclick=()=>{
+        const all=[...document.querySelectorAll("#o .tile")];all.forEach(x=>x.disabled=true);
+        const ok=o===ans;if(ok){score++;addXp(15)}else spend();
+        b.classList.add(ok?"ok":"bad");if(!ok)all.find(x=>x.textContent===ans).classList.add("ok");
+        $("#fb").innerHTML=(ok?"좋아요! ":"아쉬워요. ")+`<span class="sub">${txt(ko)}</span>`;
+        const nx=el('<button class="btn">'+(k+1===qs.length?"결과 보기":"다음")+'</button>');nx.onclick=()=>{if(HP.hearts<=0)return noHearts();k++;q()};$("#fb").after(nx);
+      };
+      $("#o").appendChild(b);
+    });
   })();
 }
 
@@ -385,7 +448,7 @@ function gListen(){
         const all=[...document.querySelectorAll("#o .tile")];all.forEach(x=>x.disabled=true);
         const ok=o===w[t];if(ok){score++;addXp(10)}else spend();srsMark(w[t],w[n],ok);
         b.classList.add(ok?"ok":"bad");if(!ok)all.find(x=>x.textContent===w[t]).classList.add("ok");
-        $("#fb").innerHTML=(ok?"정답이에요! ":"아쉬워요. ")+`<b>${txt(w[t])}</b> · ${txt(w[n])}`;
+        $("#fb").innerHTML=(ok?"정답이에요! ":"아쉬워요. ")+`<b>${txt(w[t])}</b>${txt(rm(w[t]))} · ${txt(w[n])}`;
         const nx=el('<button class="btn">'+(k+1===qs.length?"결과 보기":"다음")+'</button>');nx.onclick=()=>{if(HP.hearts<=0)return noHearts();k++;q()};$("#fb").after(nx);
       };
       $("#o").appendChild(b);
@@ -400,11 +463,11 @@ function gReview(){
     area.innerHTML='<div class="result"><h2>복습할 단어가 없어요</h2><p class="sub">게임에서 틀린 단어나 단어장에 담은 단어가<br>복습 시기에 맞춰 여기로 돌아와요.</p><button class="btn" id="gm">단어 짝 맞추기 하러 가기</button><button class="btn alt" id="home">홈으로</button></div>';
     $("#gm").onclick=()=>openGame("match");$("#home").onclick=()=>show("s-home");return;
   }
-  const n=me.native_lang==="ko"?1:0,ALL=Object.values(WORDS).flat();let k=0,score=0;
+  const n=me.native_lang==="ko"?1:0,ALL=Object.entries(WORDS).filter(([key])=>isKo()===(key[0]==="T")).flatMap(e=>e[1]);let k=0,score=0;
   (function q(){
     if(k===due.length)return finish(`${due.length}문제 중 ${score}문제 정답`,due.length,gReview);
     const it=due[k],opts=shuffle([it.m,...shuffle([...new Set(ALL.map(x=>x[n]))].filter(m=>m!==it.m)).slice(0,3)]);
-    area.innerHTML=`<div class="bar"><i style="width:${k/due.length*100}%"></i></div><h2 class="q">${txt(it.w)}</h2><p class="sub">알맞은 뜻을 골라 주세요</p><button class="link" id="dsp">🔊 듣기</button><div id="o"></div><div class="fb" id="fb"></div>`;
+    area.innerHTML=`<div class="bar"><i style="width:${k/due.length*100}%"></i></div><h2 class="q">${txt(it.w)}</h2><p class="sub">${txt(rm(it.w).trim())} 알맞은 뜻을 골라 주세요</p><button class="link" id="dsp">🔊 듣기</button><div id="o"></div><div class="fb" id="fb"></div>`;
     $("#dsp").onclick=()=>speak(it.w,TL());
     opts.forEach(o=>{
       const b=el(`<button class="tile wide">${txt(o)}</button>`);
@@ -442,7 +505,7 @@ function matchDone(set,miss,t,n){
   area.innerHTML=`<div class="result" style="margin-top:20px"><h2>완료!</h2><p class="sub">실수 ${miss}번 · 외우고 싶은 단어는 단어장에 담아 보세요</p></div><div id="wl"></div><button class="btn" id="again">다시 하기</button><button class="btn alt" id="home">홈으로</button>${guestNote()}`;
   set.forEach(w=>{
     const saved=VOC.some(v=>v.word===w[t]);
-    const r=el(`<div class="vrow"><span><b>${txt(w[t])}</b> · ${txt(w[n])}</span><button class="link">${saved?"담김 ✓":"단어장에 담기"}</button></div>`);
+    const r=el(`<div class="vrow"><span><b>${txt(w[t])}</b>${txt(rm(w[t]))} · ${txt(w[n])}</span><button class="link">${saved?"담김 ✓":"단어장에 담기"}</button></div>`);
     const b=r.querySelector("button");b.disabled=saved;
     b.onclick=async()=>{b.disabled=true;b.textContent=(await saveWord(w[t],w[n]))?"담김 ✓":"저장 실패"};
     $("#wl").appendChild(r);
@@ -505,10 +568,16 @@ $("#inv-home").onclick=invite;
 
 /* ---------- 수준 선택 ---------- */
 function renderLevels(){
-  $("#lv").innerHTML=LEVELS.map(l=>`<button class="lvb ${l[0]===LV?"on":""}" data-l="${l[0]}">${l[0]}</button>`).join("");
-  const l=LEVELS.find(x=>x[0]===LV);
-  $("#lvinfo").innerHTML=`<b>${l[0]} · ${l[1]}</b><br>원어민 아이로 치면 <b>${l[2]}</b> 수준<br><small>${l[3]}</small>`;
-  document.querySelectorAll(".lvb").forEach(b=>b.onclick=()=>{LV=b.dataset.l;try{localStorage.setItem("lv",LV)}catch(e){}renderLevels()});
+  const ks=isKo();
+  const L=ks?KLEVELS.map(l=>({k:l[0],btn:l[0].slice(1)+"급",name:l[1],desc:l[2],ok:l[3]})):LEVELS.map(l=>({k:l[0],btn:l[0],name:l[0]+" · "+l[1],desc:l[3],age:l[2],ok:true}));
+  $("#lv").innerHTML=L.map(l=>`<button class="lvb ${l.k===LV?"on":""}" data-l="${l.k}" ${l.ok?"":"disabled"}>${l.btn}</button>`).join("");
+  const c=L.find(x=>x.k===LV)||L[0];
+  $("#lvinfo").innerHTML=`<b>${c.name}</b>`+(c.age?`<br>원어민 아이로 치면 <b>${c.age}</b> 수준`:"")+`<br><small>${c.desc}</small>`;
+  const an=$("#agenote");if(an)an.style.display=ks?"none":"";
+  document.querySelectorAll(".lvb").forEach(b=>b.onclick=async()=>{
+    if(b.disabled)return;LV=b.dataset.l;try{localStorage.setItem(ks?"klv":"lv",LV)}catch(e){}
+    if(ks)await loadLevelData(LV);renderLevels();
+  });
 }
 
 /* 4) 2인 실시간 대결 퀴즈 (Supabase Realtime) */
@@ -533,7 +602,7 @@ function duelBot(){
     }
     const w=qs[k],opts=shuffle([w[n],...shuffle(pool.filter(x=>x!==w)).slice(0,3).map(x=>x[n])]);
     $("#st").textContent=`문제 ${k+1}/${total} · 수준 ${LV}`;
-    $("#stage").innerHTML=board()+`<div class="timer"><i id="tm" style="transition:width ${secs}s linear"></i></div><h2 class="q">${txt(w[t])}</h2><p class="sub">알맞은 뜻을 골라 주세요</p><button class="link" id="dsp">🔊 듣기</button><div id="o"></div>`;
+    $("#stage").innerHTML=board()+`<div class="timer"><i id="tm" style="transition:width ${secs}s linear"></i></div><h2 class="q">${txt(w[t])}</h2><p class="sub">${txt(rm(w[t]).trim())} 알맞은 뜻을 골라 주세요</p><button class="link" id="dsp">🔊 듣기</button><div id="o"></div>`;
     $("#dsp").onclick=()=>speak(w[t],TL());
     const tm=$("#tm");setTimeout(()=>{if(tm)tm.style.width="0%"},30);
     let done=false;
@@ -590,7 +659,7 @@ function duelRoom(u){
       const w=pool[idxs[k]];
       const opts=shuffle([w[n],...shuffle(pool.filter(x=>x!==w)).slice(0,3).map(x=>x[n])]);
       $("#st").textContent=`문제 ${k+1}/${idxs.length} · 수준 ${lvl}`;
-      $("#stage").innerHTML=board()+`<h2 class="q">${txt(w[t])}</h2><p class="sub">알맞은 뜻을 골라 주세요</p><button class="link" id="dsp">🔊 듣기</button><div id="o"></div>`;$("#dsp").onclick=()=>speak(w[t],TL());
+      $("#stage").innerHTML=board()+`<h2 class="q">${txt(w[t])}</h2><p class="sub">${txt(rm(w[t]).trim())} 알맞은 뜻을 골라 주세요</p><button class="link" id="dsp">🔊 듣기</button><div id="o"></div>`;$("#dsp").onclick=()=>speak(w[t],TL());
       opts.forEach(o=>{
         const b=el(`<button class="tile wide">${txt(o)}</button>`);
         b.onclick=()=>{
@@ -660,5 +729,3 @@ db.auth.getSession().then(({data})=>{if(data.session)start(data.session.user)});
 </script>
 </body>
 </html>
-
-</body></html>
