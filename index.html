@@ -233,7 +233,7 @@ const ORDERX={
 Object.keys(WORDSX).forEach(k=>{WORDS[k].push(...WORDSX[k]);FILL[k].push(...FILLX[k]);ORDER[k].push(...ORDERX[k])});
 /* ---------- 한국어 학습 트랙 (영어/스페인어 사용자) · TOPIK 급수별 JSON ---------- */
 const KLEVELS=[["T1","TOPIK 1급","한글과 인사, 숫자, 가족, 음식처럼 가장 기본적인 말",true],["T2","TOPIK 2급","준비 중",false],["T3","TOPIK 3급","준비 중",false],["T4","TOPIK 4급","준비 중",false],["T5","TOPIK 5급","준비 중",false],["T6","TOPIK 6급","준비 중",false]];
-const KFILES={T1:"data/topik1.json"},KLOADED={},ROMAN={};
+const KFILES={T1:["data/topik1.json","data/topik1_b.json","data/topik1_c.json"]},KLOADED={},ROMAN={};
 const isKo=()=>!!me&&me.native_lang!=="ko";            /* 한국어를 배우는 사용자인지 */
 const lvName=()=>isKo()?LV.slice(1)+"급":LV;
 const EASY=()=>LV==="A1"||LV==="T1"||LV==="T2";         /* 쉬운 수준은 모국어 힌트를 바로 보여줌 */
@@ -243,12 +243,17 @@ async function loadLevelData(lv){
   if(!KFILES[lv])return false;
   if(KLOADED[lv+L])return true;
   try{
-    const r=await fetch(KFILES[lv]);if(!r.ok)return false;
-    const d=await r.json();
-    WORDS[lv]=Object.values(d.words).flat().map(w=>{ROMAN[w[0]]=w[1];return[L==="es"?w[3]:w[2],w[0]]});
-    FILL[lv]=(d.fill||[]).map(f=>[f[0],f[1],f[2],L==="es"?f[4]:f[3]]);
-    ORDER[lv]=(d.order||[]).map(o=>[o[0],L==="es"?o[2]:o[1],o[3]||[]]);
-    SIT[lv]=(d.situation||[]).map(x=>[x[0],x[1],x[2],L==="es"?x[4]:x[3]]);
+    /* 첫 번째 파일은 필수, 나머지(확장 파일)는 없어도 앱이 동작해요 */
+    const res=await Promise.all(KFILES[lv].map(async(u,i)=>{
+      try{const r=await fetch(u);if(!r.ok)throw 0;return await r.json()}catch(e){if(i===0)throw e;return null}
+    }));
+    const ds=res.filter(Boolean);
+    const seen=new Set(),W=[];
+    ds.forEach(d=>Object.values(d.words||{}).flat().forEach(w=>{if(seen.has(w[0]))return;seen.add(w[0]);ROMAN[w[0]]=w[1];W.push([L==="es"?w[3]:w[2],w[0]])}));
+    WORDS[lv]=W;
+    FILL[lv]=ds.flatMap(d=>d.fill||[]).map(f=>[f[0],f[1],f[2],L==="es"?f[4]:f[3]]);
+    ORDER[lv]=ds.flatMap(d=>d.order||[]).map(o=>[o[0],L==="es"?o[2]:o[1],o[3]||[]]);
+    SIT[lv]=ds.flatMap(d=>d.situation||[]).map(x=>[x[0],x[1],x[2],L==="es"?x[4]:x[3]]);
     KLOADED[lv+L]=true;return true;
   }catch(e){return false}
 }
