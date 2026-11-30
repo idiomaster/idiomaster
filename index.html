@@ -36,6 +36,9 @@ input,select{width:100%;border:1px solid var(--line);background:var(--surface);c
 .lvb.on{background:var(--lav-d);border-color:var(--lav-d);color:var(--bg)}
 .lvinfo{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:12px 14px}
 .lvinfo small{color:var(--sub)}
+.vrow{display:flex;justify-content:space-between;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:8px}
+.vcard{display:grid;place-items:center;width:100%;height:200px;border:0;border-radius:26px;background:var(--lav);color:var(--ink);font:inherit;font-size:26px;cursor:pointer;margin:14px 0;text-align:center;padding:16px}
+.vcard.back{background:var(--sage)}.vcard small{display:block;font-size:14px;color:var(--sub);margin-top:6px}
 .hp{font-size:14px;color:var(--sub)}.hprow{display:flex;justify-content:space-between;align-items:center;margin:0 0 10px}
 .note{font-size:12px;color:var(--sub);margin:6px 2px 18px}
 .score{display:flex;justify-content:space-between;gap:8px;background:var(--yellow);border-radius:14px;padding:8px 14px;margin:6px 0}
@@ -94,12 +97,18 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
       <button class="gcard" data-g="fill"><b>빈칸 채우기</b><span>문장에 알맞은 표현을 골라요</span></button>
       <button class="gcard" data-g="order"><b>문장 순서 배열</b><span>흩어진 단어로 문장을 완성해요</span></button>
       <button class="gcard" data-g="duel"><b>2인 실시간 대결 퀴즈</b><span>파트너와 같은 문제를 풀고 점수를 겨뤄요</span></button>
+      <button class="btn alt" id="go-vocab">내 단어장</button>
     </main>
   </section>
 
   <section class="screen" id="s-game">
     <header><button class="link" id="gback" aria-label="홈으로">←</button><b id="game-title"></b><span class="hp"></span></header>
     <main id="area"></main>
+  </section>
+
+  <section class="screen" id="s-vocab">
+    <header><button class="link" id="vback" aria-label="홈으로">←</button><b>내 단어장</b></header>
+    <main id="vocab"></main>
   </section>
 
   <section class="screen" id="s-people">
@@ -216,7 +225,7 @@ async function start(user){
     p=ins.data;
     try{const r=localStorage.getItem("ref");if(r){await db.rpc("redeem_invite",{code:r});localStorage.removeItem("ref")}}catch(e){}
   }
-  me=p;$("#hello").textContent=me.display_name+"님, 안녕하세요";await loadHearts();
+  me=p;$("#hello").textContent=me.display_name+"님, 안녕하세요";await loadHearts();await loadVoc();
   await loadPeople();show("s-home");listen();
 }
 
@@ -252,12 +261,13 @@ function gMatch(){
   mk("#L",t,"L");mk("#R",n,"R");
   function pick(b,side,i){
     if(b.disabled)return;
+    if(side==="L")speak(set[i][t],TL());
     if(sel&&sel.side!==side){
       const a=sel.b;
       if(sel.i===i){[a,b].forEach(x=>{x.classList.remove("sel");x.classList.add("ok");x.disabled=true});found++}
       else{miss++;[a,b].forEach(x=>x.classList.add("bad"));setTimeout(()=>[a,b].forEach(x=>x.classList.remove("bad","sel")),450);spend().then(h=>{if(h<=0)noHearts()})}
       sel=null;$("#stat").textContent=`맞춘 짝 ${found}/5 · 실수 ${miss}번`;
-      if(found===5)setTimeout(()=>finish(`실수 ${miss}번으로 모든 짝을 맞췄어요`,5,gMatch),400);
+      if(found===5)setTimeout(()=>matchDone(set,miss,t,n),400);
     }else{if(sel)sel.b.classList.remove("sel");b.classList.add("sel");sel={b,side,i}}
   }
 }
@@ -276,7 +286,7 @@ function gFill(){
         const all=[...document.querySelectorAll("#o .tile")];all.forEach(x=>x.disabled=true);
         const ok=o===ans;if(ok)score++;b.classList.add(ok?"ok":"bad");if(!ok)spend();
         if(!ok)all.find(x=>x.textContent===ans).classList.add("ok");
-        $("#fb").innerHTML=(ok?"정답이에요! ":"아쉬워요. ")+txt(s.replace("___",ans));
+        $("#fb").innerHTML=(ok?"정답이에요! ":"아쉬워요. ")+txt(s.replace("___",ans))+' <button class="link" id="spk">🔊 듣기</button>';$("#spk").onclick=()=>speak(s.replace("___",ans),TL());
         const nx=el('<button class="btn">'+(k+1===qs.length?"결과 보기":"다음")+'</button>');nx.onclick=()=>{if(HP.hearts<=0)return noHearts();k++;q()};$("#fb").after(nx);
       };
       $("#o").appendChild(b);
@@ -301,11 +311,60 @@ function gOrder(){
       const mine=[...$("#ans").children].map(b=>b.textContent).join(" "),ok=mine===s;
       document.querySelectorAll(".chip").forEach(x=>x.disabled=true);
       if(ok)score++;else spend();
-      $("#fb").innerHTML=ok?"정답이에요!":"정답: "+txt(s);
+      $("#fb").innerHTML=(ok?"정답이에요!":"정답: "+txt(s))+' <button class="link" id="spk">🔊 듣기</button>';$("#spk").onclick=()=>speak(s,TL());
       const c=$("#chk");c.textContent=k+1===qs.length?"결과 보기":"다음";c.onclick=()=>{if(HP.hearts<=0)return noHearts();k++;q()};
     };
   })();
 }
+
+/* ---------- 발음 듣기 (브라우저 내장 음성, 무료) ---------- */
+function speak(text,lang){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=.9;speechSynthesis.speak(u)}catch(e){}}
+const TL=()=>me.native_lang==="ko"?"es-ES":"ko-KR";
+
+/* ---------- 내 단어장 ---------- */
+let VOC=[];
+function vocCount(){$("#go-vocab").textContent=`내 단어장 (${VOC.length})`}
+async function loadVoc(){try{const {data}=await db.from("saved_words").select("*").order("created_at",{ascending:false});VOC=data||[]}catch(e){}vocCount()}
+async function saveWord(word,meaning){
+  if(VOC.some(v=>v.word===word))return true;
+  const {data,error}=await db.from("saved_words").insert({user_id:me.id,word,meaning}).select().single();
+  if(error)return false;VOC.unshift(data);vocCount();return true;
+}
+function matchDone(set,miss,t,n){
+  area.innerHTML=`<div class="result" style="margin-top:20px"><h2>완료!</h2><p class="sub">실수 ${miss}번 · 외우고 싶은 단어는 단어장에 담아 보세요</p></div><div id="wl"></div><button class="btn" id="again">다시 하기</button><button class="btn alt" id="home">홈으로</button>`;
+  set.forEach(w=>{
+    const saved=VOC.some(v=>v.word===w[t]);
+    const r=el(`<div class="vrow"><span><b>${txt(w[t])}</b> · ${txt(w[n])}</span><button class="link">${saved?"담김 ✓":"단어장에 담기"}</button></div>`);
+    const b=r.querySelector("button");b.disabled=saved;
+    b.onclick=async()=>{b.disabled=true;b.textContent=(await saveWord(w[t],w[n]))?"담김 ✓":"저장 실패"};
+    $("#wl").appendChild(r);
+  });
+  $("#again").onclick=gMatch;$("#home").onclick=()=>show("s-home");
+}
+function vocScreen(){
+  show("s-vocab");const box=$("#vocab");
+  if(!VOC.length){box.innerHTML='<p class="empty">아직 담은 단어가 없어요.<br>단어 짝 맞추기를 마치면 단어장에 담을 수 있어요.</p>';return}
+  box.innerHTML='<button class="btn" id="vrev" style="margin:0 0 14px">카드로 복습하기</button><div id="vl"></div>';
+  $("#vrev").onclick=vocReview;
+  VOC.forEach(v=>{
+    const r=el(`<div class="vrow"><span><b>${txt(v.word)}</b> · ${txt(v.meaning)}</span><span><button class="link" data-a="s">🔊</button><button class="link" data-a="d">삭제</button></span></div>`);
+    r.querySelector('[data-a="s"]').onclick=()=>speak(v.word,TL());
+    r.querySelector('[data-a="d"]').onclick=async()=>{const {error}=await db.from("saved_words").delete().eq("id",v.id);if(!error){VOC=VOC.filter(x=>x.id!==v.id);vocCount();vocScreen()}};
+    $("#vl").appendChild(r);
+  });
+}
+function vocReview(){
+  const cards=shuffle(VOC);let k=0,flip=false;
+  (function r(){
+    if(k>=cards.length){$("#vocab").innerHTML='<div class="result"><h2>복습 끝!</h2><button class="btn" id="vb">단어장으로</button></div>';$("#vb").onclick=vocScreen;return}
+    const c=cards[k];
+    $("#vocab").innerHTML=`<div class="bar"><i style="width:${k/cards.length*100}%"></i></div><button class="vcard ${flip?"back":""}" id="vc">${txt(flip?c.meaning:c.word)}<small>${flip?c.word:"눌러서 뜻 보기"}</small></button><button class="link" id="vs">🔊 듣기</button><div style="display:flex;gap:10px"><button class="btn alt" id="va">다시 볼래요</button><button class="btn" id="vk">알아요</button></div>`;
+    $("#vc").onclick=()=>{flip=!flip;r()};$("#vs").onclick=()=>speak(c.word,TL());
+    $("#va").onclick=()=>{cards.push(c);k++;flip=false;r()};$("#vk").onclick=()=>{k++;flip=false;r()};
+  })();
+}
+$("#go-vocab").onclick=()=>{loadVoc().then(vocScreen)};
+$("#vback").onclick=()=>show("s-home");
 
 /* ---------- 하트 (최대 7개, 3시간마다 +1, 친구 초대 +2) ---------- */
 try{const r=new URLSearchParams(location.search).get("ref");if(r)localStorage.setItem("ref",r)}catch(e){}
@@ -381,7 +440,7 @@ function duelRoom(u){
       const w=pool[idxs[k]];
       const opts=shuffle([w[n],...shuffle(pool.filter(x=>x!==w)).slice(0,3).map(x=>x[n])]);
       $("#st").textContent=`문제 ${k+1}/${idxs.length} · 수준 ${lvl}`;
-      $("#stage").innerHTML=board()+`<h2 class="q">${txt(w[t])}</h2><p class="sub">알맞은 뜻을 골라 주세요</p><div id="o"></div>`;
+      $("#stage").innerHTML=board()+`<h2 class="q">${txt(w[t])}</h2><p class="sub">알맞은 뜻을 골라 주세요</p><button class="link" id="dsp">🔊 듣기</button><div id="o"></div>`;$("#dsp").onclick=()=>speak(w[t],TL());
       opts.forEach(o=>{
         const b=el(`<button class="tile wide">${txt(o)}</button>`);
         b.onclick=()=>{
