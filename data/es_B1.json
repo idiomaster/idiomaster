@@ -1,0 +1,48 @@
+{
+  "target": "es",
+  "level": "B1",
+  "words": [
+    {"w":"éxito","t":{"ko":"성공","en":"success"}},
+    {"w":"costumbre","t":{"ko":"습관","en":"habit"}},
+    {"w":"plazo","t":{"ko":"기한","en":"deadline"}},
+    {"w":"esfuerzo","t":{"ko":"노력","en":"effort"}},
+    {"w":"recuerdo","t":{"ko":"기억","en":"memory"}},
+    {"w":"ambiente","t":{"ko":"분위기","en":"atmosphere"}},
+    {"w":"mejorar","t":{"ko":"개선하다","en":"to improve"}},
+    {"w":"aprovechar","t":{"ko":"활용하다","en":"to take advantage of"}},
+    {"w":"sentimiento","t":{"ko":"감정","en":"feeling"}},
+    {"w":"vergüenza","t":{"ko":"부끄러움","en":"embarrassment"}},
+    {"w":"confianza","t":{"ko":"신뢰","en":"trust"}},
+    {"w":"empresa","t":{"ko":"회사","en":"company"}},
+    {"w":"empleo","t":{"ko":"일자리","en":"employment"}},
+    {"w":"resultado","t":{"ko":"결과","en":"result"}},
+    {"w":"razón","t":{"ko":"이유","en":"reason"}},
+    {"w":"intentar","t":{"ko":"시도하다","en":"to try"}},
+    {"w":"conseguir","t":{"ko":"얻다","en":"to get"}},
+    {"w":"cambiar","t":{"ko":"바꾸다","en":"to change"}},
+    {"w":"convencer","t":{"ko":"설득하다","en":"to convince"}},
+    {"w":"ahorrar","t":{"ko":"저축하다","en":"to save"}},
+    {"w":"extrañar","t":{"ko":"그리워하다","en":"to miss"}},
+    {"w":"mudarse","t":{"ko":"이사하다","en":"to move house"}},
+    {"w":"disfrutar","t":{"ko":"즐기다","en":"to enjoy"}},
+    {"w":"crecer","t":{"ko":"자라다","en":"to grow up"}}
+  ],
+  "fill": [
+    {"q":"Si tuviera tiempo, ___ más.","a":"viajaría","x":["viajo","viajé","viajaré"],"t":{"ko":"시간이 있다면 더 여행할 텐데.","en":"If I had time, I would travel more."}},
+    {"q":"Espero que ___ pronto.","a":"vengas","x":["vienes","vendrás","venir"],"t":{"ko":"네가 빨리 오길 바라.","en":"I hope you come soon."}},
+    {"q":"Llevo dos años ___ español.","a":"estudiando","x":["estudio","estudiar","estudié"],"t":{"ko":"스페인어를 공부한 지 2년 됐어요.","en":"I've been studying Spanish for two years."}},
+    {"q":"Mañana ___ a mi abuela.","a":"visitaré","x":["visité","visitaba","visitando"],"t":{"ko":"내일 할머니를 방문할 거예요.","en":"Tomorrow I will visit my grandmother."}},
+    {"q":"Me alegra que ___ aquí.","a":"estés","x":["estás","estarás","estar"],"t":{"ko":"네가 여기 있어서 기뻐.","en":"I'm glad you are here."}}
+  ],
+  "order": [
+    {"s":"Llevo dos años estudiando español.","alt":[],"t":{"ko":"스페인어를 공부한 지 2년 됐어요.","en":"I've been studying Spanish for two years."}},
+    {"s":"No he terminado la tarea todavía.","alt":[],"t":{"ko":"나는 아직 숙제를 끝내지 못했어요.","en":"I haven't finished my homework yet."}},
+    {"s":"Me mudé a esta ciudad hace un año.","alt":[],"t":{"ko":"나는 1년 전에 이 도시로 이사 왔어요.","en":"I moved to this city a year ago."}},
+    {"s":"Prefiero quedarme en casa este fin de semana.","alt":[],"t":{"ko":"이번 주말에는 집에 있고 싶어요.","en":"I'd rather stay home this weekend."}}
+  ],
+  "situation": [
+    {"p":"¿Qué hiciste el fin de semana?","a":"Fui a la playa con mis amigos.","x":["Me gusta mucho el café.","Mi hermana vive en Madrid.","Es muy caro para mí."],"t":{"ko":"주말에 뭐 했어요?","en":"What did you do last weekend?"}},
+    {"p":"¿Podrías ayudarme con la tarea?","a":"Claro, con mucho gusto.","x":["No, ayer llovió mucho.","Sí, es mi cumpleaños.","El tren sale a las ocho."],"t":{"ko":"숙제 좀 도와줄 수 있어요?","en":"Could you help me with my homework?"}},
+    {"p":"¿Desde cuándo estudias español?","a":"Llevo dos años estudiándolo.","x":["Me mudé a una ciudad grande.","Tengo mucha hambre.","Es muy caro para mí."],"t":{"ko":"스페인어는 언제부터 공부했어요?","en":"How long have you been studying Spanish?"}}
+  ]
+}

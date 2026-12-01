@@ -1,0 +1,49 @@
+{
+  "target": "en",
+  "level": "A2",
+  "words": [
+    {"w":"market","t":{"ko":"시장","es":"mercado"}},
+    {"w":"school","t":{"ko":"학교","es":"escuela"}},
+    {"w":"train","t":{"ko":"기차","es":"tren"}},
+    {"w":"help","t":{"ko":"도움","es":"ayuda"}},
+    {"w":"trip","t":{"ko":"여행","es":"viaje"}},
+    {"w":"birthday","t":{"ko":"생일","es":"cumpleaños"}},
+    {"w":"neighbor","t":{"ko":"이웃","es":"vecino"}},
+    {"w":"key","t":{"ko":"열쇠","es":"llave"}},
+    {"w":"city","t":{"ko":"도시","es":"ciudad"}},
+    {"w":"street","t":{"ko":"거리","es":"calle"}},
+    {"w":"doctor","t":{"ko":"의사","es":"médico"}},
+    {"w":"clothes","t":{"ko":"옷","es":"ropa"}},
+    {"w":"shoes","t":{"ko":"신발","es":"zapatos"}},
+    {"w":"shop","t":{"ko":"가게","es":"tienda"}},
+    {"w":"kitchen","t":{"ko":"부엌","es":"cocina"}},
+    {"w":"window","t":{"ko":"창문","es":"ventana"}},
+    {"w":"rain","t":{"ko":"비","es":"lluvia"}},
+    {"w":"money","t":{"ko":"돈","es":"dinero"}},
+    {"w":"job","t":{"ko":"일","es":"trabajo"}},
+    {"w":"week","t":{"ko":"주","es":"semana"}},
+    {"w":"near","t":{"ko":"가까이","es":"cerca"}},
+    {"w":"far","t":{"ko":"멀리","es":"lejos"}},
+    {"w":"expensive","t":{"ko":"비싼","es":"caro"}},
+    {"w":"cheap","t":{"ko":"값싼","es":"barato"}}
+  ],
+  "fill": [
+    {"q":"Yesterday I ___ to the market.","a":"went","x":["go","going","goes"],"t":{"ko":"어제 나는 시장에 갔어요.","es":"Ayer fui al mercado."}},
+    {"q":"My sister ___ taller than me.","a":"is","x":["am","are","be"],"t":{"ko":"내 여동생은 나보다 키가 커요.","es":"Mi hermana es más alta que yo."}},
+    {"q":"She ___ traveling by train.","a":"likes","x":["like","liking","to like"],"t":{"ko":"그녀는 기차 여행을 좋아해요.","es":"A ella le gusta viajar en tren."}},
+    {"q":"They ___ to the market every day.","a":"go","x":["goes","going","gone"],"t":{"ko":"그들은 매일 시장에 가요.","es":"Ellos van al mercado todos los días."}},
+    {"q":"There ___ two books on the table.","a":"are","x":["is","am","be"],"t":{"ko":"탁자 위에 책이 두 권 있어요.","es":"Hay dos libros sobre la mesa."}},
+    {"q":"I'm going to ___ my grandmother tomorrow.","a":"visit","x":["visited","visiting","visits"],"t":{"ko":"나는 내일 할머니를 방문할 거예요.","es":"Mañana voy a visitar a mi abuela."}}
+  ],
+  "order": [
+    {"s":"My sister lives in Seoul.","alt":[],"t":{"ko":"내 여동생은 서울에 살아요.","es":"Mi hermana vive en Seúl."}},
+    {"s":"I go to school by train.","alt":[],"t":{"ko":"나는 기차로 학교에 가요.","es":"Voy a la escuela en tren."}},
+    {"s":"The shop is near my house.","alt":[],"t":{"ko":"그 가게는 우리 집 근처에 있어요.","es":"La tienda está cerca de mi casa."}},
+    {"s":"I need to buy new shoes.","alt":[],"t":{"ko":"나는 새 신발을 사야 해요.","es":"Necesito comprar zapatos nuevos."}}
+  ],
+  "situation": [
+    {"p":"Where do you live?","a":"I live near the market.","x":["I am twenty years old.","I like bread.","I'm going tomorrow."],"t":{"ko":"어디에 살아요?","es":"¿Dónde vives?"}},
+    {"p":"How much are these shoes?","a":"They cost thirty dollars.","x":["It is sunny today.","I live with my mother.","My birthday is in May."],"t":{"ko":"이 신발은 얼마예요?","es":"¿Cuánto cuestan estos zapatos?"}},
+    {"p":"What's the weather like today?","a":"It's cold and rainy.","x":["My name is Carlos.","He is my older brother.","I go to school by train."],"t":{"ko":"오늘 날씨 어때요?","es":"¿Qué tiempo hace hoy?"}}
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "target": "es",
+  "level": "C2",
+  "words": [
+    {"w":"efímero","t":{"ko":"덧없는","en":"ephemeral"}},
+    {"w":"soslayar","t":{"ko":"회피하다","en":"to evade"}},
+    {"w":"vehemente","t":{"ko":"격렬한","en":"vehement"}},
+    {"w":"ubicuo","t":{"ko":"어디에나 있는","en":"ubiquitous"}},
+    {"w":"acérrimo","t":{"ko":"열렬한","en":"staunch"}},
+    {"w":"sosiego","t":{"ko":"평온","en":"serenity"}},
+    {"w":"tenaz","t":{"ko":"끈질긴","en":"tenacious"}},
+    {"w":"recóndito","t":{"ko":"외진","en":"secluded"}},
+    {"w":"inefable","t":{"ko":"말로 표현할 수 없는","en":"ineffable"}},
+    {"w":"abnegado","t":{"ko":"헌신적인","en":"selfless"}},
+    {"w":"desasosiego","t":{"ko":"불안","en":"unease"}},
+    {"w":"ahínco","t":{"ko":"열의","en":"zeal"}},
+    {"w":"sempiterno","t":{"ko":"영원한","en":"everlasting"}},
+    {"w":"mordaz","t":{"ko":"신랄한","en":"scathing"}},
+    {"w":"perspicaz","t":{"ko":"통찰력 있는","en":"perceptive"}},
+    {"w":"parsimonioso","t":{"ko":"느긋한","en":"unhurried"}},
+    {"w":"estoico","t":{"ko":"금욕적인","en":"stoic"}},
+    {"w":"vilipendiar","t":{"ko":"비방하다","en":"to vilify"}},
+    {"w":"denodado","t":{"ko":"불굴의","en":"resolute"}},
+    {"w":"aciago","t":{"ko":"불운한","en":"ill-fated"}},
+    {"w":"insondable","t":{"ko":"헤아릴 수 없는","en":"unfathomable"}},
+    {"w":"quimera","t":{"ko":"헛된 꿈","en":"pipe dream"}},
+    {"w":"lúcido","t":{"ko":"맑은 정신의","en":"lucid"}},
+    {"w":"enigmático","t":{"ko":"수수께끼 같은","en":"enigmatic"}}
+  ],
+  "fill": [
+    {"q":"De haberlo ___, habría actuado distinto.","a":"sabido","x":["saber","sepa","sabiendo"],"t":{"ko":"알았더라면 다르게 행동했을 거예요.","en":"Had I known, I would have acted differently."}},
+    {"q":"Por mucho que ___, no lo conseguirá.","a":"insista","x":["insiste","insistirá","insistió"],"t":{"ko":"아무리 고집해도 그는 해내지 못할 거예요.","en":"No matter how much he insists, he won't manage it."}},
+    {"q":"Dondequiera que ___, te recordaré.","a":"vaya","x":["voy","iré","ir"],"t":{"ko":"어디를 가든 너를 기억할 거야.","en":"Wherever I go, I will remember you."}},
+    {"q":"Ojalá lo ___ sabido antes.","a":"hubiera","x":["había","habría","hube"],"t":{"ko":"전에 알았더라면 좋았을 텐데.","en":"I wish I had known earlier."}},
+    {"q":"Quienquiera que ___, dile que no estoy.","a":"sea","x":["es","fue","será"],"t":{"ko":"누가 오든 나 없다고 전해 줘.","en":"Whoever it is, tell them I'm not here."}}
+  ],
+  "order": [
+    {"s":"Por más que lo intentó, no logró esquivar las consecuencias.","alt":[],"t":{"ko":"아무리 노력해도 그는 결과를 피하지 못했어요.","en":"No matter how hard he tried, he couldn't avoid the consequences."}},
+    {"s":"Lejos de resolverse, el conflicto no ha hecho sino agravarse.","alt":[],"t":{"ko":"해결되기는커녕 갈등은 악화될 뿐이에요.","en":"Far from being resolved, the conflict has only worsened."}},
+    {"s":"Nadie supo explicar la razón de su repentina marcha.","alt":[],"t":{"ko":"아무도 그가 갑자기 떠난 이유를 설명하지 못했어요.","en":"Nobody could explain the reason for his sudden departure."}},
+    {"s":"Aquel recuerdo, lejano pero nítido, seguía persiguiéndola.","alt":[],"t":{"ko":"멀지만 선명한 그 기억은 계속 그녀를 따라다녔어요.","en":"That memory, distant yet vivid, kept haunting her."}}
+  ],
+  "situation": [
+    {"p":"Dicen que a quien madruga Dios le ayuda.","a":"Eso dicen, pero yo rindo más por la noche.","x":["Sí, mañana compro el billete de tren.","Me temo que no tengo hermanos.","Ese refrán lo escribí con tinta roja."],"t":{"ko":"일찍 일어나는 사람을 하늘이 돕는다고들 하죠.","en":"They say the early bird catches the worm."}},
+    {"p":"No hay mal que por bien no venga.","a":"Cierto, a veces los tropiezos nos enseñan más.","x":["Qué rico, quiero más pan.","No, la ventana está cerrada.","Mi vecino tiene un gato."],"t":{"ko":"전화위복이라고들 하죠.","en":"Every cloud has a silver lining."}},
+    {"p":"Aquel silencio resultaba casi insondable.","a":"Sí, parecía esconder algo inefable.","x":["Sí, compré pan y leche.","No, el mercado cierra hoy.","Mi vecino tiene un gato."],"t":{"ko":"그 침묵은 거의 헤아릴 수 없을 정도였어요.","en":"That silence was almost unfathomable."}}
+  ]
+}

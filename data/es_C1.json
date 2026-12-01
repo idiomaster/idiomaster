@@ -1,0 +1,48 @@
+{
+  "target": "es",
+  "level": "C1",
+  "words": [
+    {"w":"ineludible","t":{"ko":"피할 수 없는","en":"unavoidable"}},
+    {"w":"desdeñar","t":{"ko":"경시하다","en":"to disregard"}},
+    {"w":"paulatino","t":{"ko":"점진적인","en":"gradual"}},
+    {"w":"desempeñar","t":{"ko":"수행하다","en":"to carry out"}},
+    {"w":"sesgo","t":{"ko":"편향","en":"bias"}},
+    {"w":"subyacente","t":{"ko":"근본적인","en":"underlying"}},
+    {"w":"matizar","t":{"ko":"세밀하게 구분하다","en":"to qualify (a statement)"}},
+    {"w":"entorno","t":{"ko":"환경","en":"environment"}},
+    {"w":"menoscabar","t":{"ko":"손상시키다","en":"to undermine"}},
+    {"w":"vislumbrar","t":{"ko":"어렴풋이 보다","en":"to glimpse"}},
+    {"w":"acarrear","t":{"ko":"초래하다","en":"to bring about"}},
+    {"w":"paliar","t":{"ko":"완화하다","en":"to alleviate"}},
+    {"w":"contundente","t":{"ko":"단호한","en":"forceful"}},
+    {"w":"tergiversar","t":{"ko":"왜곡하다","en":"to distort"}},
+    {"w":"enmendar","t":{"ko":"바로잡다","en":"to amend"}},
+    {"w":"acuciante","t":{"ko":"시급한","en":"pressing"}},
+    {"w":"anhelo","t":{"ko":"열망","en":"yearning"}},
+    {"w":"desenlace","t":{"ko":"결말","en":"outcome"}},
+    {"w":"arraigado","t":{"ko":"뿌리 깊은","en":"deep-rooted"}},
+    {"w":"mermar","t":{"ko":"줄어들다","en":"to dwindle"}},
+    {"w":"estipular","t":{"ko":"규정하다","en":"to stipulate"}},
+    {"w":"ambiguo","t":{"ko":"모호한","en":"ambiguous"}},
+    {"w":"fehaciente","t":{"ko":"명백한","en":"conclusive"}},
+    {"w":"vaivén","t":{"ko":"기복","en":"ups and downs"}}
+  ],
+  "fill": [
+    {"q":"Habría ido si me ___ avisado.","a":"hubieran","x":["habían","habrían","han"],"t":{"ko":"알려줬다면 갔을 텐데.","en":"I would have gone if they had told me."}},
+    {"q":"Sea como ___, tenemos que decidir hoy.","a":"fuere","x":["es","fue","será"],"t":{"ko":"어쨌든 오늘 결정해야 해요.","en":"Be that as it may, we have to decide today."}},
+    {"q":"No es que no ___ interesado, sino que no puedo.","a":"esté","x":["está","estaba","estará"],"t":{"ko":"관심이 없는 게 아니라 할 수 없는 거예요.","en":"It's not that I'm not interested; it's that I can't."}},
+    {"q":"Dudo que ___ capaz de hacerlo.","a":"sea","x":["es","será","fue"],"t":{"ko":"그가 그걸 할 수 있을지 의심스러워요.","en":"I doubt he is capable of doing it."}},
+    {"q":"Con tal de que ___ a tiempo, no hay problema.","a":"llegues","x":["llegas","llegarás","llegaste"],"t":{"ko":"제시간에 오기만 하면 문제없어요.","en":"As long as you arrive on time, there's no problem."}}
+  ],
+  "order": [
+    {"s":"Cabe destacar que los resultados han sido muy alentadores.","alt":[],"t":{"ko":"결과가 매우 고무적이었다는 점을 짚어 둘 만해요.","en":"It is worth noting that the results have been very encouraging."}},
+    {"s":"No me cabe duda de que lo conseguirás.","alt":[],"t":{"ko":"네가 해낼 거라는 데 의심이 없어.","en":"I have no doubt that you will succeed."}},
+    {"s":"Conviene matizar esa afirmación antes de publicarla.","alt":[],"t":{"ko":"그 주장은 발표하기 전에 세밀히 다듬는 게 좋아요.","en":"That statement should be qualified before it is published."}},
+    {"s":"Su silencio no hizo más que agravar la situación.","alt":[],"t":{"ko":"그의 침묵은 상황을 악화시켰을 뿐이에요.","en":"His silence only made the situation worse."}}
+  ],
+  "situation": [
+    {"p":"A tenor de los resultados, ¿deberíamos replantear la estrategia?","a":"Sin duda, convendría revisarla cuanto antes.","x":["Sí, el tren llega mañana.","No me gusta el postre.","Tengo hambre desde ayer."],"t":{"ko":"결과를 보면 전략을 다시 짜야 할까요?","en":"Given the results, should we rethink the strategy?"}},
+    {"p":"No te lo tomes a mal, pero esa idea no me convence.","a":"Tranquilo, agradezco tu franqueza.","x":["Gracias, ¡feliz cumpleaños!","Vale, compraré más leche.","Estoy de acuerdo, hace calor."],"t":{"ko":"기분 나쁘게 듣지 마, 그 아이디어는 와닿지 않아.","en":"Don't take it the wrong way, but that idea doesn't convince me."}},
+    {"p":"¿Crees que el acuerdo mermará nuestra ventaja?","a":"No necesariamente, pero conviene matizar las cláusulas.","x":["Me gusta pasear junto al río.","Hoy es martes, ¿verdad?","Mi vecino tiene un gato."],"t":{"ko":"그 합의가 우리 우위를 줄일까요?","en":"Do you think the agreement will erode our advantage?"}}
+  ]
+}

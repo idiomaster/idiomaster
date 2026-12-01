@@ -1,0 +1,49 @@
+{
+  "target": "en",
+  "level": "B1",
+  "words": [
+    {"w":"success","t":{"ko":"성공","es":"éxito"}},
+    {"w":"habit","t":{"ko":"습관","es":"costumbre"}},
+    {"w":"deadline","t":{"ko":"기한","es":"plazo"}},
+    {"w":"effort","t":{"ko":"노력","es":"esfuerzo"}},
+    {"w":"memory","t":{"ko":"기억","es":"recuerdo"}},
+    {"w":"atmosphere","t":{"ko":"분위기","es":"ambiente"}},
+    {"w":"improve","t":{"ko":"개선하다","es":"mejorar"}},
+    {"w":"take advantage of","t":{"ko":"활용하다","es":"aprovechar"}},
+    {"w":"feeling","t":{"ko":"감정","es":"sentimiento"}},
+    {"w":"embarrassment","t":{"ko":"부끄러움","es":"vergüenza"}},
+    {"w":"trust","t":{"ko":"신뢰","es":"confianza"}},
+    {"w":"company","t":{"ko":"회사","es":"empresa"}},
+    {"w":"result","t":{"ko":"결과","es":"resultado"}},
+    {"w":"reason","t":{"ko":"이유","es":"razón"}},
+    {"w":"try","t":{"ko":"시도하다","es":"intentar"}},
+    {"w":"get","t":{"ko":"얻다","es":"conseguir"}},
+    {"w":"change","t":{"ko":"바꾸다","es":"cambiar"}},
+    {"w":"convince","t":{"ko":"설득하다","es":"convencer"}},
+    {"w":"save up","t":{"ko":"저축하다","es":"ahorrar"}},
+    {"w":"miss","t":{"ko":"그리워하다","es":"extrañar"}},
+    {"w":"move house","t":{"ko":"이사하다","es":"mudarse"}},
+    {"w":"enjoy","t":{"ko":"즐기다","es":"disfrutar"}},
+    {"w":"grow up","t":{"ko":"자라다","es":"crecer"}},
+    {"w":"opinion","t":{"ko":"의견","es":"opinión"}}
+  ],
+  "fill": [
+    {"q":"If I had more time, I ___ travel more.","a":"would","x":["will","did","am"],"t":{"ko":"시간이 더 있다면 더 여행할 텐데.","es":"Si tuviera más tiempo, viajaría más."}},
+    {"q":"I've been studying English ___ two years.","a":"for","x":["since","during","from"],"t":{"ko":"나는 2년 동안 영어를 공부해 왔어요.","es":"Llevo dos años estudiando inglés."}},
+    {"q":"She asked me ___ I was ready.","a":"if","x":["that","what","which"],"t":{"ko":"그녀는 내가 준비됐는지 물었어요.","es":"Ella me preguntó si estaba listo."}},
+    {"q":"I ___ here since 2020.","a":"have lived","x":["live","lived","am living"],"t":{"ko":"나는 2020년부터 여기 살고 있어요.","es":"Vivo aquí desde 2020."}},
+    {"q":"Tomorrow I ___ my grandmother.","a":"will visit","x":["visited","was visiting","have visited"],"t":{"ko":"내일 할머니를 방문할 거예요.","es":"Mañana visitaré a mi abuela."}},
+    {"q":"I hope you ___ well soon.","a":"feel","x":["feels","felt","feeling"],"t":{"ko":"네가 곧 나아지길 바라.","es":"Espero que te mejores pronto."}}
+  ],
+  "order": [
+    {"s":"I have been studying English for two years.","alt":[],"t":{"ko":"나는 영어를 공부한 지 2년 됐어요.","es":"Llevo dos años estudiando inglés."}},
+    {"s":"I haven't finished my homework yet.","alt":[],"t":{"ko":"나는 아직 숙제를 끝내지 못했어요.","es":"Todavía no he terminado la tarea."}},
+    {"s":"I moved to this city a year ago.","alt":[],"t":{"ko":"나는 1년 전에 이 도시로 이사 왔어요.","es":"Me mudé a esta ciudad hace un año."}},
+    {"s":"I prefer to stay home this weekend.","alt":[],"t":{"ko":"이번 주말에는 집에 있고 싶어요.","es":"Prefiero quedarme en casa este fin de semana."}}
+  ],
+  "situation": [
+    {"p":"What did you do last weekend?","a":"I went to the beach with my friends.","x":["I like coffee very much.","My sister lives in Madrid.","It is too expensive for me."],"t":{"ko":"주말에 뭐 했어요?","es":"¿Qué hiciste el fin de semana?"}},
+    {"p":"Could you help me with my homework?","a":"Sure, I'd be glad to.","x":["No, it rained a lot yesterday.","Yes, it's my birthday.","The train leaves at eight."],"t":{"ko":"숙제 좀 도와줄 수 있어요?","es":"¿Podrías ayudarme con la tarea?"}},
+    {"p":"How long have you been studying English?","a":"I've been studying it for two years.","x":["I moved to a big city.","I'm very hungry.","It is too expensive for me."],"t":{"ko":"영어는 얼마나 오래 공부했어요?","es":"¿Cuánto tiempo llevas estudiando inglés?"}}
+  ]
+}

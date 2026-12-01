@@ -1,0 +1,49 @@
+{
+  "target": "en",
+  "level": "C1",
+  "words": [
+    {"w":"undermine","t":{"ko":"손상시키다","es":"menoscabar"}},
+    {"w":"glimpse","t":{"ko":"어렴풋이 보다","es":"vislumbrar"}},
+    {"w":"entail","t":{"ko":"초래하다","es":"acarrear"}},
+    {"w":"alleviate","t":{"ko":"완화하다","es":"paliar"}},
+    {"w":"forceful","t":{"ko":"단호한","es":"contundente"}},
+    {"w":"distort","t":{"ko":"왜곡하다","es":"tergiversar"}},
+    {"w":"amend","t":{"ko":"바로잡다","es":"enmendar"}},
+    {"w":"pressing","t":{"ko":"시급한","es":"acuciante"}},
+    {"w":"yearning","t":{"ko":"열망","es":"anhelo"}},
+    {"w":"outcome","t":{"ko":"결말","es":"desenlace"}},
+    {"w":"deep-rooted","t":{"ko":"뿌리 깊은","es":"arraigado"}},
+    {"w":"dwindle","t":{"ko":"줄어들다","es":"mermar"}},
+    {"w":"stipulate","t":{"ko":"규정하다","es":"estipular"}},
+    {"w":"ambiguous","t":{"ko":"모호한","es":"ambiguo"}},
+    {"w":"inevitable","t":{"ko":"피할 수 없는","es":"ineludible"}},
+    {"w":"disregard","t":{"ko":"경시하다","es":"desdeñar"}},
+    {"w":"gradual","t":{"ko":"점진적인","es":"paulatino"}},
+    {"w":"underlying","t":{"ko":"근본적인","es":"subyacente"}},
+    {"w":"bias","t":{"ko":"편향","es":"sesgo"}},
+    {"w":"nuance","t":{"ko":"뉘앙스","es":"matiz"}},
+    {"w":"resilient","t":{"ko":"회복력 있는","es":"resiliente"}},
+    {"w":"reluctant","t":{"ko":"내키지 않는","es":"reacio"}},
+    {"w":"thorough","t":{"ko":"철저한","es":"minucioso"}},
+    {"w":"scrutiny","t":{"ko":"정밀 조사","es":"escrutinio"}}
+  ],
+  "fill": [
+    {"q":"I would have gone if you ___ told me.","a":"had","x":["have","would have","did"],"t":{"ko":"알려줬다면 갔을 텐데.","es":"Habría ido si me hubieran avisado."}},
+    {"q":"Be that as it ___, we have to decide today.","a":"may","x":["is","was","will"],"t":{"ko":"어쨌든 오늘 결정해야 해요.","es":"Sea como fuere, tenemos que decidir hoy."}},
+    {"q":"Not only ___ she late, but she also forgot the documents.","a":"was","x":["is","did","were"],"t":{"ko":"그녀는 늦었을 뿐만 아니라 서류까지 잊었어요.","es":"No solo llegó tarde, sino que también olvidó los documentos."}},
+    {"q":"Hardly ___ I arrived when the meeting started.","a":"had","x":["have","did","was"],"t":{"ko":"내가 도착하자마자 회의가 시작됐어요.","es":"Apenas había llegado cuando empezó la reunión."}},
+    {"q":"It is essential that he ___ present.","a":"be","x":["is","was","being"],"t":{"ko":"그가 참석하는 것이 필수적이에요.","es":"Es esencial que esté presente."}},
+    {"q":"Provided that you ___ on time, there is no problem.","a":"arrive","x":["will arrive","arrived","arriving"],"t":{"ko":"제시간에 오기만 하면 문제없어요.","es":"Con tal de que llegues a tiempo, no hay problema."}}
+  ],
+  "order": [
+    {"s":"It is worth noting that the results have been very encouraging.","alt":[],"t":{"ko":"결과가 매우 고무적이었다는 점은 짚어 둘 만해요.","es":"Cabe destacar que los resultados han sido muy alentadores."}},
+    {"s":"I have no doubt that you will succeed.","alt":[],"t":{"ko":"네가 해낼 거라는 데 의심이 없어.","es":"No me cabe duda de que lo conseguirás."}},
+    {"s":"It would be wise to qualify that statement before publishing it.","alt":[],"t":{"ko":"그 주장은 발표하기 전에 세밀히 다듬는 게 좋아요.","es":"Conviene matizar esa afirmación antes de publicarla."}},
+    {"s":"His silence only made the situation worse.","alt":[],"t":{"ko":"그의 침묵은 상황을 악화시켰을 뿐이에요.","es":"Su silencio no hizo más que agravar la situación."}}
+  ],
+  "situation": [
+    {"p":"Given the results, should we rethink the strategy?","a":"Without a doubt, we should review it as soon as possible.","x":["Yes, the train arrives tomorrow.","I don't like dessert.","I've been hungry since yesterday."],"t":{"ko":"결과를 보면 전략을 다시 짜야 할까요?","es":"A tenor de los resultados, ¿deberíamos replantear la estrategia?"}},
+    {"p":"Don't take this the wrong way, but that idea doesn't convince me.","a":"No worries, I appreciate your candor.","x":["Thanks, happy birthday!","Okay, I'll buy more milk.","I agree, it's hot today."],"t":{"ko":"기분 나쁘게 듣지 마, 그 아이디어는 와닿지 않아.","es":"No te lo tomes a mal, pero esa idea no me convence."}},
+    {"p":"Do you think the deal will erode our advantage?","a":"Not necessarily, but the clauses need some fine-tuning.","x":["I like walking by the river.","Today is Tuesday, isn't it?","My neighbor has a cat."],"t":{"ko":"그 합의가 우리 우위를 줄일까요?","es":"¿Crees que el acuerdo mermará nuestra ventaja?"}}
+  ]
+}

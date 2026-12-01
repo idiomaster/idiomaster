@@ -1,0 +1,48 @@
+{
+  "target": "es",
+  "level": "A1",
+  "words": [
+    {"w":"hola","t":{"ko":"안녕","en":"hello"}},
+    {"w":"gracias","t":{"ko":"고마워요","en":"thank you"}},
+    {"w":"agua","t":{"ko":"물","en":"water"}},
+    {"w":"casa","t":{"ko":"집","en":"house"}},
+    {"w":"amigo","t":{"ko":"친구","en":"friend"}},
+    {"w":"comida","t":{"ko":"음식","en":"food"}},
+    {"w":"hoy","t":{"ko":"오늘","en":"today"}},
+    {"w":"perro","t":{"ko":"개","en":"dog"}},
+    {"w":"gato","t":{"ko":"고양이","en":"cat"}},
+    {"w":"leche","t":{"ko":"우유","en":"milk"}},
+    {"w":"pan","t":{"ko":"빵","en":"bread"}},
+    {"w":"mesa","t":{"ko":"탁자","en":"table"}},
+    {"w":"libro","t":{"ko":"책","en":"book"}},
+    {"w":"madre","t":{"ko":"어머니","en":"mother"}},
+    {"w":"padre","t":{"ko":"아버지","en":"father"}},
+    {"w":"niño","t":{"ko":"아이","en":"child"}},
+    {"w":"rojo","t":{"ko":"빨간","en":"red"}},
+    {"w":"grande","t":{"ko":"큰","en":"big"}},
+    {"w":"pequeño","t":{"ko":"작은","en":"small"}},
+    {"w":"uno","t":{"ko":"하나","en":"one"}},
+    {"w":"dos","t":{"ko":"둘","en":"two"}},
+    {"w":"adiós","t":{"ko":"안녕히 가세요","en":"goodbye"}},
+    {"w":"sí","t":{"ko":"네","en":"yes"}},
+    {"w":"bueno","t":{"ko":"좋은","en":"good"}}
+  ],
+  "fill": [
+    {"q":"Yo ___ agua.","a":"quiero","x":["quieres","quiere","queremos"],"t":{"ko":"나는 물을 원해요.","en":"I want water."}},
+    {"q":"Ella ___ una manzana.","a":"come","x":["como","comes","comen"],"t":{"ko":"그녀는 사과를 먹어요.","en":"She eats an apple."}},
+    {"q":"¿Dónde ___ el baño?","a":"está","x":["estás","están","estoy"],"t":{"ko":"화장실이 어디예요?","en":"Where is the bathroom?"}},
+    {"q":"Tú ___ mi amigo.","a":"eres","x":["soy","es","somos"],"t":{"ko":"너는 내 친구야.","en":"You are my friend."}},
+    {"q":"Nosotros ___ en casa.","a":"estamos","x":["estoy","están","estás"],"t":{"ko":"우리는 집에 있어요.","en":"We are at home."}}
+  ],
+  "order": [
+    {"s":"Me gusta la comida coreana.","alt":[],"t":{"ko":"나는 한국 음식을 좋아해요.","en":"I like Korean food."}},
+    {"s":"¿Cómo te llamas?","alt":[],"t":{"ko":"이름이 뭐예요?","en":"What is your name?"}},
+    {"s":"Yo tengo un perro.","alt":[],"t":{"ko":"나는 개 한 마리가 있어요.","en":"I have a dog."}},
+    {"s":"Ella bebe agua.","alt":[],"t":{"ko":"그녀는 물을 마셔요.","en":"She drinks water."}}
+  ],
+  "situation": [
+    {"p":"¡Hola! ¿Cómo estás?","a":"Bien, gracias.","x":["Me llamo Ana.","Tengo un gato.","Es mi casa."],"t":{"ko":"안녕! 어떻게 지내?","en":"Hi! How are you?"}},
+    {"p":"¿Cómo te llamas?","a":"Me llamo Luis.","x":["Muy bien, gracias.","Es una mesa.","Vivo en Seúl."],"t":{"ko":"이름이 뭐예요?","en":"What is your name?"}},
+    {"p":"¿Quieres agua?","a":"Sí, por favor.","x":["Me llamo Rosa.","Es un libro.","Tengo un perro grande."],"t":{"ko":"물 마실래요?","en":"Do you want some water?"}}
+  ]
+}

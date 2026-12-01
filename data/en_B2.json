@@ -1,0 +1,49 @@
+{
+  "target": "en",
+  "level": "B2",
+  "words": [
+    {"w":"development","t":{"ko":"발전","es":"desarrollo"}},
+    {"w":"behavior","t":{"ko":"행동","es":"comportamiento"}},
+    {"w":"achieve","t":{"ko":"달성하다","es":"alcanzar"}},
+    {"w":"advantage","t":{"ko":"장점","es":"ventaja"}},
+    {"w":"performance","t":{"ko":"성과","es":"rendimiento"}},
+    {"w":"sustainable","t":{"ko":"지속 가능한","es":"sostenible"}},
+    {"w":"challenge","t":{"ko":"도전 과제","es":"desafío"}},
+    {"w":"uncertainty","t":{"ko":"불확실성","es":"incertidumbre"}},
+    {"w":"tool","t":{"ko":"도구","es":"herramienta"}},
+    {"w":"proposal","t":{"ko":"제안","es":"propuesta"}},
+    {"w":"requirement","t":{"ko":"요건","es":"requisito"}},
+    {"w":"trend","t":{"ko":"추세","es":"tendencia"}},
+    {"w":"fulfill","t":{"ko":"이행하다","es":"cumplir"}},
+    {"w":"evaluate","t":{"ko":"평가하다","es":"evaluar"}},
+    {"w":"face","t":{"ko":"맞서다","es":"enfrentar"}},
+    {"w":"warn","t":{"ko":"경고하다","es":"advertir"}},
+    {"w":"maintain","t":{"ko":"유지하다","es":"mantener"}},
+    {"w":"decrease","t":{"ko":"감소하다","es":"disminuir"}},
+    {"w":"drive","t":{"ko":"추진하다","es":"impulsar"}},
+    {"w":"moreover","t":{"ko":"게다가","es":"además"}},
+    {"w":"effective","t":{"ko":"효과적인","es":"eficaz"}},
+    {"w":"reliable","t":{"ko":"믿을 만한","es":"fiable"}},
+    {"w":"skill","t":{"ko":"능력","es":"habilidad"}},
+    {"w":"raise","t":{"ko":"제기하다","es":"plantear"}}
+  ],
+  "fill": [
+    {"q":"I wish I ___ more time.","a":"had","x":["have","will have","has"],"t":{"ko":"시간이 더 있으면 좋을 텐데.","es":"Ojalá tuviera más tiempo."}},
+    {"q":"I don't think he ___ right.","a":"is","x":["be","will","being"],"t":{"ko":"그가 맞다고 생각하지 않아요.","es":"No creo que tenga razón."}},
+    {"q":"If I had known, I ___ come earlier.","a":"would have","x":["will have","had","would be"],"t":{"ko":"알았더라면 더 일찍 왔을 거예요.","es":"Si hubiera sabido, habría venido antes."}},
+    {"q":"It's important that we ___ on time.","a":"arrive","x":["arrives","arrived","arriving"],"t":{"ko":"제시간에 도착하는 게 중요해요.","es":"Es importante que lleguemos a tiempo."}},
+    {"q":"If you ___ harder, you would pass.","a":"studied","x":["study","will study","studying"],"t":{"ko":"더 공부하면 합격할 텐데.","es":"Si estudiaras más, aprobarías."}},
+    {"q":"She suggested that he ___ a doctor.","a":"see","x":["sees","saw","seeing"],"t":{"ko":"그녀는 그가 의사를 만나 보라고 제안했어요.","es":"Ella sugirió que viera a un médico."}}
+  ],
+  "order": [
+    {"s":"If I had known, I would have come earlier.","alt":[],"t":{"ko":"알았더라면 더 일찍 왔을 거예요.","es":"Si hubiera sabido, habría venido antes."}},
+    {"s":"We must take advantage of every opportunity.","alt":[],"t":{"ko":"우리는 모든 기회를 활용해야 해요.","es":"Hay que aprovechar cada oportunidad."}},
+    {"s":"It is essential to evaluate the risks before deciding.","alt":[],"t":{"ko":"결정하기 전에 위험을 평가하는 것이 필수적이에요.","es":"Es fundamental evaluar los riesgos antes de decidir."}},
+    {"s":"The company managed to reduce its costs this year.","alt":[],"t":{"ko":"그 회사는 올해 비용을 줄이는 데 성공했어요.","es":"La empresa logró disminuir sus costos este año."}}
+  ],
+  "situation": [
+    {"p":"I'm afraid I won't be able to attend the meeting.","a":"Don't worry, we'll reschedule it.","x":["What luck, it's my favorite holiday.","Yes, the dog is at home.","Perfect, I'll buy bread today."],"t":{"ko":"회의에 참석하지 못할 것 같아요.","es":"Me temo que no podré asistir a la reunión."}},
+    {"p":"What do you think of the new proposal?","a":"I think it has advantages, but there are risks.","x":["I went to the market yesterday.","My name is Pablo.","It's two blocks from here."],"t":{"ko":"새 제안에 대해 어떻게 생각해요?","es":"¿Qué opinas de la nueva propuesta?"}},
+    {"p":"How do you plan to achieve your goals this year?","a":"I'll stay consistent and track my progress.","x":["I just caught the train yesterday.","Those shoes are cheap.","My mother cooks very well."],"t":{"ko":"올해 목표를 어떻게 달성할 거예요?","es":"¿Cómo piensas alcanzar tus objetivos este año?"}}
+  ]
+}

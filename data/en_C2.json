@@ -1,0 +1,49 @@
+{
+  "target": "en",
+  "level": "C2",
+  "words": [
+    {"w":"ephemeral","t":{"ko":"덧없는","es":"efímero"}},
+    {"w":"evade","t":{"ko":"회피하다","es":"soslayar"}},
+    {"w":"vehement","t":{"ko":"격렬한","es":"vehemente"}},
+    {"w":"ubiquitous","t":{"ko":"어디에나 있는","es":"ubicuo"}},
+    {"w":"staunch","t":{"ko":"열렬한","es":"acérrimo"}},
+    {"w":"serenity","t":{"ko":"평온","es":"sosiego"}},
+    {"w":"tenacious","t":{"ko":"끈질긴","es":"tenaz"}},
+    {"w":"secluded","t":{"ko":"외진","es":"recóndito"}},
+    {"w":"ineffable","t":{"ko":"말로 표현할 수 없는","es":"inefable"}},
+    {"w":"selfless","t":{"ko":"헌신적인","es":"abnegado"}},
+    {"w":"unease","t":{"ko":"불안","es":"desasosiego"}},
+    {"w":"zeal","t":{"ko":"열의","es":"ahínco"}},
+    {"w":"everlasting","t":{"ko":"영원한","es":"sempiterno"}},
+    {"w":"scathing","t":{"ko":"신랄한","es":"mordaz"}},
+    {"w":"perceptive","t":{"ko":"통찰력 있는","es":"perspicaz"}},
+    {"w":"unhurried","t":{"ko":"느긋한","es":"parsimonioso"}},
+    {"w":"stoic","t":{"ko":"금욕적인","es":"estoico"}},
+    {"w":"vilify","t":{"ko":"비방하다","es":"vilipendiar"}},
+    {"w":"resolute","t":{"ko":"불굴의","es":"denodado"}},
+    {"w":"ill-fated","t":{"ko":"불운한","es":"aciago"}},
+    {"w":"unfathomable","t":{"ko":"헤아릴 수 없는","es":"insondable"}},
+    {"w":"pipe dream","t":{"ko":"헛된 꿈","es":"quimera"}},
+    {"w":"lucid","t":{"ko":"맑은 정신의","es":"lúcido"}},
+    {"w":"enigmatic","t":{"ko":"수수께끼 같은","es":"enigmático"}}
+  ],
+  "fill": [
+    {"q":"___ I known, I would have acted differently.","a":"Had","x":["If","Have","Did"],"t":{"ko":"알았더라면 다르게 행동했을 거예요.","es":"De haberlo sabido, habría actuado distinto."}},
+    {"q":"However much he ___, he won't succeed.","a":"insists","x":["insisted","will insist","insisting"],"t":{"ko":"아무리 고집해도 그는 해내지 못할 거예요.","es":"Por mucho que insista, no lo conseguirá."}},
+    {"q":"Wherever you ___, I will remember you.","a":"go","x":["went","will go","going"],"t":{"ko":"어디를 가든 너를 기억할 거야.","es":"Dondequiera que vayas, te recordaré."}},
+    {"q":"Whoever it ___, tell them I'm not here.","a":"is","x":["are","am","being"],"t":{"ko":"누가 오든 나 없다고 전해 줘.","es":"Quienquiera que sea, dile que no estoy."}},
+    {"q":"So ___ was his anger that nobody dared to speak.","a":"great","x":["much","greatly","big"],"t":{"ko":"그의 분노가 너무 커서 아무도 감히 말하지 못했어요.","es":"Tan grande era su ira que nadie se atrevió a hablar."}},
+    {"q":"Little ___ she know what awaited her.","a":"did","x":["does","had","was"],"t":{"ko":"그녀는 자신을 기다리는 것이 무엇인지 전혀 몰랐어요.","es":"Ella no tenía ni idea de lo que le esperaba."}}
+  ],
+  "order": [
+    {"s":"No matter how hard he tried, he could not avoid the consequences.","alt":[],"t":{"ko":"아무리 노력해도 그는 결과를 피하지 못했어요.","es":"Por más que lo intentó, no logró esquivar las consecuencias."}},
+    {"s":"Far from being resolved, the conflict has only worsened.","alt":[],"t":{"ko":"해결되기는커녕 갈등은 악화될 뿐이에요.","es":"Lejos de resolverse, el conflicto no ha hecho sino agravarse."}},
+    {"s":"Nobody could explain the reason for his sudden departure.","alt":[],"t":{"ko":"아무도 그가 갑자기 떠난 이유를 설명하지 못했어요.","es":"Nadie supo explicar la razón de su repentina marcha."}},
+    {"s":"That memory, distant yet vivid, kept haunting her.","alt":[],"t":{"ko":"멀지만 선명한 그 기억은 계속 그녀를 따라다녔어요.","es":"Aquel recuerdo, lejano pero nítido, seguía persiguiéndola."}}
+  ],
+  "situation": [
+    {"p":"They say the early bird catches the worm.","a":"So they say, but I work better at night.","x":["Yes, tomorrow I'm buying the train ticket.","I'm afraid I have no siblings.","I wrote that proverb in red ink."],"t":{"ko":"일찍 일어나는 새가 벌레를 잡는다고들 하죠.","es":"Dicen que a quien madruga Dios le ayuda."}},
+    {"p":"Every cloud has a silver lining.","a":"True, sometimes setbacks teach us more.","x":["How tasty, I want more bread.","No, the window is closed.","My neighbor has a cat."],"t":{"ko":"전화위복이라고들 하죠.","es":"No hay mal que por bien no venga."}},
+    {"p":"That silence was almost unfathomable.","a":"Yes, it seemed to hide something ineffable.","x":["Yes, I bought bread and milk.","No, the market closes today.","My neighbor has a cat."],"t":{"ko":"그 침묵은 거의 헤아릴 수 없을 정도였어요.","es":"Aquel silencio resultaba casi insondable."}}
+  ]
+}

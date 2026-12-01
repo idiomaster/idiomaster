@@ -1,0 +1,48 @@
+{
+  "target": "es",
+  "level": "B2",
+  "words": [
+    {"w":"desarrollo","t":{"ko":"발전","en":"development"}},
+    {"w":"comportamiento","t":{"ko":"행동","en":"behavior"}},
+    {"w":"alcanzar","t":{"ko":"달성하다","en":"to achieve"}},
+    {"w":"ventaja","t":{"ko":"장점","en":"advantage"}},
+    {"w":"rendimiento","t":{"ko":"성과","en":"performance"}},
+    {"w":"sostenible","t":{"ko":"지속 가능한","en":"sustainable"}},
+    {"w":"desafío","t":{"ko":"도전 과제","en":"challenge"}},
+    {"w":"incertidumbre","t":{"ko":"불확실성","en":"uncertainty"}},
+    {"w":"herramienta","t":{"ko":"도구","en":"tool"}},
+    {"w":"propuesta","t":{"ko":"제안","en":"proposal"}},
+    {"w":"requisito","t":{"ko":"요건","en":"requirement"}},
+    {"w":"tendencia","t":{"ko":"추세","en":"trend"}},
+    {"w":"cumplir","t":{"ko":"이행하다","en":"to fulfill"}},
+    {"w":"evaluar","t":{"ko":"평가하다","en":"to evaluate"}},
+    {"w":"enfrentar","t":{"ko":"맞서다","en":"to face"}},
+    {"w":"advertir","t":{"ko":"경고하다","en":"to warn"}},
+    {"w":"mantener","t":{"ko":"유지하다","en":"to maintain"}},
+    {"w":"disminuir","t":{"ko":"감소하다","en":"to decrease"}},
+    {"w":"impulsar","t":{"ko":"추진하다","en":"to boost"}},
+    {"w":"además","t":{"ko":"게다가","en":"moreover"}},
+    {"w":"eficaz","t":{"ko":"효과적인","en":"effective"}},
+    {"w":"fiable","t":{"ko":"믿을 만한","en":"reliable"}},
+    {"w":"habilidad","t":{"ko":"능력","en":"skill"}},
+    {"w":"plantear","t":{"ko":"제기하다","en":"to raise (an issue)"}}
+  ],
+  "fill": [
+    {"q":"Ojalá ___ más tiempo.","a":"tuviera","x":["tengo","tendré","tuve"],"t":{"ko":"시간이 더 있으면 좋을 텐데.","en":"I wish I had more time."}},
+    {"q":"No creo que ___ razón.","a":"tenga","x":["tiene","tendrá","tener"],"t":{"ko":"그가 맞다고 생각하지 않아요.","en":"I don't think he is right."}},
+    {"q":"Lo hice para que ___ contento.","a":"estuvieras","x":["estás","estarás","estar"],"t":{"ko":"네가 기뻐하도록 그렇게 했어.","en":"I did it so that you would be happy."}},
+    {"q":"Es importante que ___ a tiempo.","a":"lleguemos","x":["llegamos","llegaremos","llegar"],"t":{"ko":"제시간에 도착하는 게 중요해요.","en":"It's important that we arrive on time."}},
+    {"q":"Si ___ más, aprobarías.","a":"estudiaras","x":["estudiarías","estudiaste","estudiarás"],"t":{"ko":"더 공부하면 합격할 텐데.","en":"If you studied more, you would pass."}}
+  ],
+  "order": [
+    {"s":"Si hubiera sabido, habría venido antes.","alt":[],"t":{"ko":"알았더라면 더 일찍 왔을 거예요.","en":"If I had known, I would have come earlier."}},
+    {"s":"Hay que aprovechar cada oportunidad que aparece.","alt":[],"t":{"ko":"나타나는 모든 기회를 활용해야 해요.","en":"You have to take advantage of every opportunity that comes up."}},
+    {"s":"Es fundamental evaluar los riesgos antes de decidir.","alt":[],"t":{"ko":"결정하기 전에 위험을 평가하는 것이 필수적이에요.","en":"It is essential to evaluate the risks before deciding."}},
+    {"s":"La empresa logró disminuir sus costos este año.","alt":[],"t":{"ko":"그 회사는 올해 비용을 줄이는 데 성공했어요.","en":"The company managed to reduce its costs this year."}}
+  ],
+  "situation": [
+    {"p":"Me temo que no podré asistir a la reunión.","a":"No se preocupe, la reprogramaremos.","x":["Qué suerte, es mi fiesta favorita.","Sí, el perro está en casa.","Perfecto, hoy compro pan."],"t":{"ko":"회의에 참석하지 못할 것 같아요.","en":"I'm afraid I won't be able to attend the meeting."}},
+    {"p":"¿Qué opinas de la nueva propuesta?","a":"Creo que tiene ventajas, pero hay riesgos.","x":["Ayer fui al mercado.","Me llamo Pablo.","Está a dos calles de aquí."],"t":{"ko":"새 제안에 대해 어떻게 생각해요?","en":"What do you think of the new proposal?"}},
+    {"p":"¿Cómo piensas alcanzar tus objetivos este año?","a":"Voy a mantener la constancia y evaluar mi progreso.","x":["Ayer alcancé el tren por poco.","Los zapatos son baratos.","Mi madre cocina muy bien."],"t":{"ko":"올해 목표를 어떻게 달성할 거예요?","en":"How do you plan to reach your goals this year?"}}
+  ]
+}
