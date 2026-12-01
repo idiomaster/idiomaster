@@ -3,20 +3,26 @@ const SUPABASE_KEY="sb_publishable_EhOnFzKFx17IqWT64gvJcg_ptwWjC3Q";
 const db=supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
 const $=s=>document.querySelector(s);
 const LANG={ko:"한국어",es:"Español",en:"English"};
-let me=null,partner=null,signup=false,channel=null,GUEST=false;
+let me=null,partner=null,signup=false,channel=null,GUEST=false,TARGET="es";
+const LTTS={ko:"ko-KR",en:"en-US",es:"es-ES"},TLANGS=["ko","en","es"];   /* 배울 언어별 음성(TTS) */
+const DEFT=n=>n==="ko"?"es":"ko";                                        /* 모국어별 기본 배울 언어 */
 
 /* ---------- 진행 데이터 (XP · 연속 출석 · 간격 반복) — 이 기기의 localStorage에 저장 ---------- */
 const GOAL=50,INTV=[0,1,2,4,8,16];
 let PROG={xp:0,day:"",dayXp:0,streak:0,last:""},SRS=[];
 const dayStr=o=>{const d=new Date();d.setDate(d.getDate()+(o||0));return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
 const ukey=k=>k+"_"+((me&&me.id)||"guest");
+const tgtKey=()=>ukey("tgt");
+const srsKey=()=>TARGET===DEFT(me&&me.native_lang)?ukey("srs"):ukey("srs_"+TARGET);   /* 기본 언어는 예전 저장 키 그대로 */
+const lvKey=()=>TARGET==="ko"?"klv":TARGET==="es"?"lv":"lv_"+TARGET;
 function initLocal(){
-  PROG={xp:0,day:"",dayXp:0,streak:0,last:""};SRS=[];
+  PROG={xp:0,day:"",dayXp:0,streak:0,last:""};
   try{Object.assign(PROG,JSON.parse(localStorage.getItem(ukey("prog"))||"{}"))}catch(e){}
-  try{SRS=JSON.parse(localStorage.getItem(ukey("srs"))||"[]")}catch(e){SRS=[]}
+  loadSrs();
 }
+function loadSrs(){SRS=[];try{SRS=JSON.parse(localStorage.getItem(srsKey())||"[]")}catch(e){SRS=[]}}
 function saveProg(){try{localStorage.setItem(ukey("prog"),JSON.stringify(PROG))}catch(e){}}
-function saveSrs(){try{localStorage.setItem(ukey("srs"),JSON.stringify(SRS))}catch(e){}}
+function saveSrs(){try{localStorage.setItem(srsKey(),JSON.stringify(SRS))}catch(e){}}
 function addXp(n){
   if(!n)return;const t=dayStr();
   if(PROG.day!==t){PROG.day=t;PROG.dayXp=0}
@@ -42,38 +48,96 @@ function renderStats(){
 const guestNote=()=>GUEST?'<p class="gnote">체험 중이에요. 가입하면 대화·친구 대결을 쓸 수 있고, 단어장도 계정에 저장돼요.</p>':"";
 
 /* ---------- 학습 데이터 (스페인어, 한국어) · 수준별 ---------- */
-let LV="A1";try{LV=localStorage.getItem("lv")||"A1"}catch(e){}
-/* ---------- 한국어 학습 트랙 (영어/스페인어 사용자) · TOPIK 급수별 JSON ---------- */
-const KLEVELS=[["T1","TOPIK 1급","한글과 인사, 숫자, 가족, 음식처럼 가장 기본적인 말",true],["T2","TOPIK 2급","준비 중",false],["T3","TOPIK 3급","준비 중",false],["T4","TOPIK 4급","준비 중",false],["T5","TOPIK 5급","준비 중",false],["T6","TOPIK 6급","준비 중",false]];
-const KFILES={T1:["data/topik1.json","data/topik1_b.json","data/topik1_c.json"]},KLOADED={},ROMAN={};
-const isKo=()=>!!me&&me.native_lang!=="ko";            /* 한국어를 배우는 사용자인지 */
+let LV="A1";
+/* ---------- 배울 언어(TARGET) · 수준 · 학습 데이터 불러오기 ----------
+   데이터 파일: data/{배울언어}_{수준}.json  예) ko_T1.json, en_A1.json, es_A1.json
+   (같은 이름에 _b, _c를 붙인 확장 파일 ko_T1_b.json 등은 있으면 함께 불러와요) */
+const WORDS={},FILL={},ORDER={},SIT={},KLOADED={},ROMAN={};
+const KLEVELS=[["T1","TOPIK 1급","한글과 인사, 숫자, 가족, 음식처럼 가장 기본적인 말"],["T2","TOPIK 2급","일상생활과 간단한 공공시설 이용에 필요한 말"],["T3","TOPIK 3급","일상 대화와 자주 쓰는 사회적 표현"],["T4","TOPIK 4급","공공시설 이용과 사회 전반의 대화"],["T5","TOPIK 5급","전문 분야의 내용을 이해하고 의견 표현"],["T6","TOPIK 6급","고급 수준의 자연스럽고 정확한 의사소통"]];
+const LEGACY={ko_T1:["data/topik1.json","data/topik1_b.json","data/topik1_c.json"]};   /* 예전 파일 이름도 계속 인식 */
+const isKo=()=>TARGET==="ko";                            /* 한국어를 배우는 중인지 */
+const K=()=>TARGET+"_"+LV;                               /* 현재 배울 언어+수준 키 */
 const lvName=()=>isKo()?LV.slice(1)+"급":LV;
 const EASY=()=>LV==="A1"||LV==="T1"||LV==="T2";         /* 쉬운 수준은 모국어 힌트를 바로 보여줌 */
 const rm=w=>ROMAN[w]?` [${ROMAN[w]}]`:"";
-async function loadLevelData(lv){
-  const L=me.native_lang==="es"?"es":"en";
-  if(!KFILES[lv])return false;
-  if(KLOADED[lv+L])return true;
-  try{
-    /* 첫 번째 파일은 필수, 나머지(확장 파일)는 없어도 앱이 동작해요 */
-    const res=await Promise.all(KFILES[lv].map(async(u,i)=>{
-      try{const r=await fetch(u);if(!r.ok)throw 0;return await r.json()}catch(e){if(i===0)throw e;return null}
-    }));
-    const ds=res.filter(Boolean);
-    const seen=new Set(),W=[];
-    ds.forEach(d=>Object.values(d.words||{}).flat().forEach(w=>{if(seen.has(w[0]))return;seen.add(w[0]);ROMAN[w[0]]=w[1];W.push([L==="es"?w[3]:w[2],w[0]])}));
-    WORDS[lv]=W;
-    FILL[lv]=ds.flatMap(d=>d.fill||[]).map(f=>[f[0],f[1],f[2],L==="es"?f[4]:f[3]]);
-    ORDER[lv]=ds.flatMap(d=>d.order||[]).map(o=>[o[0],L==="es"?o[2]:o[1],o[3]||[]]);
-    SIT[lv]=ds.flatMap(d=>d.situation||[]).map(x=>[x[0],x[1],x[2],L==="es"?x[4]:x[3]]);
-    KLOADED[lv+L]=true;return true;
-  }catch(e){return false}
+const LURL=(t,l)=>["data/"+t+"_"+l+".json","data/"+t+"_"+l+"_b.json","data/"+t+"_"+l+"_c.json"];
+async function fetchJ(u){try{const r=await fetch(u);if(!r.ok)throw 0;return await r.json()}catch(e){return null}}
+async function getAll(urls){                              /* 첫 파일이 있어야 확장 파일도 찾아봐요 */
+  const first=await fetchJ(urls[0]);if(!first)return [];
+  const rest=await Promise.all(urls.slice(1).map(fetchJ));
+  return [first,...rest.filter(Boolean)];
+}
+/* 파일 형식 통일:
+   {"words":[{"w":"hello","r":"(발음 표기, 선택)","t":{"ko":"안녕","es":"hola"}}],
+    "fill":[{"q":"I ___ water.","a":"want","x":["wants","wanted","wanting"],"t":{"ko":"…","es":"…"}}],
+    "order":[{"s":"I have a dog.","alt":[],"t":{"ko":"…","es":"…"}}],
+    "situation":[{"p":"Hello!","a":"Hi!","x":["오답1","오답2","오답3"],"t":{"ko":"…","es":"…"}}]}
+   t 안의 키는 '모국어' 코드예요. 예전 TOPIK 배열 형식도 자동으로 변환해서 읽어요. */
+function normalize(d){
+  if(d.words&&!Array.isArray(d.words)){
+    return{
+      words:Object.values(d.words).flat().map(w=>({w:w[0],r:w[1],t:{en:w[2],es:w[3]}})),
+      fill:(d.fill||[]).map(f=>({q:f[0],a:f[1],x:f[2],t:{en:f[3],es:f[4]}})),
+      order:(d.order||[]).map(o=>({s:o[0],alt:o[3]||[],t:{en:o[1],es:o[2]}})),
+      situation:(d.situation||[]).map(x=>({p:x[0],a:x[1],x:x[2],t:{en:x[3],es:x[4]}}))
+    };
+  }
+  return{words:d.words||[],fill:d.fill||[],order:d.order||[],situation:d.situation||[]};
+}
+function buildBank(ds,N){
+  const seen=new Set(),words=[],fill=[],order=[],sit=[];
+  ds.map(normalize).forEach(d=>{
+    d.words.forEach(x=>{const m=x.t&&x.t[N];if(!m||!x.w||seen.has(x.w))return;seen.add(x.w);if(x.r)ROMAN[x.w]=x.r;words.push([x.w,m])});
+    d.fill.forEach(x=>{const m=x.t&&x.t[N];if(m&&x.q&&x.a&&x.x)fill.push([x.q,x.a,x.x,m])});
+    d.order.forEach(x=>{const m=x.t&&x.t[N];if(m&&x.s)order.push([x.s,m,x.alt||[]])});
+    d.situation.forEach(x=>{const m=x.t&&x.t[N];if(m&&x.p&&x.a&&x.x)sit.push([x.p,x.a,x.x,m])});
+  });
+  return{words,fill,order,sit};
+}
+/* data.js에 들어 있는 내장 스페인어 데이터 (모국어가 한국어일 때만, 외부 파일이 없을 때 대신 사용) */
+function builtin(lv,tgt){
+  if(tgt!=="es"||me.native_lang!=="ko"||!ES_WORDS[lv])return null;
+  return{words:ES_WORDS[lv].map(x=>[x[0],x[1]]),fill:(ES_FILL[lv]||[]).slice(),order:(ES_ORDER[lv]||[]).map(o=>[o[0],o[1],[]]),sit:(ES_SIT[lv]||[]).slice()};
+}
+/* 모든 테이블은 [배울 언어 단어, 내 모국어 뜻] 순서로 통일 (단어=0번, 뜻=1번) */
+async function loadLevelData(lv,tgt=TARGET){
+  const key=tgt+"_"+lv,ck=key+"_"+me.native_lang;
+  if(KLOADED[ck]&&WORDS[key])return true;
+  let ds=await getAll(LURL(tgt,lv));
+  if(!ds.length&&LEGACY[key])ds=await getAll(LEGACY[key]);
+  let bank=ds.length?buildBank(ds,me.native_lang):null;
+  if(!bank||!bank.words.length)bank=builtin(lv,tgt);
+  if(!bank||!bank.words.length)return false;
+  WORDS[key]=bank.words;FILL[key]=bank.fill;ORDER[key]=bank.order;SIT[key]=bank.sit;KLOADED[ck]=true;return true;
+}
+function pickTarget(user){
+  let s=null;try{s=localStorage.getItem(tgtKey())}catch(e){}
+  const m=((user&&user.user_metadata)||{}).learn_lang,ok=v=>TLANGS.includes(v)&&v!==me.native_lang;
+  return ok(s)?s:ok(m)?m:DEFT(me.native_lang);
+}
+function renderTargetSel(){
+  const s=$("#hlearn");if(!s||!me)return;
+  s.innerHTML=TLANGS.map(c=>`<option value="${c}"${c===me.native_lang?" disabled":""}${c===TARGET?" selected":""}>${LANG[c]}</option>`).join("");
 }
 async function setTrack(){
-  let s=null;try{s=localStorage.getItem(isKo()?"klv":"lv")}catch(e){}
-  LV=isKo()?(KLEVELS.some(l=>l[0]===s&&l[3])?s:"T1"):(s&&LEVELS.some(l=>l[0]===s)?s:"A1");
-  if(isKo())await loadLevelData(LV);
+  let s=null;try{s=localStorage.getItem(lvKey())}catch(e){}
+  LV=isKo()?(KLEVELS.some(l=>l[0]===s)?s:"T1"):(s&&LEVELS.some(l=>l[0]===s)?s:"A1");
+  loadSrs();renderTargetSel();
+  await loadLevelData(LV);
   renderLevels();
+}
+/* 내 모국어와 같은 언어는 '배울 언어'에서 고를 수 없게 막아요 */
+function lockSame(nSel,tSel){
+  if(!nSel||!tSel)return;
+  [...tSel.options].forEach(o=>{o.disabled=o.value===nSel.value});
+  if(tSel.value===nSel.value)tSel.value=DEFT(nSel.value);
+}
+/* 단어장에 담긴 단어는 언어 표시가 없어서, 글자 모양으로 읽을 음성을 추정해요 */
+function wlang(w){
+  if(/[가-힣]/.test(w))return"ko-KR";
+  if(/[áéíóúñü¿¡]/i.test(w))return"es-ES";
+  if(TARGET!=="ko")return TL();
+  return me.native_lang==="en"?"es-ES":me.native_lang==="es"?"en-US":"es-ES";
 }
 const SEEN={};
 function drawN(list,key,n){const s=SEEN[key]||(SEEN[key]=[]);let f=list.filter(x=>!s.includes(x));if(f.length<n){s.length=0;f=list}const o=shuffle(f).slice(0,n);s.push(...o);return o}
@@ -99,7 +163,7 @@ $("#go").onclick=async()=>{
   $("#go").disabled=true;
   let r;
   if(signup){
-    r=await db.auth.signUp({email,password,options:{data:{display_name:$("#name").value.trim(),native_lang:$("#lang").value}}});
+    r=await db.auth.signUp({email,password,options:{data:{display_name:$("#name").value.trim(),native_lang:$("#lang").value,learn_lang:$("#learn").value}}});
     if(!r.error&&!r.data.session){err.textContent="가입 확인 메일을 보냈어요. 메일의 링크를 누른 뒤 로그인해 주세요.";$("#go").disabled=false;return}
   }else{
     r=await db.auth.signInWithPassword({email,password});
@@ -111,6 +175,8 @@ $("#go").onclick=async()=>{
 $("#out1").onclick=async()=>{if(!GUEST)await db.auth.signOut();location.reload()};
 $("#guest").onclick=async()=>{
   GUEST=true;me={id:null,display_name:"손님",native_lang:$("#glang").value,guest:true};
+  TARGET=$("#gtarget").value;if(TARGET===me.native_lang)TARGET=DEFT(me.native_lang);
+  try{localStorage.setItem(tgtKey(),TARGET)}catch(e){}
   $("#hello").textContent="체험 중이에요";setUI(me.native_lang);$("#out1").textContent="가입/로그인";
   $("#go-chat").style.display="none";$("#inv-home").style.display="none";
   initLocal();await loadVoc();await setTrack();show("s-home");
@@ -125,7 +191,7 @@ async function start(user){
     p=ins.data;
     try{const r=localStorage.getItem("ref");if(r){await db.rpc("redeem_invite",{code:r});localStorage.removeItem("ref")}}catch(e){}
   }
-  me=p;initLocal();$("#hello").textContent=me.display_name+"님, 안녕하세요";await loadHearts();await loadVoc();await setTrack();
+  me=p;TARGET=pickTarget(user);initLocal();$("#hello").textContent=me.display_name+"님, 안녕하세요";await loadHearts();await loadVoc();await setTrack();
   await loadFriends();setUI(me.native_lang);show("s-home");listen();
 }
 
@@ -136,14 +202,20 @@ document.querySelectorAll(".gcard[data-g]").forEach(b=>b.onclick=()=>openGame(b.
 $("#gback").onclick=()=>{leaveDuel();show("s-home")};
 $("#go-chat").onclick=async()=>{await loadFriends();friendsScreen()};
 $("#pback").onclick=()=>show("s-home");
+$("#hlearn").onchange=async e=>{
+  const v=e.target.value;if(!me||v===me.native_lang||!TLANGS.includes(v)){renderTargetSel();return}
+  TARGET=v;try{localStorage.setItem(tgtKey(),v)}catch(x){}
+  await setTrack();renderStats();
+};
 async function openGame(g){
   leaveDuel();$("#game-title").textContent=TITLES[g]+" · "+lvName();area.innerHTML="";show("s-game");
-  if(isKo()&&!WORDS[LV]&&!(await loadLevelData(LV))){area.innerHTML='<p class="empty">학습 데이터를 불러오지 못했어요.<br>인터넷 연결을 확인하고 다시 시도해 주세요.</p>';return}
+  if(!WORDS[K()]&&!(await loadLevelData(LV))){area.innerHTML='<p class="empty">이 언어·수준의 학습 데이터가 아직 없어요.<br>다른 수준이나 배울 언어를 골라 보세요.</p>';return}
+  if(["match","listen","duel"].includes(g)&&WORDS[K()].length<5){area.innerHTML='<p class="empty">이 수준의 문제는 아직 준비 중이에요.<br>다른 게임을 먼저 해 보세요.</p>';return}
   if(g!=="duel"){await loadHearts();if(HP.hearts<=0)return noHearts()}
   ({match:gMatch,fill:gFill,order:gOrder,duel:gDuel,listen:gListen,review:gReview,situation:gSituation})[g]();
 }
 function guard(tbl){
-  if((tbl||FILL)[LV])return false;
+  const tb=(tbl||FILL)[K()];if(tb&&tb.length)return false;
   area.innerHTML='<p class="empty">이 수준의 문제는 아직 준비 중이에요.<br>다른 게임을 먼저 해 보세요.</p>';return true;
 }
 function finish(score,total,again){
@@ -153,7 +225,7 @@ function finish(score,total,again){
 
 /* 1) 단어 짝 맞추기 */
 function gMatch(){
-  const t=me.native_lang==="ko"?0:1,n=1-t,set=drawN(WORDS[LV],"w"+LV,5);
+  const t=0,n=1,set=drawN(WORDS[K()],"w"+K(),5);
   let sel=null,found=0,miss=0;
   area.innerHTML='<p class="sub">같은 뜻끼리 짝을 지어 보세요</p><div class="grid2"><div id="L"></div><div id="R"></div></div><p class="sub" id="stat"></p>';
   const mk=(box,idx,side)=>shuffle(set.map((w,i)=>[w[idx],i])).forEach(([label,i])=>{
@@ -176,7 +248,7 @@ function gMatch(){
 /* 2) 빈칸 채우기 */
 function gFill(){
   if(guard())return;
-  const qs=drawN(FILL[LV],"f"+LV,5);let k=0,score=0;
+  const qs=drawN(FILL[K()],"f"+K(),5);let k=0,score=0;
   (function q(){
     if(k===qs.length)return finish(`${qs.length}문제 중 ${score}문제 정답`,qs.length,gFill);
     const [s,ans,wr,ko]=qs[k];
@@ -199,7 +271,7 @@ function gFill(){
 /* 3) 문장 순서 배열 */
 function gOrder(){
   if(guard(ORDER))return;
-  const qs=drawN(ORDER[LV],"o"+LV,4);let k=0,score=0;
+  const qs=drawN(ORDER[K()],"o"+K(),4);let k=0,score=0;
   (function q(){
     if(k===qs.length)return finish(`${qs.length}문제 중 ${score}문제 정답`,qs.length,gOrder);
     const [s,ko,alts]=qs[k];
@@ -221,7 +293,7 @@ function gOrder(){
 
 function gSituation(){
   if(guard(SIT))return;
-  const qs=drawN(SIT[LV],"s"+LV,3);let k=0,score=0;
+  const qs=drawN(SIT[K()],"s"+K(),3);let k=0,score=0;
   (function q(){
     if(k===qs.length)return finish(`${qs.length}문제 중 ${score}문제 정답`,qs.length,gSituation);
     const [p,ans,wr,ko]=qs[k];
@@ -245,7 +317,7 @@ function gSituation(){
 /* 4) 듣기 퀴즈 — 소리만 듣고 단어를 고르는 게임 (한국어 없이 진행) */
 function gListen(){
   if(!window.speechSynthesis){area.innerHTML='<p class="empty">이 브라우저는 음성 읽기를 지원하지 않아요.</p>';return}
-  const t=me.native_lang==="ko"?0:1,n=1-t,pool=WORDS[LV],qs=drawN(pool,"l"+LV,6);let k=0,score=0;
+  const t=0,n=1,pool=WORDS[K()],qs=drawN(pool,"l"+K(),6);let k=0,score=0;
   (function q(){
     if(k===qs.length)return finish(`${qs.length}문제 중 ${score}문제 정답`,qs.length,gListen);
     const w=qs[k],opts=shuffle([w[t],...shuffle(pool.filter(x=>x!==w)).slice(0,3).map(x=>x[t])]);
@@ -272,7 +344,7 @@ function gReview(){
     area.innerHTML='<div class="result"><h2>복습할 단어가 없어요</h2><p class="sub">게임에서 틀린 단어나 단어장에 담은 단어가<br>복습 시기에 맞춰 여기로 돌아와요.</p><button class="btn" id="gm">단어 짝 맞추기 하러 가기</button><button class="btn alt" id="home">홈으로</button></div>';
     $("#gm").onclick=()=>openGame("match");$("#home").onclick=()=>show("s-home");return;
   }
-  const n=me.native_lang==="ko"?1:0,ALL=Object.entries(WORDS).filter(([key])=>isKo()===(key[0]==="T")).flatMap(e=>e[1]);let k=0,score=0;
+  const n=1,ALL=Object.entries(WORDS).filter(([key])=>key.startsWith(TARGET+"_")).flatMap(e=>e[1]);let k=0,score=0;
   (function q(){
     if(k===due.length)return finish(`${due.length}문제 중 ${score}문제 정답`,due.length,gReview);
     const it=due[k],opts=shuffle([it.m,...shuffle([...new Set(ALL.map(x=>x[n]))].filter(m=>m!==it.m)).slice(0,3)]);
@@ -294,7 +366,7 @@ function gReview(){
 
 /* ---------- 발음 듣기 (브라우저 내장 음성, 무료) ---------- */
 function speak(text,lang){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=.9;speechSynthesis.speak(u)}catch(e){}}
-const TL=()=>me.native_lang==="ko"?"es-ES":"ko-KR";
+const TL=()=>LTTS[TARGET]||"en-US";
 
 /* ---------- 내 단어장 ---------- */
 let VOC=[];
@@ -328,7 +400,7 @@ function vocScreen(){
   $("#vrev").onclick=vocReview;
   VOC.forEach(v=>{
     const r=el(`<div class="vrow"><span><b>${txt(v.word)}</b> · ${txt(v.meaning)}</span><span><button class="link" data-a="s">🔊</button><button class="link" data-a="d">삭제</button></span></div>`);
-    r.querySelector('[data-a="s"]').onclick=()=>speak(v.word,TL());
+    r.querySelector('[data-a="s"]').onclick=()=>speak(v.word,wlang(v.word));
     r.querySelector('[data-a="d"]').onclick=async()=>{
       const error=GUEST?null:(await db.from("saved_words").delete().eq("id",v.id)).error;
       if(!error){VOC=VOC.filter(x=>x.id!==v.id);if(GUEST)gvSave();SRS=SRS.filter(x=>x.w!==v.word);saveSrs();vocCount();vocScreen()}};
@@ -341,7 +413,7 @@ function vocReview(){
     if(k>=cards.length){$("#vocab").innerHTML='<div class="result"><h2>복습 끝!</h2><button class="btn" id="vb">단어장으로</button></div>';$("#vb").onclick=vocScreen;return}
     const c=cards[k];
     $("#vocab").innerHTML=`<div class="bar"><i style="width:${k/cards.length*100}%"></i></div><button class="vcard ${flip?"back":""}" id="vc">${txt(flip?c.meaning:c.word)}<small>${flip?c.word:"눌러서 뜻 보기"}</small></button><button class="link" id="vs">🔊 듣기</button><div style="display:flex;gap:10px"><button class="btn alt" id="va">다시 볼래요</button><button class="btn" id="vk">알아요</button></div>`;
-    $("#vc").onclick=()=>{flip=!flip;r()};$("#vs").onclick=()=>speak(c.word,TL());
+    $("#vc").onclick=()=>{flip=!flip;r()};$("#vs").onclick=()=>speak(c.word,wlang(c.word));
     $("#va").onclick=()=>{cards.push(c);srsMark(c.word,c.meaning,false);k++;flip=false;r()};$("#vk").onclick=()=>{srsMark(c.word,c.meaning,true);addXp(3);k++;flip=false;r()};
   })();
 }
@@ -378,14 +450,14 @@ $("#inv-home").onclick=invite;
 /* ---------- 수준 선택 ---------- */
 function renderLevels(){
   const ks=isKo();
-  const L=ks?KLEVELS.map(l=>({k:l[0],btn:l[0].slice(1)+"급",name:l[1],desc:l[2],ok:l[3]})):LEVELS.map(l=>({k:l[0],btn:l[0],name:l[0]+" · "+l[1],desc:l[3],age:l[2],ok:true}));
+  const L=ks?KLEVELS.map(l=>({k:l[0],btn:l[0].slice(1)+"급",name:l[1],desc:l[2],ok:true})):LEVELS.map(l=>({k:l[0],btn:l[0],name:l[0]+" · "+l[1],desc:l[3],age:l[2],ok:true}));
   $("#lv").innerHTML=L.map(l=>`<button class="lvb ${l.k===LV?"on":""}" data-l="${l.k}" ${l.ok?"":"disabled"}>${l.btn}</button>`).join("");
   const c=L.find(x=>x.k===LV)||L[0];
   $("#lvinfo").innerHTML=`<b>${c.name}</b>`+(c.age?`<br>원어민 기준 비유: <b>${c.age}</b>`:"")+`<br><small>${c.desc}</small>`;
   const an=$("#agenote");if(an)an.style.display=ks?"none":"";
   document.querySelectorAll(".lvb").forEach(b=>b.onclick=async()=>{
-    if(b.disabled)return;LV=b.dataset.l;try{localStorage.setItem(ks?"klv":"lv",LV)}catch(e){}
-    if(ks)await loadLevelData(LV);renderLevels();
+    if(b.disabled)return;LV=b.dataset.l;try{localStorage.setItem(lvKey(),LV)}catch(e){}
+    renderLevels();await loadLevelData(LV);
   });
 }
 
@@ -396,9 +468,9 @@ function leaveDuel(){botTok++;clearTimeout(botTimer);if(duelCh){db.removeChannel
 /* 봇과 연습 대결 — 혼자서도 바로 시작 (문제당 8초) */
 function duelBot(){
   leaveDuel();const tok=botTok;
-  const t=me.native_lang==="ko"?0:1,n=1-t,pool=WORDS[LV],total=5,secs=8;
+  const t=0,n=1,pool=WORDS[K()],total=5,secs=8;
   const acc={A1:.85,A2:.8,B1:.7,B2:.65,C1:.6,C2:.55}[LV]||.7;
-  const qs=drawN(pool,"b"+LV,total);let k=0,score=0,bot=0;
+  const qs=drawN(pool,"b"+K(),total);let k=0,score=0,bot=0;
   area.innerHTML='<h2>봇과 연습 대결</h2><p class="sub" id="st"></p><div id="stage"></div>';
   const board=()=>`<div class="score"><span>나 ${score}점</span><span>🤖 봇 ${bot}점</span></div>`;
   (function q(){
@@ -454,29 +526,31 @@ function duelRoom(u,roomLvl=LV){
     if(host){
       $("#st").textContent="상대가 들어왔어요!";
       $("#stage").innerHTML='<button class="btn" id="st-go">대결 시작</button>';
-      $("#st-go").onclick=()=>{const rl=WORDS[roomLvl]?roomLvl:LV,p={lvl:rl,idxs:shuffle(WORDS[rl].map((_,i)=>i)).slice(0,total)};ch.send({type:"broadcast",event:"start",payload:p});begin(p)};
+      $("#st-go").onclick=async()=>{const rl=LV,key=TARGET+"_"+rl;if(!(await loadLevelData(rl))||WORDS[key].length<4){$("#st").textContent="이 수준의 문제는 아직 준비 중이에요.";return}const p={tgt:TARGET,lvl:rl,ws:shuffle(WORDS[key].map(x=>x[0])).slice(0,total)};ch.send({type:"broadcast",event:"start",payload:p});begin(p)};
     }else $("#st").textContent="상대가 들어왔어요. 시작을 기다리는 중…";
   })
   .on("broadcast",{event:"start"},({payload})=>begin(payload))
   .on("broadcast",{event:"score"},({payload})=>{opp=payload.score;oppDone=payload.done;if(started)upd();if(myDone&&oppDone)result()})
   .subscribe(s=>{if(s==="SUBSCRIBED")ch.track({name:me.display_name})});
-  function begin({lvl,idxs}){
+  async function begin({tgt,lvl,ws}){
     if(started)return;started=true;score=0;let k=0;
-    if(!WORDS[lvl]){$("#st").textContent="이 수준의 문제는 아직 준비 중이에요.";return}
-    const t=me.native_lang==="ko"?0:1,n=1-t,pool=WORDS[lvl];
+    const T=tgt||TARGET,okData=T!==me.native_lang&&await loadLevelData(lvl,T),pool=okData?WORDS[T+"_"+lvl]:null;
+    const qs=pool?(ws||[]).map(x=>pool.find(p=>p[0]===x)).filter(Boolean):[];
+    if(!qs.length){myDone=true;$("#st").textContent="";$("#stage").innerHTML=board()+'<p class="empty">'+(T===me.native_lang?"상대가 고른 언어가 내 모국어라서 이 대결에는 참여할 수 없어요.":"이 수준의 문제는 아직 준비 중이에요.")+'</p>';ch.send({type:"broadcast",event:"score",payload:{score:0,done:true}});return}
+    const tl=LTTS[T];
     (function q(){
-      if(k===idxs.length){myDone=true;$("#st").textContent="";if(oppDone)return result();$("#stage").innerHTML=board()+'<p class="empty">상대가 끝낼 때까지 기다리는 중…</p>';return}
-      const w=pool[idxs[k]];
-      const opts=shuffle([w[n],...shuffle(pool.filter(x=>x!==w)).slice(0,3).map(x=>x[n])]);
-      $("#st").textContent=`문제 ${k+1}/${idxs.length} · 수준 ${lvl}`;
-      $("#stage").innerHTML=board()+`<h2 class="q">${txt(w[t])}</h2><p class="sub">${txt(rm(w[t]).trim())} 알맞은 뜻을 골라 주세요</p><button class="link" id="dsp">🔊 듣기</button><div id="o"></div>`;$("#dsp").onclick=()=>speak(w[t],TL());
+      if(k===qs.length){myDone=true;$("#st").textContent="";if(oppDone)return result();$("#stage").innerHTML=board()+'<p class="empty">상대가 끝낼 때까지 기다리는 중…</p>';return}
+      const w=qs[k];
+      const opts=shuffle([w[1],...shuffle(pool.filter(x=>x!==w)).slice(0,3).map(x=>x[1])]);
+      $("#st").textContent=`문제 ${k+1}/${qs.length} · 수준 ${lvl}`;
+      $("#stage").innerHTML=board()+`<h2 class="q">${txt(w[0])}</h2><p class="sub">${txt(rm(w[0]).trim())} 알맞은 뜻을 골라 주세요</p><button class="link" id="dsp">🔊 듣기</button><div id="o"></div>`;$("#dsp").onclick=()=>speak(w[0],tl);
       opts.forEach(o=>{
         const b=el(`<button class="tile wide">${txt(o)}</button>`);
         b.onclick=()=>{
           const all=[...document.querySelectorAll("#o .tile")];all.forEach(x=>x.disabled=true);
-          const ok=o===w[n];if(ok)score+=10;b.classList.add(ok?"ok":"bad");
-          if(!ok)all.find(x=>x.textContent===w[n]).classList.add("ok");
-          k++;ch.send({type:"broadcast",event:"score",payload:{score,done:k===idxs.length}});
+          const ok=o===w[1];if(ok)score+=10;b.classList.add(ok?"ok":"bad");
+          if(!ok)all.find(x=>x.textContent===w[1]).classList.add("ok");
+          k++;ch.send({type:"broadcast",event:"score",payload:{score,done:k===qs.length}});
           upd();setTimeout(q,900);
         };
         $("#o").appendChild(b);
@@ -729,7 +803,17 @@ const TRL=[
 ["첫 메시지를 보내 보세요.","Send the first message.","Envía el primer mensaje."],["참여하기","Join","Unirse"],
 ["상대의 참여를 기다리고 있어요","Waiting for your friend to join","Esperando que tu amigo se una"],
 ["지금 참여할 수 있어요","You can join now","Puedes unirte ahora"],["제안이 만료됐어요","This proposal expired","La propuesta expiró"],
-["· 🎮 게임을 제안했어요","· 🎮 proposed a game","· 🎮 propuso un juego"],["· 새 메시지가 왔어요","· new message","· mensaje nuevo"]
+["· 🎮 게임을 제안했어요","· 🎮 proposed a game","· 🎮 propuso un juego"],["· 새 메시지가 왔어요","· new message","· mensaje nuevo"],
+["배울 언어","Language to learn","Idioma que quieres aprender"],
+["체험 모드 · 배울 언어","Trial mode · Language to learn","Modo de prueba · Idioma que quieres aprender"],
+["이 언어·수준의 학습 데이터가 아직 없어요.","Study data for this language and level isn't available yet.","Aún no hay datos de estudio para este idioma y nivel."],
+["다른 수준이나 배울 언어를 골라 보세요.","Try another level or language.","Prueba otro nivel u otro idioma."],
+["상대가 고른 언어가 내 모국어라서 이 대결에는 참여할 수 없어요.","Your opponent picked my native language, so I can't join this duel.","Tu rival eligió mi lengua materna, así que no puedo unirme a este duelo."],
+["일상생활과 간단한 공공시설 이용에 필요한 말","Everyday life and using simple public facilities","La vida diaria y el uso de servicios públicos sencillos"],
+["일상 대화와 자주 쓰는 사회적 표현","Everyday conversation and common social expressions","Conversación diaria y expresiones sociales comunes"],
+["공공시설 이용과 사회 전반의 대화","Using public facilities and talking about general social topics","Uso de servicios públicos y conversación sobre temas sociales"],
+["전문 분야의 내용을 이해하고 의견 표현","Understand specialized topics and express opinions","Entender temas especializados y expresar opiniones"],
+["고급 수준의 자연스럽고 정확한 의사소통","Fluent, precise communication at an advanced level","Comunicación fluida y precisa a nivel avanzado"]
 ];
 const MAPT={};TRL.forEach(([k,e,s])=>{MAPT[k]={en:e,es:s}});
 const KN={"한국어":["Korean","Coreano"]};
@@ -804,6 +888,7 @@ function setUI(l){
   try{localStorage.setItem("ui",UI)}catch(e){}
   document.documentElement.lang=UI;
   [$("#lang"),$("#glang")].forEach(x=>{if(x&&x.querySelector(`option[value="${UI}"]`))x.value=UI});
+  lockSame($("#lang"),$("#learn"));lockSame($("#glang"),$("#gtarget"));
   walk(document.body);
 }
 ["alert","confirm","prompt"].forEach(f=>{const o=window[f].bind(window);window[f]=(m,d)=>o(tr(String(m)),d)});

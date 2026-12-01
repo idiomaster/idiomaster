@@ -19,6 +19,8 @@
         <label for="name">이름</label><input id="name" autocomplete="nickname">
         <label for="lang">내 모국어</label>
         <select id="lang"><option value="en">English</option><option value="es">Español</option><option value="ko">한국어</option></select>
+        <label for="learn">배울 언어</label>
+        <select id="learn"><option value="ko">한국어</option><option value="en">English</option><option value="es">Español</option></select>
       </div>
       <label for="email">이메일</label><input id="email" type="email" autocomplete="email">
       <label for="pw">비밀번호 (6자 이상)</label><input id="pw" type="password" autocomplete="current-password">
@@ -26,7 +28,9 @@
       <div class="err" id="auth-err" role="alert"></div>
       <button class="link" id="toggle">처음이세요? 가입하기</button>
       <label for="glang">체험 모드 · 내 모국어</label>
-      <select id="glang"><option value="en">English (한국어 배우기)</option><option value="es">Español (한국어 배우기)</option><option value="ko">한국어 (스페인어 배우기)</option></select>
+      <select id="glang"><option value="en">English</option><option value="es">Español</option><option value="ko">한국어</option></select>
+      <label for="gtarget">체험 모드 · 배울 언어</label>
+      <select id="gtarget"><option value="ko">한국어</option><option value="en">English</option><option value="es">Español</option></select>
       <button class="btn alt" id="guest">가입 없이 먼저 체험하기</button>
     </main>
   </section>
@@ -38,6 +42,7 @@
       <p class="sub">내 수준을 고르고 게임으로 익혀 보세요</p>
       <div id="stats"></div>
       <div class="hprow"><span class="hp"></span><button class="link" id="inv-home">친구 초대하고 하트 +2</button></div>
+      <label for="hlearn">배울 언어</label><select id="hlearn"></select>
       <div class="lv" id="lv"></div><div class="lvinfo" id="lvinfo"></div>
       <p class="note" id="agenote">나이는 공식 기준이 아니라, 원어민 아이의 말 발달에 빗댄 대략적인 비유예요.</p>
       <button class="gcard" data-g="review"><b>오늘의 복습</b><span>복습할 단어가 아직 없어요</span></button>
