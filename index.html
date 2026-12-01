@@ -31,6 +31,9 @@ input,select{width:100%;border:1px solid var(--line);background:var(--surface);c
 .gcard b{font-size:18px;display:block}.gcard span{color:var(--sub);font-size:14px}
 .gcard[data-g=match],.gcard[data-g=listen]{background:var(--yellow)}.gcard[data-g=fill],.gcard[data-g=review]{background:var(--sage)}.gcard[data-g=situation]{background:var(--lav)}.gcard[data-g=order]{background:var(--lav)}
 .gcard[data-g=duel]{background:var(--surface);border:1px solid var(--line)}
+.gcard[data-g=dialog]{background:var(--yellow)}.gcard[data-g=mock]{background:var(--lav)}.gcard[data-g=grammar]{background:var(--sage)}.gcard[data-g=reading]{background:var(--yellow)}
+.pbox{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:12px 0;font-size:18px;line-height:1.8;white-space:pre-line}
+.exbox{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:8px 0}.exbox b{font-size:17px}
 .stats{display:flex;justify-content:space-between;font-size:15px;margin:2px 0 6px}
 .goal small{color:var(--sub)}.goal{margin-bottom:14px}
 .gnote{background:var(--surface);border:1px dashed var(--line);border-radius:14px;padding:10px 12px;margin-top:16px;font-size:14px;color:var(--sub)}
@@ -111,6 +114,10 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
       <button class="gcard" data-g="review"><b>오늘의 복습</b><span>복습할 단어가 아직 없어요</span></button>
       <button class="gcard" data-g="match"><b>단어 짝 맞추기</b><span>같은 뜻의 단어를 연결해요</span></button>
       <button class="gcard" data-g="listen"><b>듣기 퀴즈</b><span>소리를 듣고 알맞은 단어를 골라요</span></button>
+      <button class="gcard" data-g="grammar" data-k="1" style="display:none"><b>문법 학습</b><span>핵심 문법을 배우고 바로 연습해요</span></button>
+      <button class="gcard" data-g="reading" data-k="1" style="display:none"><b>읽기 연습</b><span>짧은 글을 읽고 문제를 풀어요</span></button>
+      <button class="gcard" data-g="dialog" data-k="1" style="display:none"><b>대화 듣기</b><span>대화를 듣고 알맞은 답을 골라요</span></button>
+      <button class="gcard" data-g="mock" data-k="1" style="display:none"><b>모의고사</b><span>듣기·읽기 실전 연습 · 첫 1회 무료</span></button>
       <button class="gcard" data-g="situation"><b>상황 대화</b><span>한마디에 알맞게 대답해요</span></button>
       <button class="gcard" data-g="fill"><b>빈칸 채우기</b><span>문장에 알맞은 표현을 골라요</span></button>
       <button class="gcard" data-g="order"><b>문장 순서 배열</b><span>흩어진 단어로 문장을 완성해요</span></button>
@@ -217,6 +224,7 @@ function renderStats(){
   const alive=PROG.last===dayStr()||PROG.last===dayStr(-1)?PROG.streak:0;
   const dx=PROG.day===dayStr()?PROG.dayXp:0,due=srsDue().length;
   st.innerHTML=`<div class="stats"><span>🔥 ${alive}일 연속</span><span>⭐ Lv.${Math.floor(PROG.xp/100)+1} · ${PROG.xp} XP</span></div><div class="goal"><small>오늘의 목표 ${Math.min(dx,GOAL)}/${GOAL} XP${dx>=GOAL?" ✓":""}</small><div class="bar"><i style="width:${Math.min(100,dx/GOAL*100)}%"></i></div></div>`;
+  document.querySelectorAll(".gcard[data-k]").forEach(c=>c.style.display=isKo()?"":"none");
   const r=document.querySelector('.gcard[data-g=review] span');if(r)r.textContent=due?`지금 복습할 단어 ${due}개`:"복습할 단어가 아직 없어요";
 }
 const guestNote=()=>GUEST?'<p class="gnote">체험 중이에요. 가입하면 대화·친구 대결을 쓸 수 있고, 단어장과 학습 기록도 계정에 저장돼요.</p>':"";
@@ -272,7 +280,7 @@ const ORDERX={
 Object.keys(WORDSX).forEach(k=>{WORDS[k].push(...WORDSX[k]);FILL[k].push(...FILLX[k]);ORDER[k].push(...ORDERX[k])});
 /* ---------- 한국어 학습 트랙 (영어/스페인어 사용자) · TOPIK 급수별 JSON ---------- */
 const KLEVELS=[["T1","TOPIK 1급","한글과 인사, 숫자, 가족, 음식처럼 가장 기본적인 말",true],["T2","TOPIK 2급","일상 대화, 쇼핑, 길 찾기처럼 생활 속 기본 표현",true],["T3","TOPIK 3급","직장·학교 생활과 감정, 일상 문제를 이야기하는 수준",true],["T4","TOPIK 4급","사회 이슈와 뉴스, 건강·경제 이야기를 이해하고 표현하는 수준",true],["T5","TOPIK 5급","사회·경제·학문 같은 주제를 논리적으로 이해하고 표현하는 수준",true],["T6","TOPIK 6급","정치·사회·학술 주제를 격식 있고 정확하게 이해하고 표현하는 수준",true]];
-const KFILES={T1:["data/topik1.json","data/topik1_b.json","data/topik1_c.json"],T2:["data/ko_T2.json"],T3:["data/ko_T3.json"],T4:["data/ko_T4.json"],T5:["data/topik5.json"],T6:["data/ko_T6.json"]},KLOADED={},ROMAN={};
+const KFILES={T1:["data/topik1.json","data/topik1_b.json","data/topik1_c.json"],T2:["data/ko_T2.json","data/topik2.json"],T3:["data/ko_T3.json","data/topik3.json"],T4:["data/ko_T4.json","data/topik4.json"],T5:["data/topik5.json"],T6:["data/ko_T6.json","data/topik6.json"]},KEXTRA={T1:["data/topik1_grammar.json","data/topik1_reading.json","data/topik1_listening.json"],T2:["data/topik2_grammar.json","data/topik2_reading.json","data/topik2_listening.json"]},GRAM={},READ={},LISTEN={},KLOADED={},ROMAN={};
 const isKo=()=>!!me&&me.native_lang!=="ko";            /* 한국어를 배우는 사용자인지 */
 const lvName=()=>isKo()?LV.slice(1)+"급":LV;
 const EASY=()=>LV==="A1"||LV==="T1"||LV==="T2";         /* 쉬운 수준은 모국어 힌트를 바로 보여줌 */
@@ -284,15 +292,20 @@ async function loadLevelData(lv){
   try{
     /* 첫 번째 파일은 필수, 나머지(확장 파일)는 없어도 앱이 동작해요 */
     const res=await Promise.all(KFILES[lv].map(async(u,i)=>{
-      try{const r=await fetch(u);if(!r.ok)throw 0;return await r.json()}catch(e){if(i===0)throw e;return null}
+      try{const r=await fetch(u);if(!r.ok)throw 0;return await r.json()}catch(e){return null}
     }));
-    const ds=res.filter(Boolean);
+    const ds=res.filter(d=>d&&d.words&&typeof d.words==="object"&&!Array.isArray(d.words));if(!ds.length)throw 0;
     const seen=new Set(),W=[];
-    ds.forEach(d=>Object.values(d.words||{}).flat().forEach(w=>{if(seen.has(w[0]))return;seen.add(w[0]);ROMAN[w[0]]=w[1];W.push([L==="es"?w[3]:w[2],w[0]])}));
+    ds.forEach(d=>Object.values(d.words||{}).flat().forEach(w=>{if(!Array.isArray(w)||w.length<4||typeof w[0]!=="string"||seen.has(w[0]))return;seen.add(w[0]);ROMAN[w[0]]=w[1];W.push([L==="es"?w[3]:w[2],w[0]])}));
     WORDS[lv]=W;
     FILL[lv]=ds.flatMap(d=>d.fill||[]).map(f=>[f[0],f[1],f[2],L==="es"?f[4]:f[3]]);
     ORDER[lv]=ds.flatMap(d=>d.order||[]).map(o=>[o[0],L==="es"?o[2]:o[1],o[3]||[]]);
     SIT[lv]=ds.flatMap(d=>d.situation||[]).map(x=>[x[0],x[1],x[2],L==="es"?x[4]:x[3]]);
+    /* 문법·읽기 확장 파일 (없어도 앱은 동작해요) */
+    const ex=await Promise.all((KEXTRA[lv]||[]).map(u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null)));
+    GRAM[lv]=ex.filter(Boolean).flatMap(d=>d.grammar||[]);
+    READ[lv]=ex.filter(Boolean).flatMap(d=>d.reading||[]);
+    LISTEN[lv]=ex.filter(Boolean).flatMap(d=>d.listening||[]);
     KLOADED[lv+L]=true;return true;
   }catch(e){return false}
 }
@@ -358,16 +371,17 @@ async function start(user){
 
 /* ---------- 홈 / 게임 ---------- */
 const area=$("#area");
-const TITLES={match:"단어 짝 맞추기",fill:"빈칸 채우기",order:"문장 순서 배열",duel:"대결 퀴즈",listen:"듣기 퀴즈",review:"오늘의 복습",situation:"상황 대화"};
+const TITLES={match:"단어 짝 맞추기",fill:"빈칸 채우기",order:"문장 순서 배열",duel:"대결 퀴즈",listen:"듣기 퀴즈",review:"오늘의 복습",situation:"상황 대화",grammar:"문법 학습",reading:"읽기 연습",dialog:"대화 듣기",mock:"모의고사"};
 document.querySelectorAll(".gcard[data-g]").forEach(b=>b.onclick=()=>openGame(b.dataset.g));
-$("#gback").onclick=()=>{leaveDuel();show("s-home")};
+$("#gback").onclick=()=>{leaveDuel();clearInterval(window.MOCKT);try{speechSynthesis.cancel()}catch(e){}show("s-home")};
 $("#go-chat").onclick=async()=>{await loadFriends();friendsScreen()};
 $("#pback").onclick=()=>show("s-home");
 async function openGame(g){
   leaveDuel();$("#game-title").textContent=TITLES[g]+" · "+lvName();area.innerHTML="";show("s-game");
   if(isKo()&&!WORDS[LV]&&!(await loadLevelData(LV))){area.innerHTML='<p class="empty">학습 데이터를 불러오지 못했어요.<br>인터넷 연결을 확인하고 다시 시도해 주세요.</p>';return}
-  if(g!=="duel"){await loadHearts();if(HP.hearts<=0)return noHearts()}
-  ({match:gMatch,fill:gFill,order:gOrder,duel:gDuel,listen:gListen,review:gReview,situation:gSituation})[g]();
+  clearInterval(window.MOCKT);
+  if(g!=="duel"&&g!=="mock"){await loadHearts();if(HP.hearts<=0)return noHearts()}
+  ({match:gMatch,fill:gFill,order:gOrder,duel:gDuel,listen:gListen,review:gReview,situation:gSituation,grammar:gGrammar,reading:gReading,dialog:gDialog,mock:gMock})[g]();
 }
 function guard(tbl){
   if((tbl||FILL)[LV])return false;
@@ -475,6 +489,174 @@ function gSituation(){
       $("#o").appendChild(b);
     });
   })();
+}
+
+
+/* 문법 학습 — 문법 카드(설명+예문)를 읽고 바로 연습 문제를 풀어요 */
+function gGrammar(){
+  const G=GRAM[LV];
+  if(!G||!G.length){area.innerHTML='<p class="empty">이 수준의 문법은 아직 준비 중이에요.<br>다른 게임을 먼저 해 보세요.</p>';return}
+  const L=me.native_lang==="es"?1:0,pts=drawN(G,"g"+LV,3);let k=0,score=0,total=0;
+  function card(){
+    if(k===pts.length)return finish(`${total}문제 중 ${score}문제 정답`,total,gGrammar);
+    const g=pts[k];
+    area.innerHTML=`<div class="bar"><i style="width:${k/pts.length*100}%"></i></div><h2 class="q">${txt(g.p)}</h2><p class="sub">${txt(g.e[L])}</p><div id="ex"></div><button class="btn" id="gram-go">연습 문제 풀기</button>`;
+    g.ex.forEach(x=>{
+      const b=el(`<div class="exbox"><b>${txt(x[0])}</b> <button class="link" aria-label="듣기">🔊</button><br><span class="sub">${txt(x[1+L])}</span></div>`);
+      b.querySelector("button").onclick=()=>speak(x[0],TL());$("#ex").appendChild(b);
+    });
+    $("#gram-go").onclick=()=>quiz(g);
+  }
+  card();
+  function quiz(g){
+    const qs=shuffle(g.q).slice(0,3);let i=0;
+    (function q(){
+      if(i===qs.length){k++;return card()}
+      const [s,ans,wr,en,es]=qs[i],tr=L?es:en;
+      area.innerHTML=`<div class="bar"><i style="width:${(k+i/qs.length)/pts.length*100}%"></i></div><p class="sub">${txt(g.p)}</p><h2 class="q">${txt(s.replace("___","＿＿＿"))}</h2>${EASY()?`<p class="sub">${txt(tr)}</p>`:`<button class="link" id="hint">힌트 보기</button><p class="sub" id="hintp" hidden>${txt(tr)}</p>`}<div id="o"></div><div class="fb" id="fb"></div>`;
+      if($("#hint"))$("#hint").onclick=()=>{$("#hintp").hidden=false;$("#hint").hidden=true};
+      shuffle([ans,...wr]).forEach(o=>{
+        const b=el(`<button class="tile wide">${txt(o)}</button>`);
+        b.onclick=()=>{
+          const all=[...document.querySelectorAll("#o .tile")];all.forEach(x=>x.disabled=true);
+          const ok=o===ans;total++;if(ok){score++;addXp(10)}b.classList.add(ok?"ok":"bad");if(!ok)spend();
+          if(!ok)all.find(x=>x.textContent===ans).classList.add("ok");
+          $("#fb").innerHTML=(ok?"정답이에요! ":"아쉬워요. ")+txt(s.replace("___",ans))+' <button class="link" id="spk">🔊 듣기</button>';$("#spk").onclick=()=>speak(s.replace("___",ans),TL());
+          const nx=el('<button class="btn">'+(i+1===qs.length?"다음 문법":"다음")+'</button>');nx.onclick=()=>{if(HP.hearts<=0)return noHearts();i++;q()};$("#fb").after(nx);
+        };
+        $("#o").appendChild(b);
+      });
+    })();
+  }
+}
+
+/* 읽기 연습 — 짧은 글(안내문·메모·일기)을 읽고 TOPIK 읽기 형식의 문제를 풀어요 */
+function gReading(){
+  const R=READ[LV];
+  if(!R||!R.length){area.innerHTML='<p class="empty">이 수준의 읽기 문제는 아직 준비 중이에요.<br>다른 게임을 먼저 해 보세요.</p>';return}
+  const L=me.native_lang==="es"?1:0,p=drawN(R,"r"+LV,1)[0],qs=p.q;let k=0,score=0;
+  area.innerHTML=`<h2 class="q">${txt(p.title)}</h2><div class="pbox" id="pt">${txt(p.text)}</div><button class="link" id="plisten">🔊 듣기</button><button class="link" id="ptr">번역 보기</button><div class="pbox" id="ptx" hidden style="font-size:15px;color:var(--sub)">${txt(L?p.es:p.en)}</div><div id="qa"></div>`;
+  $("#plisten").onclick=()=>speak(p.text.replace(/\n/g,". "),TL());
+  $("#ptr").onclick=()=>{const h=$("#ptx").hidden;$("#ptx").hidden=!h;$("#ptr").textContent=h?"번역 숨기기":"번역 보기"};
+  (function q(){
+    const box=$("#qa");
+    if(k===qs.length){box.innerHTML="";return finishRead()}
+    const [qk,ans,wr,en,es]=qs[k],tr=L?es:en;
+    box.innerHTML=`<div class="bar"><i style="width:${k/qs.length*100}%"></i></div><h2 class="q">${txt(qk)}</h2>${EASY()?`<p class="sub">${txt(tr)}</p>`:`<button class="link" id="hint">힌트 보기</button><p class="sub" id="hintp" hidden>${txt(tr)}</p>`}<div id="o"></div><div class="fb" id="fb"></div>`;
+    if($("#hint"))$("#hint").onclick=()=>{$("#hintp").hidden=false;$("#hint").hidden=true};
+    shuffle([ans,...wr]).forEach(o=>{
+      const b=el(`<button class="tile wide">${txt(o)}</button>`);
+      b.onclick=()=>{
+        const all=[...document.querySelectorAll("#o .tile")];all.forEach(x=>x.disabled=true);
+        const ok=o===ans;if(ok){score++;addXp(15)}b.classList.add(ok?"ok":"bad");if(!ok)spend();
+        if(!ok)all.find(x=>x.textContent===ans).classList.add("ok");
+        $("#fb").textContent=ok?"정답이에요!":"아쉬워요.";
+        const nx=el('<button class="btn">'+(k+1===qs.length?"결과 보기":"다음")+'</button>');nx.onclick=()=>{if(HP.hearts<=0)return noHearts();k++;q()};$("#fb").after(nx);
+      };
+      $("#o").appendChild(b);
+    });
+  })();
+  function finishRead(){finish(`${qs.length}문제 중 ${score}문제 정답`,qs.length,gReading)}
+}
+
+
+/* ---------- 대화 듣기 · 모의고사 ---------- */
+function speakSeq(lines,lang){try{speechSynthesis.cancel();lines.forEach((t,i)=>{const u=new SpeechSynthesisUtterance(t);u.lang=lang;u.rate=.85;u.pitch=i%2?1.35:1;speechSynthesis.speak(u)})}catch(e){}}
+const isPrem=()=>!!(me&&me.is_premium);
+const MKEY=()=>"mk_"+(me&&me.id||"guest")+"_"+LV;
+async function mockUsed(){
+  let n=0;try{n=+localStorage.getItem(MKEY())||0}catch(e){}
+  if(!GUEST&&me&&me.id){try{const r=await db.from("mock_attempts").select("id",{count:"exact",head:true}).eq("level",LV);if(!r.error&&typeof r.count==="number")n=Math.max(n,r.count)}catch(e){}}
+  return n;
+}
+async function mockRecord(){
+  try{localStorage.setItem(MKEY(),String((+localStorage.getItem(MKEY())||0)+1))}catch(e){}
+  if(!GUEST&&me&&me.id){try{await db.from("mock_attempts").insert({level:LV})}catch(e){}}
+}
+/* 대화 듣기 연습: 대화를 최대 2번 들려주고 질문에 답해요 */
+function gDialog(){
+  const D=LISTEN[LV];
+  if(!D||!D.length){area.innerHTML='<p class="empty">이 수준의 듣기 문제는 아직 준비 중이에요.<br>다른 게임을 먼저 해 보세요.</p>';return}
+  const L=me.native_lang==="es"?1:0,qs=drawN(D,"d"+LV,4);let k=0,score=0;
+  (function q(){
+    if(k===qs.length)return finish(`${qs.length}문제 중 ${score}문제 정답`,qs.length,gDialog);
+    const it=qs[k],[qk,ans,wr,en,es]=it.q,trq=L?es:en;let plays=0;
+    area.innerHTML=`<div class="bar"><i style="width:${k/qs.length*100}%"></i></div><h2 class="q">🎧 ${txt(qk)}</h2><button class="btn" id="dplay">▶ 듣기 (남은 횟수 2)</button>${EASY()?`<p class="sub">${txt(trq)}</p>`:`<button class="link" id="hint">힌트 보기</button><p class="sub" id="hintp" hidden>${txt(trq)}</p>`}<div id="o"></div><div class="fb" id="fb"></div>`;
+    $("#dplay").onclick=()=>{if(plays>=2)return;plays++;speakSeq(it.s,TL());$("#dplay").textContent=`▶ 듣기 (남은 횟수 ${2-plays})`;if(plays>=2)$("#dplay").disabled=true};
+    if($("#hint"))$("#hint").onclick=()=>{$("#hintp").hidden=false;$("#hint").hidden=true};
+    shuffle([ans,...wr]).forEach(o=>{
+      const b=el(`<button class="tile wide">${txt(o)}</button>`);
+      b.onclick=()=>{
+        try{speechSynthesis.cancel()}catch(e){}
+        const all=[...document.querySelectorAll("#o .tile")];all.forEach(x=>x.disabled=true);
+        const ok=o===ans;if(ok){score++;addXp(15)}else spend();
+        b.classList.add(ok?"ok":"bad");if(!ok)all.find(x=>x.textContent===ans).classList.add("ok");
+        $("#fb").innerHTML=(ok?"정답이에요! ":"아쉬워요. ")+`<div class="pbox" style="font-size:15px">${it.s.map(txt).join("\n")}</div><span class="sub">${txt(it.t[L])}</span>`;
+        const nx=el('<button class="btn">'+(k+1===qs.length?"결과 보기":"다음")+'</button>');nx.onclick=()=>{if(HP.hearts<=0)return noHearts();k++;q()};$("#fb").after(nx);
+      };
+      $("#o").appendChild(b);
+    });
+  })();
+}
+/* 모의고사: 듣기 → 읽기, 구역별 제한 시간, 마지막에 채점 (첫 1회 무료, 이후 구독 회원) */
+async function gMock(){
+  const LS=LISTEN[LV],R=READ[LV];
+  if(!LS||!LS.length||!R||!R.length){area.innerHTML='<p class="empty">이 수준의 모의고사는 아직 준비 중이에요.<br>다른 게임을 먼저 해 보세요.</p>';return}
+  const used=await mockUsed();
+  if(used>=1&&!isPrem()){
+    area.innerHTML=`<div class="result"><h2>무료 모의고사를 이미 사용했어요</h2><p class="sub">모의고사는 첫 1회가 무료예요. 2회차부터는 구독 회원이 이용할 수 있어요.</p><button class="btn" id="sub">구독 안내 보기</button><button class="btn alt" id="home">홈으로</button></div>`;
+    $("#sub").onclick=()=>alert("구독 결제는 곧 열릴 예정이에요. 조금만 기다려 주세요!");$("#home").onclick=()=>show("s-home");return;
+  }
+  const L=me.native_lang==="es"?1:0,nl=Math.min(10,LS.length);
+  const li=shuffle(LS).slice(0,nl).map(x=>({sec:0,lines:x.s,q:x.q,t:x.t[L]}));
+  const ri=[];shuffle(R).forEach(p=>{if(ri.length<10)p.q.forEach(q=>ri.push({sec:1,p,q}))});
+  const secs=[{name:"듣기",items:li,time:li.length*80},{name:"읽기",items:ri,time:ri.length*90}];
+  area.innerHTML=`<h2>TOPIK I 모의고사 · ${txt(lvName())}</h2><p class="sub">듣기 ${li.length}문항 · 읽기 ${ri.length}문항</p><p class="sub">구역마다 제한 시간이 있어요. 풀고 나면 이전 문제로 돌아갈 수 없어요. 듣기는 문제마다 2번까지 들을 수 있어요.</p><p class="sub">${isPrem()?"구독 회원 · 횟수 제한 없음":(used===0?"첫 1회 무료 체험이에요.":"")}</p><button class="btn" id="mstart">시작하기</button>`;
+  $("#mstart").onclick=async()=>{await mockRecord();si=0;startSec()};
+  const rec=[];let si=0,ii=0,left=0,sel=null;
+  function startSec(){
+    clearInterval(window.MOCKT);
+    if(si===secs.length)return result();
+    ii=0;left=secs[si].time;
+    if(si>0){area.innerHTML=`<div class="result"><h2>${txt(secs[si].name)} 시험을 시작해요</h2><p class="sub">준비가 되면 시작을 눌러 주세요.</p><button class="btn" id="nsec">시작</button></div>`;$("#nsec").onclick=run;return}
+    run();
+  }
+  function run(){window.MOCKT=setInterval(tick,1000);showItem()}
+  const fmt=t=>String(Math.floor(t/60)).padStart(2,"0")+":"+String(t%60).padStart(2,"0");
+  function tick(){
+    if(!$("#mtime")){clearInterval(window.MOCKT);return}
+    left--;$("#mtime").textContent="남은 시간 "+fmt(Math.max(left,0));
+    if(left<=0){const sc=secs[si];for(;ii<sc.items.length;ii++)rec.push({it:sc.items[ii],pick:null});si++;startSec()}
+  }
+  function showItem(){
+    const sc=secs[si];
+    if(ii===sc.items.length){si++;return startSec()}
+    const it=sc.items[ii],[qk,ans,wr,en,es]=it.q;sel=null;let plays=0;
+    area.innerHTML=`<div class="sub" style="display:flex;justify-content:space-between"><span>${txt(sc.name)} · ${ii+1}/${sc.items.length}번</span><span id="mtime">남은 시간 ${fmt(left)}</span></div><div class="bar"><i style="width:${ii/sc.items.length*100}%"></i></div>`+
+      (it.sec===0?`<button class="btn" id="dplay">▶ 듣기 (남은 횟수 2)</button>`:`<div class="pbox" style="font-size:16px">${txt(it.p.text)}</div>`)+
+      `<h2 class="q">${txt(qk)}</h2><div id="o"></div><button class="btn" id="mnext" disabled>다음</button>`;
+    if(it.sec===0)$("#dplay").onclick=()=>{if(plays>=2)return;plays++;speakSeq(it.lines,TL());$("#dplay").textContent=`▶ 듣기 (남은 횟수 ${2-plays})`;if(plays>=2)$("#dplay").disabled=true};
+    shuffle([ans,...wr]).forEach(o=>{
+      const b=el(`<button class="tile wide">${txt(o)}</button>`);
+      b.onclick=()=>{document.querySelectorAll("#o .tile").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");sel=o;$("#mnext").disabled=false};
+      $("#o").appendChild(b);
+    });
+    $("#mnext").onclick=()=>{try{speechSynthesis.cancel()}catch(e){}rec.push({it,pick:sel});ii++;showItem()};
+  }
+  function result(){
+    clearInterval(window.MOCKT);try{speechSynthesis.cancel()}catch(e){}
+    const sc=[0,1].map(i=>{const r=rec.filter(x=>x.it.sec===i);return[r.filter(x=>x.pick===x.it.q[1]).length,r.length]});
+    const ok=sc[0][0]+sc[1][0],tot=sc[0][1]+sc[1][1],est=Math.round(ok/tot*200);
+    const lvl=est>=140?"2급 수준 (합격선 140점)":est>=80?"1급 수준 (합격선 80점)":"1급 합격선(80점) 미만";
+    addXp(ok*3);
+    const wrong=rec.filter(x=>x.pick!==x.it.q[1]);
+    area.innerHTML=`<div class="result" style="margin-top:20px"><h2>모의고사 결과</h2><p class="sub">예상 점수 ${est}점 (200점 만점)</p><p class="sub">${txt(lvl)}</p><p class="sub">듣기 ${sc[0][0]}/${sc[0][1]} · 읽기 ${sc[1][0]}/${sc[1][1]}</p><p class="sub">짧은 모의고사라서 실제 점수와 차이가 있을 수 있어요.</p></div><div id="wl"></div><button class="btn alt" id="home">홈으로</button>${isPrem()?"":'<p class="gnote">모의고사는 첫 1회만 무료예요. 2회차부터는 구독 회원이 이용할 수 있어요.</p>'}`;
+    wrong.forEach(x=>{
+      const q=x.it.q;
+      $("#wl").appendChild(el(`<div class="exbox"><b>${txt(q[0])}</b><br><span class="sub">내 답: ${x.pick?txt(x.pick):"—"} · 정답: ${txt(q[1])}</span></div>`));
+    });
+    $("#home").onclick=()=>show("s-home");
+  }
 }
 
 /* 4) 듣기 퀴즈 — 소리만 듣고 단어를 고르는 게임 (한국어 없이 진행) */
@@ -908,7 +1090,30 @@ const TRL=[
 ["인터넷 연결을 확인하고 다시 시도해 주세요.","Check your internet connection and try again.","Revisa tu conexión a internet e inténtalo de nuevo."],
 ["이 수준의 문제는 아직 준비 중이에요.","Questions for this level are still being prepared.","Las preguntas de este nivel aún están en preparación."],
 ["다른 게임을 먼저 해 보세요.","Try another game first.","Prueba primero otro juego."],
-["완료!","Done!","¡Listo!"],["다시 하기","Play again","Jugar otra vez"],
+["문법 학습","Grammar","Gramática"],["읽기 연습","Reading practice","Práctica de lectura"],
+["핵심 문법을 배우고 바로 연습해요","Learn key grammar and practice right away","Aprende gramática clave y practícala enseguida"],
+["짧은 글을 읽고 문제를 풀어요","Read short texts and answer questions","Lee textos cortos y responde preguntas"],
+["연습 문제 풀기","Start practice","Empezar a practicar"],["번역 보기","Show translation","Ver traducción"],["번역 숨기기","Hide translation","Ocultar traducción"],
+["힌트 보기","Show hint","Ver pista"],["다음 문법","Next grammar point","Siguiente punto gramatical"],
+["이 수준의 문법은 아직 준비 중이에요.","Grammar for this level is coming soon.","La gramática de este nivel estará disponible pronto."],
+["이 수준의 읽기 문제는 아직 준비 중이에요.","Reading questions for this level are coming soon.","Las preguntas de lectura de este nivel estarán disponibles pronto."],
+["아쉬워요.","Not quite.","Casi."],["TOPIK I 모의고사","TOPIK I Mock exam","Examen de práctica TOPIK I"],["대화 듣기","Dialogue listening","Escuchar diálogos"],["모의고사","Mock exam","Examen de práctica"],
+["대화를 듣고 알맞은 답을 골라요","Listen to a dialogue and choose the answer","Escucha un diálogo y elige la respuesta"],
+["듣기·읽기 실전 연습 · 첫 1회 무료","Listening & reading test practice · First attempt free","Práctica de escucha y lectura · Primer intento gratis"],
+["이 수준의 듣기 문제는 아직 준비 중이에요.","Listening questions for this level are coming soon.","Las preguntas de escucha de este nivel estarán disponibles pronto."],
+["이 수준의 모의고사는 아직 준비 중이에요.","The mock exam for this level is coming soon.","El examen de práctica de este nivel estará disponible pronto."],
+["무료 모의고사를 이미 사용했어요","You've already used your free mock exam","Ya usaste tu examen de práctica gratuito"],
+["모의고사는 첫 1회가 무료예요. 2회차부터는 구독 회원이 이용할 수 있어요.","The first mock exam is free. From the second attempt, it's for subscribers.","El primer examen de práctica es gratis. Desde el segundo intento es para suscriptores."],
+["구독 안내 보기","See subscription info","Ver información de suscripción"],
+["구독 결제는 곧 열릴 예정이에요. 조금만 기다려 주세요!","Subscriptions will open soon. Please wait a little!","Las suscripciones se abrirán pronto. ¡Espera un poco!"],
+["구역마다 제한 시간이 있어요. 풀고 나면 이전 문제로 돌아갈 수 없어요. 듣기는 문제마다 2번까지 들을 수 있어요.","Each section has a time limit. You can't go back to earlier questions. In listening, you can play each question up to 2 times.","Cada sección tiene un límite de tiempo. No puedes volver a preguntas anteriores. En la escucha, puedes oír cada pregunta hasta 2 veces."],
+["구독 회원 · 횟수 제한 없음","Subscriber · Unlimited attempts","Suscriptor · Intentos ilimitados"],["첫 1회 무료 체험이에요.","This is your free first attempt.","Este es tu primer intento gratuito."],
+["시작하기","Start","Empezar"],["시작","Start","Empezar"],["준비가 되면 시작을 눌러 주세요.","Press Start when you're ready.","Pulsa Empezar cuando estés listo."],
+["모의고사 결과","Mock exam results","Resultados del examen de práctica"],
+["짧은 모의고사라서 실제 점수와 차이가 있을 수 있어요.","This is a short mock exam, so it may differ from your real score.","Es un examen corto, por lo que puede diferir de tu puntuación real."],
+["2급 수준 (합격선 140점)","Level 2 (cutoff 140)","Nivel 2 (corte 140)"],["1급 수준 (합격선 80점)","Level 1 (cutoff 80)","Nivel 1 (corte 80)"],["1급 합격선(80점) 미만","Below the Level 1 cutoff (80)","Por debajo del corte del nivel 1 (80)"],
+["듣기 시험을 시작해요","Starting the listening section","Comienza la sección de escucha"],["읽기 시험을 시작해요","Starting the reading section","Comienza la sección de lectura"],
+["모의고사는 첫 1회만 무료예요. 2회차부터는 구독 회원이 이용할 수 있어요.","Only the first mock exam is free. From the second attempt, it's for subscribers.","Solo el primer examen es gratis. Desde el segundo intento es para suscriptores."],["완료!","Done!","¡Listo!"],["다시 하기","Play again","Jugar otra vez"],
 ["같은 뜻끼리 짝을 지어 보세요","Pair up words with the same meaning","Une los pares con el mismo significado"],
 ["한국어 힌트 보기","Show hint","Ver pista"],["🔊 듣기","🔊 Listen","🔊 Escuchar"],
 ["결과 보기","See results","Ver resultado"],["다음","Next","Siguiente"],["확인","Check","Comprobar"],["내 답","My answer","Mi respuesta"],
@@ -979,6 +1184,13 @@ const RXT=[
  [/^오늘의 목표 (\d+)\/(\d+) XP( ✓)?$/,m=>({en:`Today's goal ${m[1]}/${m[2]} XP${m[3]||""}`,es:`Meta de hoy ${m[1]}/${m[2]} XP${m[3]||""}`})],
  [/^지금 복습할 단어 (\d+)개$/,m=>({en:`${m[1]} words to review now`,es:`${m[1]} palabras para repasar ahora`})],
  [/^친구와 메시지 \(받은 요청 (\d+)\)$/,m=>({en:`Friends & messages (${m[1]} new requests)`,es:`Amigos y mensajes (${m[1]} solicitudes nuevas)`})],
+ [/^듣기 (\d+)문항 · 읽기 (\d+)문항$/,m=>({en:`Listening ${m[1]} questions · Reading ${m[2]} questions`,es:`Escucha ${m[1]} preguntas · Lectura ${m[2]} preguntas`})],
+ [/^남은 시간 ([\d:]+)$/,m=>({en:`Time left ${m[1]}`,es:`Tiempo restante ${m[1]}`})],
+ [/^(듣기|읽기) · (\d+)\/(\d+)번$/,m=>({en:`${m[1]==="듣기"?"Listening":"Reading"} · ${m[2]}/${m[3]}`,es:`${m[1]==="듣기"?"Escucha":"Lectura"} · ${m[2]}/${m[3]}`})],
+ [/^▶ 듣기 \(남은 횟수 (\d)\)$/,m=>({en:`▶ Play (${m[1]} plays left)`,es:`▶ Escuchar (${m[1]} veces restantes)`})],
+ [/^예상 점수 (\d+)점 \(200점 만점\)$/,m=>({en:`Estimated score ${m[1]} / 200`,es:`Puntuación estimada ${m[1]} / 200`})],
+ [/^듣기 (\d+)\/(\d+) · 읽기 (\d+)\/(\d+)$/,m=>({en:`Listening ${m[1]}/${m[2]} · Reading ${m[3]}/${m[4]}`,es:`Escucha ${m[1]}/${m[2]} · Lectura ${m[3]}/${m[4]}`})],
+ [/^내 답: (.*) · 정답: (.*)$/,m=>({en:`My answer: ${m[1]} · Correct: ${m[2]}`,es:`Mi respuesta: ${m[1]} · Correcta: ${m[2]}`})],
  [/^TOPIK (\d)급$/,m=>({en:`TOPIK Level ${m[1]}`,es:`TOPIK nivel ${m[1]}`})],
  [/^(\d)급$/,m=>({en:`Lv. ${m[1]}`,es:`Nv. ${m[1]}`})],
  [/^맞춘 짝 (\d+)\/5 · 실수 (\d+)번$/,m=>({en:`Pairs ${m[1]}/5 · Mistakes ${m[2]}`,es:`Pares ${m[1]}/5 · Errores ${m[2]}`})],
