@@ -1,0 +1,86 @@
+{
+"level": "T3",
+"words": {
+"직장과 학교": [
+["회의","hoeui","meeting","la reunión"],
+["면접","myeonjeop","interview","la entrevista de trabajo"],
+["결과","gyeolgwa","result","el resultado"],
+["성적","seongjeok","grades","las notas"],
+["서류","seoryu","documents","los documentos"],
+["일정","iljeong","schedule","el programa (el horario)"]
+],
+"감정과 관계": [
+["긴장","ginjang","nervousness","el nerviosismo"],
+["실망","silmang","disappointment","la decepción"],
+["부담","budam","burden","la carga"],
+["오해","ohae","misunderstanding","el malentendido"],
+["배려","baeryeo","consideration","la consideración"]
+],
+"생활과 사회": [
+["환경","hwangyeong","environment","el medio ambiente"],
+["교통","gyotong","traffic (transportation)","el tráfico (el transporte)"],
+["문화","munhwa","culture","la cultura"],
+["사고","sago","accident","el accidente"],
+["규칙","gyuchik","rule","la regla"]
+],
+"동사": [
+["신청하다","sincheonghada","to apply","solicitar"],
+["제출하다","jechulhada","to submit","entregar"],
+["비교하다","bigyohada","to compare","comparar"],
+["선택하다","seontaekada","to choose","elegir"],
+["설명하다","seolmyeonghada","to explain","explicar"],
+["이해하다","ihaehada","to understand","entender"],
+["취소하다","chwisohada","to cancel","cancelar"],
+["포기하다","pogihada","to give up","rendirse"]
+],
+"형용사": [
+["부족하다","bujokada","to be insufficient","ser insuficiente"],
+["필요하다","piryohada","to be necessary","ser necesario"],
+["중요하다","jungyohada","to be important","ser importante"],
+["어색하다","eosaekada","to be awkward","ser extraño (incómodo)"],
+["안전하다","anjeonhada","to be safe","ser seguro"],
+["다양하다","dayanghada","to be diverse","ser diverso"]
+]
+},
+"fill": [
+["저는 제주도에 가 본 ___ 있어요.","적이",["수가","줄이","뿐이"],"I have been to Jeju Island.","He estado en la isla de Jeju."],
+["길이 막히___ 때문에 늦었어요.","기",["는","던","게"],"I was late because of the traffic jam.","Llegué tarde por el atasco."],
+["한국어는 공부할___ 재미있어요.","수록",["때문","동안","정도"],"The more you study Korean, the more fun it is.","Cuanto más estudias coreano, más divertido es."],
+["한국에서 살다 보니 한국 음식을 좋아하___ 됐어요.","게",["고","면","지"],"As I lived in Korea, I came to like Korean food.","Al vivir en Corea, llegué a gustarme la comida coreana."],
+["늦을___ 봐 택시를 탔어요.","까",["지","수","것"],"I took a taxi because I was afraid of being late.","Tomé un taxi por miedo a llegar tarde."],
+["아이들이 잘 들을 수 있___ 크게 말해 주세요.","도록",["를","에서","까지"],"Please speak loudly so that the children can hear well.","Hable alto para que los niños puedan oír bien."],
+["열심히 공부했___ 시험에 떨어졌어요.","는데",["으러","으려고","도록"],"I studied hard, but I failed the exam.","Estudié mucho, pero reprobé el examen."],
+["문이 저절로 열___.","렸어요",["었어요","했어요","시켰어요"],"The door opened by itself.","La puerta se abrió sola."],
+["비가 와___ 소풍을 갈 거예요.","도",["는","에","와"],"Even if it rains, we will go on the picnic.","Aunque llueva, iremos de picnic."],
+["내일 오전에 입사 ___이 있어서 너무 긴장돼요.","면접",["문화","교통","규칙"],"I have a job interview tomorrow morning, so I'm very nervous.","Mañana por la mañana tengo una entrevista de trabajo y estoy muy nervioso."],
+["신호를 지키지 않으면 ___가 날 수 있어요.","사고",["성적","면접","일정"],"If you don't follow traffic signals, an accident can happen.","Si no respetas los semáforos, puede ocurrir un accidente."],
+["친구의 ___ 덕분에 힘든 시간을 잘 이겨 냈어요.","배려",["오해","실망","부담"],"Thanks to my friend's consideration, I got through a hard time.","Gracias a la consideración de mi amigo, superé un momento difícil."],
+["말을 잘못 전해서 서로 ___가 생겼어요.","오해",["일정","결과","서류"],"A misunderstanding arose between us because the message was passed on wrongly.","Surgió un malentendido entre nosotros porque el mensaje se transmitió mal."],
+["신청서와 필요한 ___를 내일까지 제출하세요.","서류",["긴장","배려","실망"],"Please submit the application and the necessary documents by tomorrow.","Entregue la solicitud y los documentos necesarios antes de mañana."],
+["표를 ___ 싶으면 오늘 안에 연락하세요.","취소하고",["취소하러","취소하게","취소하도록"],"If you want to cancel the ticket, contact us today.","Si quiere cancelar el boleto, comuníquese hoy mismo."]
+],
+"order": [
+["회의가 끝난 후에 같이 점심을 먹을까요","Shall we have lunch together after the meeting ends?","¿Almorzamos juntos cuando termine la reunión?",[]],
+["저는 한국에 가 본 적이 없어요","I have never been to Korea.","Nunca he estado en Corea.",[]],
+["비가 와도 약속을 취소하지 않을 거예요","Even if it rains, I won't cancel the appointment.","Aunque llueva, no cancelaré la cita.",[]],
+["시험 결과를 보고 크게 실망했어요","I was very disappointed when I saw the exam results.","Me decepcioné mucho al ver los resultados del examen.",[]],
+["서류를 제출하려면 신분증이 필요해요","You need an ID to submit the documents.","Para entregar los documentos se necesita una identificación.",[]],
+["한국 문화를 알수록 더 이해하게 돼요","The more I learn about Korean culture, the more I understand.","Cuanto más conozco la cultura coreana, más la comprendo.",[]],
+["친구가 늦을까 봐 먼저 가서 기다렸어요","I went first and waited because I was worried my friend would be late.","Fui primero y esperé por miedo a que mi amigo llegara tarde.",[]],
+["이번 주 일정을 다시 확인해 주세요","Please check this week's schedule again.","Por favor, revise de nuevo el programa de esta semana.",["다시 이번 주 일정을 확인해 주세요"]],
+["환경을 보호하기 위해 노력해야 해요","We have to make an effort to protect the environment.","Hay que esforzarse para proteger el medio ambiente.",[]],
+["너무 긴장해서 말이 잘 나오지 않았어요","I was so nervous that the words didn't come out well.","Estaba tan nervioso que no me salían las palabras.",[]]
+],
+"situation": [
+["면접 준비는 잘 되고 있어요?","네, 예상 질문을 연습하고 있어요.",["아니요, 어제 갔어요.","저는 회사원이에요.","오천 원이에요."],"Is your interview preparation going well?","¿Va bien la preparación de tu entrevista?"],
+["회의 시간을 바꿔도 될까요?","네, 다른 일정과 겹치지 않으면 괜찮아요.",["아니요, 한국 사람이에요.","서울에서 왔어요.","정말 맛있어요."],"Is it okay to change the meeting time?","¿Puedo cambiar la hora de la reunión?"],
+["발표 때 너무 긴장돼요. 어떻게 하면 좋을까요?","미리 여러 번 연습하면 도움이 될 거예요.",["내일 비가 올 거예요.","저는 학생이에요.","지하철로 갔어요."],"I get so nervous during presentations. What should I do?","Me pongo muy nervioso al presentar. ¿Qué debería hacer?"],
+["시험 결과가 어떻게 나왔어요?","기대보다 조금 낮아서 아쉬워요.",["삼 층에 있어요.","네, 맛있게 드세요.","내일 출발해요."],"How did your exam results turn out?","¿Cómo salieron los resultados de tu examen?"],
+["이 서류는 언제까지 내야 해요?","이번 금요일까지 제출하시면 됩니다.",["어제 샀어요.","저는 의사예요.","열 시에 일어나요."],"By when do I have to submit this document?","¿Para cuándo debo entregar este documento?"],
+["한국 생활은 불편하지 않아요?","처음에는 어색했지만 이제 많이 익숙해졌어요.",["오천 원이에요.","네, 두 명이에요.","병원이 아니에요."],"Isn't life in Korea inconvenient?","¿No te resulta incómoda la vida en Corea?"],
+["친구랑 오해가 생겼는데 어떻게 해야 할까요?","솔직하게 이야기해 보는 게 좋겠어요.",["공항에 가요.","저는 커피를 마셔요.","백 원이에요."],"A misunderstanding came up with my friend. What should I do?","Surgió un malentendido con mi amigo. ¿Qué debería hacer?"],
+["예약을 취소하고 싶은데요.","네, 예약 번호를 말씀해 주시겠어요?",["아니요, 학생이에요.","어제 영화를 봤어요.","이천 원이에요."],"I'd like to cancel my reservation.","Quisiera cancelar mi reserva."],
+["요즘 교통이 너무 복잡하지 않아요?","맞아요. 그래서 지하철로 다니고 있어요.",["저는 삼십 살이에요.","네, 감사합니다.","사과를 좋아해요."],"Isn't the traffic so complicated these days?","¿No está el tráfico muy complicado últimamente?"],
+["이 규칙을 지키지 않으면 어떻게 돼요?","벌금을 내야 할 수도 있어요.",["네, 맞아요.","서울에 살아요.","저는 학생이에요."],"What happens if you don't follow this rule?","¿Qué pasa si no se cumple esta regla?"]
+]
+}

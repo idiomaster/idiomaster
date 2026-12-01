@@ -1,0 +1,86 @@
+{
+"level": "T4",
+"words": {
+"직장과 경제": [
+["월급","wolgeup","salary","el sueldo"],
+["승진","seungjin","promotion","el ascenso"],
+["실업","sireop","unemployment","el desempleo"],
+["물가","mulga","prices (cost of living)","los precios (el costo de vida)"],
+["경기","gyeonggi","economy (business conditions)","la coyuntura económica"]
+],
+"사회와 미디어": [
+["뉴스","nyuseu","news","las noticias"],
+["여론","yeoron","public opinion","la opinión pública"],
+["광고","gwanggo","advertisement","la publicidad"],
+["정보","jeongbo","information","la información"],
+["소문","somun","rumor","el rumor"]
+],
+"건강과 생활": [
+["스트레스","seuteureseu","stress","el estrés"],
+["운동","undong","exercise","el ejercicio"],
+["영양","yeongyang","nutrition","la nutrición"],
+["수면","sumyeon","sleep","el sueño"],
+["피로","piro","fatigue","la fatiga"]
+],
+"동사": [
+["달성하다","dalseonghada","to achieve","alcanzar"],
+["극복하다","geukbokada","to overcome","superar"],
+["유지하다","yujihada","to maintain","mantener"],
+["추진하다","chujinhada","to push forward","impulsar"],
+["비판하다","bipanhada","to criticize","criticar"],
+["제공하다","jegonghada","to provide","proporcionar"],
+["변경하다","byeongyeonghada","to change (modify)","modificar"],
+["개선하다","gaeseonhada","to improve","mejorar"],
+["참석하다","chamseokada","to attend","asistir"]
+],
+"형용사": [
+["적절하다","jeokjeolhada","to be appropriate","ser adecuado"],
+["분명하다","bunmyeonghada","to be clear","ser claro"],
+["정확하다","jeonghwakada","to be accurate","ser exacto"],
+["뚜렷하다","duryeotada","to be distinct","ser nítido"],
+["충분하다","chungbunhada","to be sufficient","ser suficiente"],
+["불편하다","bulpyeonhada","to be uncomfortable","ser incómodo"]
+]
+},
+"fill": [
+["갑자기 비가 오는 ___ 경기가 취소됐어요.","바람에",["도록","려고","면서"],"The game was canceled because it suddenly rained.","El partido se canceló porque de repente se puso a llover."],
+["불을 켠 ___ 잠이 들었어요.","채로",["수로","번","개"],"I fell asleep with the light on.","Me quedé dormido con la luz encendida."],
+["길이 너무 막혀서 늦을 ___ 없었어요.","수밖에",["수만","데만","줄만"],"The roads were so jammed that I had no choice but to be late.","El tráfico estaba tan atascado que no tuve más remedio que llegar tarde."],
+["이 드라마는 한번 ___ 만해요.","볼",["본","보는","봐도"],"This drama is worth watching once.","Este drama vale la pena verlo una vez."],
+["그 식당은 맛있을 ___ 아니라 가격도 싸요.","뿐만",["때문","동안","정도"],"That restaurant is not only delicious but also cheap.","Ese restaurante no solo es rico, sino también barato."],
+["저는 아침에 일찍 일어나는 ___이에요.","편",["수","줄","번"],"I tend to get up early in the morning.","Suelo levantarme temprano por la mañana."],
+["숙제를 하___ 밤을 새웠어요.","느라고",["러","를","에서"],"I stayed up all night doing homework.","Pasé la noche en vela haciendo la tarea."],
+["계속 연습하___ 보면 실력이 늘 거예요.","다",["는","러","게"],"If you keep practicing, your skills will improve.","Si sigues practicando, tus habilidades mejorarán."],
+["이번 달부터 ___이 올라서 생활이 조금 편해졌어요.","월급",["여론","광고","소문"],"My salary went up from this month, so life has become a little easier.","Mi sueldo subió desde este mes y la vida se ha vuelto un poco más fácil."],
+["열심히 일한 덕분에 올해 ___했어요.","승진",["여론","수면","영양"],"Thanks to working hard, I got promoted this year.","Gracias a trabajar duro, me ascendieron este año."],
+["요즘 일이 너무 많아서 ___를 많이 받아요.","스트레스",["승진","물가","실업"],"I have so much work these days that I get a lot of stress.","Últimamente tengo tanto trabajo que sufro mucho estrés."],
+["밤에 잠을 못 자서 ___가 쌓였어요.","피로",["여론","영양","광고"],"I couldn't sleep at night, so fatigue built up.","No pude dormir por la noche y se me acumuló la fatiga."],
+["목표를 ___하려면 계획을 세워야 해요.","달성",["비판","제공","참석"],"To achieve the goal, you have to make a plan.","Para alcanzar la meta, hay que hacer un plan."],
+["어려움을 ___하고 성공한 이야기를 들었어요.","극복",["참석","변경","제공"],"I heard a story of someone who overcame difficulties and succeeded.","Escuché la historia de alguien que superó dificultades y tuvo éxito."],
+["회의 시간을 오후 두 시로 ___했습니다.","변경",["극복","비판","참석"],"We changed the meeting time to two in the afternoon.","Cambiamos la hora de la reunión a las dos de la tarde."]
+],
+"order": [
+["야근을 하는 바람에 약속에 늦었어요","I was late for the appointment because I worked overtime.","Llegué tarde a la cita porque hice horas extra.",[]],
+["이 영화는 한 번쯤 볼 만해요","This movie is worth watching at least once.","Esta película vale la pena verla al menos una vez.",[]],
+["저는 평소에 운동을 자주 하는 편이에요","I tend to exercise often.","Suelo hacer ejercicio con frecuencia.",["평소에 저는 운동을 자주 하는 편이에요"]],
+["물가가 올라서 생활비가 부담돼요","Prices have risen, so living costs are a burden.","Los precios han subido y los gastos de vida son una carga.",[]],
+["새로운 정보를 얻으려고 뉴스를 매일 봐요","I watch the news every day to get new information.","Veo las noticias todos los días para obtener información nueva.",[]],
+["스트레스를 풀기 위해 산책을 하고 있어요","I'm taking walks to relieve stress.","Estoy dando paseos para aliviar el estrés.",[]],
+["그 소문은 사실이 아닐 수도 있어요","That rumor might not be true.","Ese rumor podría no ser verdad.",[]],
+["계속 노력하다 보면 목표를 달성할 수 있을 거예요","If you keep trying, you will be able to achieve your goal.","Si sigues esforzándote, podrás alcanzar tu meta.",[]],
+["충분히 자지 못해서 하루 종일 피곤했어요","I couldn't sleep enough, so I was tired all day.","No dormí lo suficiente y estuve cansado todo el día.",[]],
+["회사는 직원들에게 다양한 복지를 제공하고 있어요","The company provides various benefits to its employees.","La empresa ofrece diversos beneficios a sus empleados.",[]]
+],
+"situation": [
+["요즘 물가가 너무 올라서 걱정이에요.","맞아요. 저도 장 볼 때마다 부담돼요.",["저는 학생이에요.","내일 출발해요.","오천 원이에요."],"Prices have gone up so much lately that I'm worried.","Los precios han subido tanto últimamente que me preocupa."],
+["승진 소식 들었어요. 축하해요!","고마워요. 열심히 일한 보람이 있네요.",["아니요, 한국 사람이에요.","어제 샀어요.","지하철로 가요."],"I heard the news about your promotion. Congratulations!","Me enteré de tu ascenso. ¡Felicidades!"],
+["스트레스를 풀려고 보통 뭐 해요?","음악을 들으면서 가볍게 산책해요.",["일곱 시예요.","네, 감사합니다.","공항에 갔어요."],"What do you usually do to relieve stress?","¿Qué sueles hacer para aliviar el estrés?"],
+["이번 회의에 참석할 수 있어요?","죄송하지만 다른 일정이 있어서 어려울 것 같아요.",["저는 의사예요.","사과를 좋아해요.","삼 층에 있어요."],"Can you attend this meeting?","¿Puedes asistir a esta reunión?"],
+["그 뉴스가 사실인지 확인해 봤어요?","아직요. 정확한 정보를 찾아보고 있어요.",["네, 두 명이에요.","병원이 멀어요.","열두 시예요."],"Have you checked whether that news is true?","¿Verificaste si esa noticia es verdadera?"],
+["요즘 피곤해 보여요. 무슨 일 있어요?","잠을 충분히 못 자서 그런가 봐요.",["서울에 살아요.","이천 원이에요.","내일 비가 와요."],"You look tired lately. Is something wrong?","Te ves cansado últimamente. ¿Pasa algo?"],
+["계약 조건을 조금 변경할 수 있을까요?","내부 검토를 거쳐서 내일까지 답변드리겠습니다.",["아니요, 학생이에요.","저는 커피를 마셔요.","백 원이에요."],"Could we change the contract terms a little?","¿Podríamos modificar un poco las condiciones del contrato?"],
+["건강을 유지하려면 어떻게 해야 해요?","규칙적으로 운동하고 영양을 골고루 섭취해야 해요.",["지금 세 시예요.","저는 삼십 살이에요.","네, 맛있어요."],"What should I do to stay healthy?","¿Qué debo hacer para mantenerme sano?"],
+["이 광고는 효과가 있을까요?","타깃이 분명하니까 기대해 볼 만해요.",["어제 영화를 봤어요.","오천 원이에요.","저는 회사원이에요."],"Do you think this advertisement will be effective?","¿Cree que este anuncio será eficaz?"],
+["어려운 상황을 어떻게 극복했어요?","주변 사람들의 도움이 컸어요.",["내일 만나요.","네, 두 개예요.","공원에 가요."],"How did you overcome the difficult situation?","¿Cómo superaste la situación difícil?"]
+]
+}
