@@ -1,0 +1,715 @@
+{
+"level": "T5",
+"words": {
+"사회와 정치": [
+[
+"국회",
+"gukhoe",
+"National Assembly",
+"el Parlamento"
+],
+[
+"선거",
+"seongeo",
+"election",
+"la elección"
+],
+[
+"투표",
+"tupyo",
+"vote",
+"la votación"
+],
+[
+"후보",
+"hubo",
+"candidate",
+"el candidato"
+],
+[
+"공약",
+"gongyak",
+"campaign pledge",
+"la promesa electoral"
+],
+[
+"여론",
+"yeoron",
+"public opinion",
+"la opinión pública"
+],
+[
+"언론",
+"eonron",
+"the press",
+"la prensa"
+],
+[
+"보도",
+"bodo",
+"news report",
+"el reportaje"
+],
+[
+"갈등",
+"galdeung",
+"conflict",
+"el conflicto"
+],
+[
+"반대",
+"bandae",
+"opposition",
+"la oposición"
+],
+[
+"찬성",
+"chanseong",
+"approval",
+"el apoyo"
+],
+[
+"논란",
+"nonran",
+"controversy",
+"la polémica"
+],
+[
+"비판",
+"bipan",
+"criticism",
+"la crítica"
+],
+[
+"사회적",
+"sahoejeok",
+"social",
+"social"
+],
+[
+"공동체",
+"gongdongche",
+"community",
+"la comunidad"
+],
+[
+"소외",
+"sooe",
+"alienation",
+"la marginación"
+],
+[
+"격차",
+"gyeokcha",
+"gap",
+"la brecha"
+],
+[
+"빈곤",
+"bingon",
+"poverty",
+"la pobreza"
+]
+],
+"경제와 노동": [
+[
+"고용",
+"goyong",
+"employment",
+"el empleo"
+],
+[
+"임금",
+"imgeum",
+"wages",
+"el salario"
+],
+[
+"근로자",
+"geunroja",
+"worker",
+"el trabajador"
+],
+[
+"노동",
+"nodong",
+"labor",
+"el trabajo"
+],
+[
+"비정규직",
+"bijeonggyujik",
+"non-regular worker",
+"el trabajador temporal"
+],
+[
+"정년",
+"jeongnyeon",
+"retirement age",
+"la edad de jubilación"
+],
+[
+"연금",
+"yeongeum",
+"pension",
+"la pensión"
+],
+[
+"저출산",
+"jeochulsan",
+"low birthrate",
+"la baja natalidad"
+],
+[
+"고령화",
+"goryeonghwa",
+"aging",
+"el envejecimiento"
+],
+[
+"인구 감소",
+"ingu gamso",
+"population decline",
+"el descenso de población"
+],
+[
+"침체",
+"chimche",
+"stagnation",
+"el estancamiento"
+],
+[
+"부동산",
+"budongsan",
+"real estate",
+"los bienes inmuebles"
+]
+],
+"과학과 환경": [
+[
+"탄소",
+"tanso",
+"carbon",
+"el carbono"
+],
+[
+"배출",
+"baechul",
+"emission",
+"la emisión"
+],
+[
+"재생 에너지",
+"jaesaeng eneoji",
+"renewable energy",
+"la energía renovable"
+],
+[
+"개발",
+"gaebal",
+"development",
+"el desarrollo"
+],
+[
+"보존",
+"bojon",
+"preservation",
+"la conservación"
+],
+[
+"훼손",
+"hweson",
+"damage",
+"el deterioro"
+],
+[
+"자동화",
+"jadonghwa",
+"automation",
+"la automatización"
+],
+[
+"정보화",
+"jeongbohwa",
+"informatization",
+"la informatización"
+],
+[
+"개인 정보",
+"gaein jeongbo",
+"personal information",
+"la información personal"
+],
+[
+"유출",
+"yuchul",
+"leak",
+"la filtración"
+],
+[
+"보안",
+"boan",
+"security",
+"la seguridad"
+]
+],
+"사고와 가치": [
+[
+"태도",
+"taedo",
+"attitude",
+"la actitud"
+],
+[
+"가치",
+"gachi",
+"value",
+"el valor"
+],
+[
+"신념",
+"sinnyeom",
+"belief",
+"la creencia"
+],
+[
+"윤리",
+"yunri",
+"ethics",
+"la ética"
+],
+[
+"도덕",
+"dodeok",
+"morality",
+"la moral"
+],
+[
+"다문화",
+"damunhwa",
+"multicultural",
+"multicultural"
+],
+[
+"공존",
+"gongjon",
+"coexistence",
+"la coexistencia"
+],
+[
+"정체성",
+"jeongcheseong",
+"identity",
+"la identidad"
+]
+],
+"동사 6": [
+[
+"간주하다",
+"ganjuhada",
+"to regard",
+"considerar"
+],
+[
+"추진하다",
+"chujinhada",
+"to push forward",
+"impulsar"
+],
+[
+"저하되다",
+"jeohadoeda",
+"to decline",
+"disminuir"
+],
+[
+"호전되다",
+"hojeondoeda",
+"to improve",
+"mejorar"
+],
+[
+"감당하다",
+"gamdanghada",
+"to handle",
+"soportar"
+],
+[
+"밝히다",
+"balghida",
+"to reveal",
+"revelar"
+],
+[
+"드러나다",
+"deureonada",
+"to be revealed",
+"revelarse"
+],
+[
+"거치다",
+"geochida",
+"to go through",
+"pasar por"
+],
+[
+"수반하다",
+"subanhada",
+"to accompany",
+"conllevar"
+]
+],
+"형용사 6": [
+[
+"막대하다",
+"makdaehada",
+"to be enormous",
+"ser enorme"
+],
+[
+"미흡하다",
+"miheuphada",
+"to be inadequate",
+"ser insuficiente"
+],
+[
+"상당하다",
+"sangdanghada",
+"to be considerable",
+"ser considerable"
+],
+[
+"복잡다단하다",
+"bokjapdadanhada",
+"to be intricate",
+"ser complejo"
+],
+[
+"현저하다",
+"hyeonjeohada",
+"to be remarkable",
+"ser notable"
+],
+[
+"부담스럽다",
+"budamseureopda",
+"to be burdensome",
+"ser una carga"
+],
+[
+"바람직하다",
+"baramjikhada",
+"to be desirable",
+"ser deseable"
+]
+],
+"부사와 표현": [
+[
+"급격히",
+"geupgyeokhi",
+"rapidly",
+"rápidamente"
+],
+[
+"꾸준히",
+"kkujunhi",
+"steadily",
+"constantemente"
+],
+[
+"다소",
+"daso",
+"somewhat",
+"algo"
+],
+[
+"상당히",
+"sangdanghi",
+"considerably",
+"considerablemente"
+],
+[
+"마땅히",
+"mattanghi",
+"properly",
+"debidamente"
+],
+[
+"이른바",
+"ireunba",
+"so-called",
+"el llamado"
+],
+[
+"이를테면",
+"ireultemyeon",
+"for example",
+"por ejemplo"
+],
+[
+"요컨대",
+"yokeondae",
+"in short",
+"en resumen"
+]
+]
+},
+"fill": [
+[
+"고민한 ___ 결정을 내렸어요.",
+"끝에",
+[
+"나머지",
+"는 바람에",
+"탓에"
+],
+"After much worrying, I made a decision.",
+"Tras mucho dudar, tomé una decisión."
+],
+[
+"이 문제가 해결되지 않는 ___ 회의를 끝낼 수 없어요.",
+"한",
+[
+"동안",
+"대로",
+"이상은"
+],
+"As long as this problem isn't solved, we can't end the meeting.",
+"Mientras este problema no se resuelva, no podemos terminar la reunión."
+],
+[
+"이 문제를 해결하___ 회의를 열었습니다.",
+"고자",
+[
+"느라고",
+"려면",
+"도록은"
+],
+"We held a meeting in order to solve this problem.",
+"Celebramos una reunión para resolver este problema."
+],
+[
+"계속 연습하___ 실력이 늘 거예요.",
+"다 보면",
+[
+"는 바람에",
+"기 때문에",
+"는데도"
+],
+"If you keep practicing, your skills will grow.",
+"Si sigues practicando, mejorarás."
+],
+[
+"너무 피곤해서 쓰러질 ___.",
+"지경이에요",
+[
+"뿐이에요",
+"셈이에요",
+"따름이에요"
+],
+"I'm so tired I could collapse.",
+"Estoy tan cansado que podría desplomarme."
+],
+[
+"준비 없이 가면 실패하___.",
+"기 십상이에요",
+[
+"는 편이에요",
+"ㄹ 만해요",
+"ㄹ 뿐이에요"
+],
+"Going unprepared makes failure likely.",
+"Ir sin preparación hace fácil fracasar."
+],
+[
+"많은 사람들이 지켜보는 ___ 경기가 시작됐습니다.",
+"가운데",
+[
+"덕분에",
+"대신에",
+"까닭에"
+],
+"The game started with many people watching.",
+"El partido empezó con mucha gente mirando."
+],
+[
+"이 제품은 가격이 저렴할___ 품질도 좋습니다.",
+"뿐더러",
+[
+"는데도",
+"이지만",
+"고자"
+],
+"This product is not only cheap but also of good quality.",
+"Este producto no solo es barato sino que además es de buena calidad."
+],
+[
+"후회하___ 차라리 도전해 보겠어요.",
+"느니",
+[
+"다가",
+"고자",
+"는 한"
+],
+"Rather than regret it, I'll try challenging it.",
+"En lugar de arrepentirme, preferiría intentarlo."
+],
+[
+"아시___ 요즘 경기가 좋지 않습니다.",
+"다시피",
+[
+"는 한",
+"는 가운데",
+"느니"
+],
+"As you know, the economy isn't good these days.",
+"Como sabe, la economía no va bien estos días."
+],
+[
+"그 일은 시간이 오래 걸리___ 비용도 많이 듭니다.",
+"거니와",
+[
+"느니",
+"고자",
+"다시피"
+],
+"That work takes a long time and also costs a lot.",
+"Ese trabajo tarda mucho y además cuesta mucho."
+]
+],
+"order": [
+[
+"고민한 끝에 결정을 내렸어요",
+"After much worrying, I made a decision.",
+"Tras mucho dudar, tomé una decisión.",
+[]
+],
+[
+"오랜 노력 끝에 시험에 합격했어요",
+"After long effort, I passed the exam.",
+"Tras un largo esfuerzo, aprobé el examen.",
+[]
+],
+[
+"이 문제가 해결되지 않는 한 회의를 끝낼 수 없어요",
+"As long as this problem isn't solved, we can't end the meeting.",
+"Mientras este problema no se resuelva, no podemos terminar la reunión.",
+[]
+],
+[
+"건강이 허락하는 한 계속 일하고 싶어요",
+"I want to keep working as long as my health allows.",
+"Quiero seguir trabajando mientras la salud me lo permita.",
+[]
+],
+[
+"이 문제를 해결하고자 회의를 열었습니다",
+"We held a meeting in order to solve this problem.",
+"Celebramos una reunión para resolver este problema.",
+[]
+],
+[
+"의견을 듣고자 설문 조사를 했습니다",
+"We conducted a survey to hear opinions.",
+"Hicimos una encuesta para escuchar opiniones.",
+[]
+],
+[
+"계속 연습하다 보면 실력이 늘 거예요",
+"If you keep practicing, your skills will grow.",
+"Si sigues practicando, mejorarás.",
+[]
+],
+[
+"한국에서 살다 보면 한국어가 늘어요",
+"If you live in Korea, your Korean improves.",
+"Si vives en Corea, tu coreano mejora.",
+[]
+],
+[
+"너무 피곤해서 쓰러질 지경이에요",
+"I'm so tired I could collapse.",
+"Estoy tan cansado que podría desplomarme.",
+[]
+],
+[
+"배가 고파서 쓰러질 지경이에요",
+"I'm so hungry I could faint.",
+"Tengo tanta hambre que podría desmayarme.",
+[]
+],
+[
+"준비 없이 가면 실패하기 십상이에요",
+"Going unprepared makes failure likely.",
+"Ir sin preparación hace fácil fracasar.",
+[]
+],
+[
+"무리하면 병나기 십상이에요",
+"If you overdo it, you're likely to get sick.",
+"Si te excedes, es fácil enfermar.",
+[]
+],
+[
+"많은 사람들이 지켜보는 가운데 경기가 시작됐습니다",
+"The game started with many people watching.",
+"El partido empezó con mucha gente mirando.",
+[]
+],
+[
+"비가 내리는 가운데 행사가 진행됐습니다",
+"The event proceeded amid the rain.",
+"El evento se desarrolló bajo la lluvia.",
+[]
+],
+[
+"이 제품은 가격이 저렴할뿐더러 품질도 좋습니다",
+"This product is not only cheap but also of good quality.",
+"Este producto no solo es barato sino que además es de buena calidad.",
+[]
+],
+[
+"그는 성실할뿐더러 실력도 뛰어납니다",
+"He is not only diligent but also highly skilled.",
+"No solo es diligente sino que además es muy hábil.",
+[]
+],
+[
+"후회하느니 차라리 도전해 보겠어요",
+"Rather than regret it, I'll try challenging it.",
+"En lugar de arrepentirme, preferiría intentarlo.",
+[]
+],
+[
+"기다리느니 차라리 걸어가겠어요",
+"Rather than wait, I'll walk.",
+"En lugar de esperar, prefiero caminar.",
+[]
+],
+[
+"아시다시피 요즘 경기가 좋지 않습니다",
+"As you know, the economy isn't good these days.",
+"Como sabe, la economía no va bien estos días.",
+[]
+],
+[
+"보시다시피 상황이 매우 심각합니다",
+"As you can see, the situation is very serious.",
+"Como puede ver, la situación es muy grave.",
+[]
+],
+[
+"그 일은 시간이 오래 걸리거니와 비용도 많이 듭니다",
+"That work takes a long time and also costs a lot.",
+"Ese trabajo tarda mucho y además cuesta mucho.",
+[]
+],
+[
+"그는 인품이 훌륭하거니와 능력도 뛰어납니다",
+"He has excellent character and is also very capable.",
+"Tiene un carácter excelente y además es muy capaz.",
+[]
+]
+],
+"situation": []
+}

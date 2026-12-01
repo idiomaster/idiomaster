@@ -1,0 +1,155 @@
+{
+"level": "T3",
+"reading": [
+{
+"title": "이웃과의 인사",
+"text": "요즘은 이웃과 인사를 하지 않는 사람이 많다. 하지만 엘리베이터에서 가볍게 인사하는 것만으로도 분위기가 훨씬 좋아진다. 이웃과 친해지면 급한 일이 생겼을 때 도움을 받을 수도 있다. 작은 인사부터 시작해 보는 것은 어떨까?",
+"en": "These days many people do not greet their neighbors. But just a light greeting in the elevator greatly improves the atmosphere. If you become close to your neighbors, you may also get help when something urgent arises. How about starting with a small greeting?",
+"es": "Hoy en día mucha gente no saluda a sus vecinos. Pero solo con un saludo ligero en el ascensor el ambiente mejora mucho. Si te haces cercano a tus vecinos, también puedes recibir ayuda cuando surja algo urgente. ¿Por qué no empezar con un pequeño saludo?",
+"q": [
+[
+"이 글에서 말하고 싶은 것은 무엇입니까?",
+"이웃과 가볍게 인사해 보자",
+[
+"이웃과 싸우지 말자",
+"엘리베이터를 타지 말자",
+"이사를 자주 하자"
+],
+"What does the writer want to say?",
+"¿Qué quiere decir el autor?"
+],
+[
+"이웃과 친해지면 무엇이 좋습니까?",
+"급할 때 도움을 받을 수 있다",
+[
+"돈을 벌 수 있다",
+"집값이 오른다",
+"소음이 줄어든다"
+],
+"What is good about being close to neighbors?",
+"¿Qué tiene de bueno ser cercano a los vecinos?"
+]
+]
+},
+{
+"title": "첫 월급",
+"text": "저는 지난달에 처음으로 월급을 받았습니다. 부모님께 드릴 선물을 사고 싶었는데 무엇이 좋을지 몰라서 한참 고민했습니다. 결국 두 분이 좋아하시는 따뜻한 겨울 목도리를 샀습니다. 선물을 받고 기뻐하시는 모습을 보니 정말 뿌듯했습니다.",
+"en": "Last month I received a salary for the first time. I wanted to buy a gift for my parents but did not know what would be good, so I worried for a long time. In the end I bought warm winter scarves that they both like. Seeing them delighted to receive the gift, I felt really proud.",
+"es": "El mes pasado recibí mi sueldo por primera vez. Quería comprar un regalo para mis padres, pero no sabía qué sería bueno y estuve dándole vueltas mucho tiempo. Al final compré unas bufandas de invierno que les gustan a ambos. Al verlos felices con el regalo, me sentí muy orgulloso.",
+"q": [
+[
+"이 사람은 무엇을 샀습니까?",
+"겨울 목도리",
+[
+"가방",
+"시계",
+"신발"
+],
+"What did this person buy?",
+"¿Qué compró esta persona?"
+],
+[
+"선물을 드린 후 기분은 어땠습니까?",
+"뿌듯했다",
+[
+"슬펐다",
+"화가 났다",
+"걱정스러웠다"
+],
+"How did this person feel after giving the gift?",
+"¿Cómo se sintió después de dar el regalo?"
+]
+]
+},
+{
+"title": "대중교통 이용",
+"text": "서울의 대중교통은 지하철과 버스가 서로 연결되어 있어서 편리하다. 교통카드 한 장이면 환승도 할 수 있고 요금도 할인된다. 다만 출퇴근 시간에는 사람이 너무 많아서 불편할 때가 있다. 그래서 가능하면 시간을 피해서 이용하는 것이 좋다.",
+"en": "Seoul's public transportation is convenient because the subway and buses are connected. With one transportation card you can transfer and also get a fare discount. However, during rush hour there are too many people and it can be uncomfortable. So it is better to avoid those times if possible.",
+"es": "El transporte público de Seúl es cómodo porque el metro y los autobuses están conectados. Con una sola tarjeta de transporte puedes hacer transbordo y obtener descuento en la tarifa. Sin embargo, en hora punta hay demasiada gente y a veces resulta incómodo. Por eso es mejor evitar esas horas si es posible.",
+"q": [
+[
+"교통카드의 장점은 무엇입니까?",
+"환승과 요금 할인이 된다",
+[
+"택시를 탈 수 있다",
+"무료로 탈 수 있다",
+"빨리 갈 수 있다"
+],
+"What is an advantage of the transportation card?",
+"¿Qué ventaja tiene la tarjeta de transporte?"
+],
+[
+"어떤 때 불편합니까?",
+"출퇴근 시간",
+[
+"주말 아침",
+"한밤중",
+"비 오는 날"
+],
+"When is it inconvenient?",
+"¿Cuándo resulta incómodo?"
+]
+]
+},
+{
+"title": "한국의 겨울 음식",
+"text": "한국의 겨울에는 따뜻한 국물 요리가 인기가 많다. 특히 추운 날에는 뜨거운 설렁탕이나 김치찌개를 먹으면 몸이 따뜻해진다. 또한 길거리에서 파는 붕어빵과 호떡도 겨울의 대표적인 간식이다. 이런 음식들은 값이 싸서 누구나 부담 없이 즐길 수 있다.",
+"en": "In Korean winter, hot soup dishes are very popular. Especially on cold days, eating hot seolleongtang or kimchi stew warms the body. Also, bungeoppang and hotteok sold on the street are typical winter snacks. These foods are cheap, so anyone can enjoy them without burden.",
+"es": "En el invierno coreano son muy populares los platos de caldo caliente. Sobre todo en días fríos, comer seolleongtang o guiso de kimchi calienta el cuerpo. Además, el bungeoppang y el hotteok que se venden en la calle son tentempiés típicos del invierno. Estas comidas son baratas, así que cualquiera puede disfrutarlas sin problema.",
+"q": [
+[
+"겨울 간식으로 소개된 것은 무엇입니까?",
+"붕어빵과 호떡",
+[
+"김밥과 떡볶이",
+"아이스크림",
+"냉면"
+],
+"Which winter snacks are introduced?",
+"¿Qué tentempiés de invierno se presentan?"
+],
+[
+"이 음식들의 공통점은 무엇입니까?",
+"값이 싸다",
+[
+"매우 맵다",
+"만들기 어렵다",
+"여름에 먹는다"
+],
+"What do these foods have in common?",
+"¿Qué tienen en común estas comidas?"
+]
+]
+},
+{
+"title": "봉사활동",
+"text": "저는 한 달에 한 번 양로원에서 봉사활동을 합니다. 처음에는 할머니, 할아버지들과 이야기하는 것이 어색했습니다. 그런데 자주 만나다 보니 이제는 서로 친구처럼 지냅니다. 봉사활동은 남을 돕는 일이지만 사실은 제가 더 많이 배우는 시간입니다.",
+"en": "Once a month I volunteer at a nursing home. At first it was awkward to talk with the grandmothers and grandfathers. But as we met often, now we are like friends. Volunteering is helping others, but in fact it is a time in which I learn even more.",
+"es": "Una vez al mes hago voluntariado en una residencia de ancianos. Al principio me resultaba raro hablar con las abuelas y los abuelos. Pero al verlos con frecuencia, ahora somos como amigos. El voluntariado es ayudar a otros, pero en realidad es un tiempo en el que yo aprendo más.",
+"q": [
+[
+"이 사람은 얼마나 자주 봉사활동을 합니까?",
+"한 달에 한 번",
+[
+"일주일에 한 번",
+"매일",
+"일 년에 한 번"
+],
+"How often does this person volunteer?",
+"¿Con qué frecuencia hace voluntariado esta persona?"
+],
+[
+"봉사활동에 대한 이 사람의 생각은 무엇입니까?",
+"자신이 더 많이 배운다",
+[
+"힘들어서 그만두고 싶다",
+"돈을 벌 수 있다",
+"시간이 아깝다"
+],
+"What does this person think about volunteering?",
+"¿Qué piensa esta persona del voluntariado?"
+]
+]
+}
+]
+}

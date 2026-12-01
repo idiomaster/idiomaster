@@ -1,0 +1,521 @@
+{
+"level": "T3",
+"grammar": [
+{
+"p": "-도록 (목적·정도)",
+"e": [
+"'So that ~ / to the extent that ~'. Purpose or degree.",
+"'Para que ~ / hasta ~'. Propósito o grado."
+],
+"ex": [
+[
+"늦지 않도록 일찍 일어났어요.",
+"I got up early so as not to be late.",
+"Me levanté temprano para no llegar tarde."
+],
+[
+"모두가 들을 수 있도록 크게 말해 주세요.",
+"Please speak loudly so that everyone can hear.",
+"Hable alto para que todos puedan oír."
+]
+],
+"q": [
+[
+"늦지 않___ 일찍 일어났어요.",
+"도록",
+[
+"으니까",
+"지만",
+"는데"
+],
+"I got up early so as not to be late.",
+"Me levanté temprano para no llegar tarde."
+],
+[
+"모두가 들을 수 있___ 크게 말해 주세요.",
+"도록",
+[
+"으니까",
+"지만",
+"는데"
+],
+"Please speak loudly so that everyone can hear.",
+"Hable alto para que todos puedan oír."
+]
+]
+},
+{
+"p": "-(으)ㄴ/는 편이다 (경향)",
+"e": [
+"'Tend to be ~'. Describes a general tendency.",
+"'Suele ser ~'. Describe una tendencia general."
+],
+"ex": [
+[
+"저는 아침에 일찍 일어나는 편이에요.",
+"I tend to get up early in the morning.",
+"Suelo levantarme temprano por la mañana."
+],
+[
+"이 식당은 값이 싼 편이에요.",
+"This restaurant tends to be cheap.",
+"Este restaurante suele ser barato."
+]
+],
+"q": [
+[
+"저는 아침에 일찍 일어나는 ___.",
+"편이에요",
+[
+"적이에요",
+"줄이에요",
+"때문이에요"
+],
+"I tend to get up early in the morning.",
+"Suelo levantarme temprano por la mañana."
+],
+[
+"이 식당은 값이 싼 ___.",
+"편이에요",
+[
+"적이에요",
+"줄이에요",
+"때문이에요"
+],
+"This restaurant tends to be cheap.",
+"Este restaurante suele ser barato."
+]
+]
+},
+{
+"p": "-는 동안 (기간)",
+"e": [
+"'While ~ / during ~'. Two things happening in the same period.",
+"'Mientras ~'. Dos cosas ocurren en el mismo periodo."
+],
+"ex": [
+[
+"제가 요리하는 동안 아이는 놀았어요.",
+"While I cooked, the child played.",
+"Mientras yo cocinaba, el niño jugó."
+],
+[
+"방학하는 동안 한국어를 공부했어요.",
+"I studied Korean during the vacation.",
+"Estudié coreano durante las vacaciones."
+]
+],
+"q": [
+[
+"제가 요리하는 ___ 아이는 놀았어요.",
+"동안",
+[
+"때문",
+"후에",
+"대신"
+],
+"While I cooked, the child played.",
+"Mientras yo cocinaba, el niño jugó."
+],
+[
+"방학하는 ___ 한국어를 공부했어요.",
+"동안",
+[
+"때문",
+"후에",
+"대신"
+],
+"I studied Korean during the vacation.",
+"Estudié coreano durante las vacaciones."
+]
+]
+},
+{
+"p": "-(으)ㄹ 테니까 (추측+이유)",
+"e": [
+"'Since it will probably ~, ...'. Guess plus reason for a suggestion.",
+"'Como probablemente ~, ...'. Suposición más razón para una sugerencia."
+],
+"ex": [
+[
+"밖이 추울 테니까 옷을 따뜻하게 입으세요.",
+"It will be cold outside, so dress warmly.",
+"Hará frío fuera, así que abríguese."
+],
+[
+"내가 도와줄 테니까 걱정하지 마세요.",
+"I'll help you, so don't worry.",
+"Yo le ayudaré, no se preocupe."
+]
+],
+"q": [
+[
+"밖이 추울 ___ 옷을 따뜻하게 입으세요.",
+"테니까",
+[
+"지만",
+"는데도",
+"더라도"
+],
+"It will be cold outside, so dress warmly.",
+"Hará frío fuera, así que abríguese."
+],
+[
+"내가 도와줄 ___ 걱정하지 마세요.",
+"테니까",
+[
+"지만",
+"는데도",
+"더라도"
+],
+"I'll help you, so don't worry.",
+"Yo le ayudaré, no se preocupe."
+]
+]
+},
+{
+"p": "-(으)ㄹ지도 모르다 (가능성)",
+"e": [
+"'might ~'. Weak possibility.",
+"'Puede que ~'. Posibilidad débil."
+],
+"ex": [
+[
+"내일은 눈이 올지도 몰라요.",
+"It might snow tomorrow.",
+"Puede que nieve mañana."
+],
+[
+"그 사람이 벌써 갔을지도 몰라요.",
+"He might have already left.",
+"Puede que ya se haya ido."
+]
+],
+"q": [
+[
+"내일은 눈이 올___ 몰라요.",
+"지도",
+[
+"수도",
+"만도",
+"것도"
+],
+"It might snow tomorrow.",
+"Puede que nieve mañana."
+],
+[
+"그 사람이 벌써 갔을___ 몰라요.",
+"지도",
+[
+"수도",
+"만도",
+"것도"
+],
+"He might have already left.",
+"Puede que ya se haya ido."
+]
+]
+},
+{
+"p": "-다가 (전환·중단)",
+"e": [
+"'While doing ~, (then) ~'. An action is interrupted or changes.",
+"'Mientras ~, (de pronto) ~'. Una acción se interrumpe o cambia."
+],
+"ex": [
+[
+"길을 가다가 친구를 만났어요.",
+"While walking, I met a friend.",
+"Mientras caminaba, me encontré con un amigo."
+],
+[
+"공부하다가 잠이 들었어요.",
+"I fell asleep while studying.",
+"Me quedé dormido mientras estudiaba."
+]
+],
+"q": [
+[
+"길을 가___ 친구를 만났어요.",
+"다가",
+[
+"면서",
+"고서",
+"지만"
+],
+"While walking, I met a friend.",
+"Mientras caminaba, me encontré con un amigo."
+],
+[
+"공부하___ 잠이 들었어요.",
+"다가",
+[
+"면서",
+"고서",
+"지만"
+],
+"I fell asleep while studying.",
+"Me quedé dormido mientras estudiaba."
+]
+]
+},
+{
+"p": "-아/어 놓다 (완료 후 유지)",
+"e": [
+"'Do ~ and leave it'. An action done in advance, with the result kept.",
+"'Dejar ~ hecho'. Una acción hecha de antemano cuyo resultado se mantiene."
+],
+"ex": [
+[
+"손님이 오기 전에 청소해 놓았어요.",
+"I cleaned in advance before the guests came.",
+"Limpié de antemano antes de que llegaran los invitados."
+],
+[
+"창문을 열어 놓으세요.",
+"Please leave the window open.",
+"Deje la ventana abierta."
+]
+],
+"q": [
+[
+"손님이 오기 전에 청소해 ___.",
+"놓았어요",
+[
+"있었어요",
+"갔어요",
+"봤어요"
+],
+"I cleaned in advance before the guests came.",
+"Limpié de antemano antes de que llegaran los invitados."
+],
+[
+"창문을 열어 ___.",
+"놓으세요",
+[
+"있었어요",
+"갔어요",
+"봤어요"
+],
+"Please leave the window open.",
+"Deje la ventana abierta."
+]
+]
+},
+{
+"p": "-잖아요 (공유된 사실)",
+"e": [
+"'You know ~ / as you know'. Reminds the listener of shared information.",
+"'Ya sabes ~'. Recuerda al oyente algo ya compartido."
+],
+"ex": [
+[
+"오늘은 휴일이잖아요.",
+"Today is a holiday, you know.",
+"Hoy es festivo, ¿sabes?"
+],
+[
+"제가 어제 말했잖아요.",
+"I told you yesterday, remember?",
+"Te lo dije ayer, ¿recuerdas?"
+]
+],
+"q": [
+[
+"오늘은 휴일이___.",
+"잖아요",
+[
+"거든요",
+"네요",
+"군요"
+],
+"Today is a holiday, you know.",
+"Hoy es festivo, ¿sabes?"
+],
+[
+"제가 어제 말했___.",
+"잖아요",
+[
+"거든요",
+"네요",
+"군요"
+],
+"I told you yesterday, remember?",
+"Te lo dije ayer, ¿recuerdas?"
+]
+]
+},
+{
+"p": "-(으)ㄹ 뻔하다 (거의 ~ 할 뻔)",
+"e": [
+"'Almost ~'. Something nearly happened but did not.",
+"'Casi ~'. Algo estuvo a punto de ocurrir pero no ocurrió."
+],
+"ex": [
+[
+"계단에서 넘어질 뻔했어요.",
+"I almost fell down the stairs.",
+"Casi me caigo por las escaleras."
+],
+[
+"버스를 놓칠 뻔했어요.",
+"I almost missed the bus.",
+"Casi pierdo el autobús."
+]
+],
+"q": [
+[
+"계단에서 넘어질 ___했어요.",
+"뻔",
+[
+"듯",
+"척",
+"만"
+],
+"I almost fell down the stairs.",
+"Casi me caigo por las escaleras."
+],
+[
+"버스를 놓칠 ___했어요.",
+"뻔",
+[
+"듯",
+"척",
+"만"
+],
+"I almost missed the bus.",
+"Casi pierdo el autobús."
+]
+]
+},
+{
+"p": "-(느)ㄴ다고 하다 (간접화법)",
+"e": [
+"Reported speech: 'He says that ~'.",
+"Estilo indirecto: 'Dice que ~'."
+],
+"ex": [
+[
+"친구가 내일 온다고 했어요.",
+"My friend said he would come tomorrow.",
+"Mi amigo dijo que vendría mañana."
+],
+[
+"뉴스에서 비가 많이 온다고 해요.",
+"The news says it will rain a lot.",
+"Las noticias dicen que lloverá mucho."
+]
+],
+"q": [
+[
+"친구가 내일 온___ 했어요.",
+"다고",
+[
+"려고",
+"는데",
+"면서"
+],
+"My friend said he would come tomorrow.",
+"Mi amigo dijo que vendría mañana."
+],
+[
+"뉴스에서 비가 많이 온___ 해요.",
+"다고",
+[
+"려고",
+"는데",
+"면서"
+],
+"The news says it will rain a lot.",
+"Las noticias dicen que lloverá mucho."
+]
+]
+},
+{
+"p": "-(으)ㄹ까 봐 (걱정)",
+"e": [
+"'For fear that ~'. A worry causes an action.",
+"'Por si ~ / por miedo a ~'. Una preocupación causa una acción."
+],
+"ex": [
+[
+"늦을까 봐 택시를 탔어요.",
+"I took a taxi for fear of being late.",
+"Tomé un taxi por miedo a llegar tarde."
+],
+[
+"비가 올까 봐 우산을 가져왔어요.",
+"I brought an umbrella in case it rained.",
+"Traje un paraguas por si llovía."
+]
+],
+"q": [
+[
+"늦을___ 택시를 탔어요.",
+"까 봐",
+[
+"기 때문에",
+"는 바람에",
+"느라고"
+],
+"I took a taxi for fear of being late.",
+"Tomé un taxi por miedo a llegar tarde."
+],
+[
+"비가 올___ 우산을 가져왔어요.",
+"까 봐",
+[
+"기 때문에",
+"는 바람에",
+"느라고"
+],
+"I brought an umbrella in case it rained.",
+"Traje un paraguas por si llovía."
+]
+]
+},
+{
+"p": "-(으)ㄴ 다음에 (순서)",
+"e": [
+"'After ~'. A formal way to say sequence.",
+"'Después de ~'. Forma formal de indicar secuencia."
+],
+"ex": [
+[
+"회의가 끝난 다음에 점심을 먹읍시다.",
+"Let's have lunch after the meeting ends.",
+"Almorcemos después de que termine la reunión."
+],
+[
+"서류를 확인한 다음에 서명해 주세요.",
+"Please sign after checking the documents.",
+"Firme después de revisar los documentos."
+]
+],
+"q": [
+[
+"회의가 끝난 ___ 점심을 먹읍시다.",
+"다음에",
+[
+"전에",
+"동안",
+"때문에"
+],
+"Let's have lunch after the meeting ends.",
+"Almorcemos después de que termine la reunión."
+],
+[
+"서류를 확인한 ___ 서명해 주세요.",
+"다음에",
+[
+"전에",
+"동안",
+"때문에"
+],
+"Please sign after checking the documents.",
+"Firme después de revisar los documentos."
+]
+]
+}
+]
+}

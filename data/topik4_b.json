@@ -1,0 +1,846 @@
+{
+"level": "T4",
+"words": {
+"사회와 제도": [
+[
+"제도",
+"jedo",
+"system / institution",
+"el sistema"
+],
+[
+"정책",
+"jeongchaek",
+"policy",
+"la política pública"
+],
+[
+"법률",
+"beopryul",
+"law",
+"la ley"
+],
+[
+"규정",
+"gyujeong",
+"regulation",
+"la normativa"
+],
+[
+"자유",
+"jayu",
+"freedom",
+"la libertad"
+],
+[
+"평등",
+"pyeongdeung",
+"equality",
+"la igualdad"
+],
+[
+"복지",
+"bokji",
+"welfare",
+"el bienestar social"
+],
+[
+"공공",
+"gonggong",
+"public",
+"lo público"
+],
+[
+"시행",
+"sihaeng",
+"enforcement",
+"la aplicación"
+],
+[
+"개선",
+"gaeseon",
+"improvement",
+"la mejora"
+],
+[
+"개정",
+"gaejeong",
+"revision",
+"la reforma"
+],
+[
+"방안",
+"bangan",
+"plan / measure",
+"la medida"
+],
+[
+"기준",
+"gijun",
+"standard",
+"el criterio"
+],
+[
+"조건",
+"jogeon",
+"condition",
+"la condición"
+],
+[
+"자료",
+"jaryo",
+"data / material",
+"los datos"
+],
+[
+"통계",
+"tonggye",
+"statistics",
+"la estadística"
+],
+[
+"조사",
+"josa",
+"survey",
+"la encuesta"
+],
+[
+"결과",
+"gyeolgwa",
+"result",
+"el resultado"
+],
+[
+"영향",
+"yeonghyang",
+"influence",
+"la influencia"
+],
+[
+"효과",
+"hyogwa",
+"effect",
+"el efecto"
+]
+],
+"경제와 산업": [
+[
+"기업",
+"gieop",
+"enterprise",
+"la empresa"
+],
+[
+"소비자",
+"sobija",
+"consumer",
+"el consumidor"
+],
+[
+"유통",
+"yutong",
+"distribution",
+"la distribución"
+],
+[
+"시장",
+"sijang",
+"market",
+"el mercado"
+],
+[
+"수요",
+"suyo",
+"demand",
+"la demanda"
+],
+[
+"공급",
+"gonggeup",
+"supply",
+"la oferta"
+],
+[
+"이익",
+"iik",
+"profit",
+"el beneficio"
+],
+[
+"손해",
+"sonhae",
+"loss",
+"la pérdida"
+],
+[
+"비용",
+"biyong",
+"cost",
+"el costo"
+],
+[
+"예산",
+"yesan",
+"budget",
+"el presupuesto"
+],
+[
+"계좌",
+"gyejwa",
+"account",
+"la cuenta bancaria"
+],
+[
+"환율",
+"hwanyul",
+"exchange rate",
+"el tipo de cambio"
+],
+[
+"불황",
+"bulhwang",
+"recession",
+"la recesión"
+],
+[
+"호황",
+"hohwang",
+"boom",
+"el auge"
+]
+],
+"과학과 기술": [
+[
+"발전",
+"baljeon",
+"development",
+"el desarrollo"
+],
+[
+"발명",
+"balmyeong",
+"invention",
+"el invento"
+],
+[
+"개발",
+"gaebal",
+"development (of a product)",
+"el desarrollo"
+],
+[
+"연구",
+"yeongu",
+"research",
+"la investigación"
+],
+[
+"실험",
+"silheom",
+"experiment",
+"el experimento"
+],
+[
+"이론",
+"iron",
+"theory",
+"la teoría"
+],
+[
+"증가",
+"jeungga",
+"increase",
+"el aumento"
+],
+[
+"감소",
+"gamso",
+"decrease",
+"la disminución"
+],
+[
+"전기",
+"jeongi",
+"electricity",
+"la electricidad"
+],
+[
+"기후",
+"gihu",
+"climate",
+"el clima"
+],
+[
+"온난화",
+"onnanhwa",
+"global warming",
+"el calentamiento global"
+],
+[
+"생명",
+"saengmyeong",
+"life",
+"la vida"
+],
+[
+"유전자",
+"yujeonja",
+"gene",
+"el gen"
+]
+],
+"문화와 언어": [
+[
+"언어",
+"eoneo",
+"language",
+"el idioma"
+],
+[
+"표현",
+"pyohyeon",
+"expression",
+"la expresión"
+],
+[
+"의미",
+"uimi",
+"meaning",
+"el significado"
+],
+[
+"의견",
+"uigyeon",
+"opinion",
+"la opinión"
+],
+[
+"주장",
+"jujang",
+"claim",
+"la afirmación"
+],
+[
+"근거",
+"geungeo",
+"grounds / evidence",
+"el fundamento"
+],
+[
+"주제",
+"juje",
+"topic / theme",
+"el tema"
+],
+[
+"내용",
+"naeyong",
+"content",
+"el contenido"
+],
+[
+"사례",
+"sarye",
+"case / example",
+"el caso"
+],
+[
+"역사",
+"yeoksa",
+"history",
+"la historia"
+],
+[
+"세대",
+"sedae",
+"generation",
+"la generación"
+],
+[
+"관습",
+"gwanseup",
+"custom",
+"la costumbre"
+],
+[
+"종교",
+"jonggyo",
+"religion",
+"la religión"
+]
+],
+"동사 5": [
+[
+"이루다",
+"iruda",
+"to achieve",
+"lograr"
+],
+[
+"이끌다",
+"ikkeulda",
+"to lead",
+"liderar"
+],
+[
+"이용하다",
+"iyonghada",
+"to use",
+"utilizar"
+],
+[
+"활용하다",
+"hwalyonghada",
+"to utilize",
+"aprovechar"
+],
+[
+"적용하다",
+"jeokyonghada",
+"to apply",
+"aplicar"
+],
+[
+"증가하다",
+"jeunggahada",
+"to increase",
+"aumentar"
+],
+[
+"감소하다",
+"gamsohada",
+"to decrease",
+"disminuir"
+],
+[
+"발표하다",
+"balpyohada",
+"to announce",
+"anunciar"
+],
+[
+"주장하다",
+"jujanghada",
+"to insist",
+"sostener"
+],
+[
+"요구하다",
+"yoguhada",
+"to demand",
+"exigir"
+],
+[
+"제공하다",
+"jegonghada",
+"to provide",
+"proporcionar"
+],
+[
+"참여하다",
+"chamyeohada",
+"to participate",
+"participar"
+],
+[
+"관심을 가지다",
+"gwansimeul gajida",
+"to take interest",
+"interesarse"
+],
+[
+"영향을 미치다",
+"yeonghyangeul michida",
+"to influence",
+"influir"
+],
+[
+"도움이 되다",
+"doumi doeda",
+"to be helpful",
+"ser útil"
+]
+],
+"형용사 5": [
+[
+"뛰어나다",
+"ttwieonada",
+"to be outstanding",
+"ser sobresaliente"
+],
+[
+"우수하다",
+"usuhada",
+"to be excellent",
+"ser excelente"
+],
+[
+"바람직하다",
+"baramjikhada",
+"to be desirable",
+"ser deseable"
+],
+[
+"불가능하다",
+"bulganeunghada",
+"to be impossible",
+"ser imposible"
+],
+[
+"가능하다",
+"ganeunghada",
+"to be possible",
+"ser posible"
+],
+[
+"급하다",
+"geuphada",
+"to be urgent",
+"ser urgente"
+],
+[
+"넓다",
+"neolbda",
+"to be wide",
+"ser amplio"
+],
+[
+"공정하다",
+"gongjeonghada",
+"to be fair",
+"ser justo"
+],
+[
+"정당하다",
+"jeongdanghada",
+"to be justified",
+"ser legítimo"
+]
+],
+"부사와 표현": [
+[
+"차츰",
+"chacheum",
+"little by little",
+"gradualmente"
+],
+[
+"도저히",
+"dojeohi",
+"by no means",
+"de ningún modo"
+],
+[
+"마침내",
+"machimnae",
+"finally",
+"por fin"
+],
+[
+"무조건",
+"mujogeon",
+"unconditionally",
+"sin condiciones"
+],
+[
+"당연히",
+"dangyeonhi",
+"naturally",
+"naturalmente"
+],
+[
+"적어도",
+"jeokeodo",
+"at least",
+"al menos"
+],
+[
+"최소한",
+"choesohan",
+"at the minimum",
+"como mínimo"
+]
+]
+},
+"fill": [
+[
+"그 가게는 값이 쌀 ___ 친절해요.",
+"뿐만 아니라",
+[
+"때문에",
+"는 동안",
+"다가"
+],
+"That shop is not only cheap but also kind.",
+"Esa tienda no solo es barata sino también amable."
+],
+[
+"눈물이 날 ___ 감동적인 영화였어요.",
+"만큼",
+[
+"동안",
+"마다",
+"대로"
+],
+"It was a movie so moving that I could cry.",
+"Fue una película tan conmovedora que podría llorar."
+],
+[
+"제가 말하는 ___ 따라 해 보세요.",
+"대로",
+[
+"동안",
+"만큼",
+"뿐"
+],
+"Please follow just as I say.",
+"Siga tal como yo digo."
+],
+[
+"그는 알면서도 모르는 ___.",
+"척했어요",
+[
+"뻔했어요",
+"것 같아요",
+"모양이에요"
+],
+"He pretended not to know even though he knew.",
+"Fingió no saber aunque lo sabía."
+],
+[
+"길이 막히는 ___.",
+"모양이에요",
+[
+"척이에요",
+"뻔이에요",
+"셈이에요"
+],
+"It seems the road is congested.",
+"Parece que hay atasco."
+],
+[
+"저는 최선을 다했을 ___.",
+"뿐이에요",
+[
+"만큼이에요",
+"대로예요",
+"탓이에요"
+],
+"I just did my best.",
+"Solo hice lo mejor que pude."
+],
+[
+"지금 가 ___ 문이 닫혀 있을 거예요.",
+"봤자",
+[
+"야지",
+"서도",
+"보니"
+],
+"Even if you go now, it'll be closed.",
+"Aunque vaya ahora, estará cerrado."
+],
+[
+"선생님이 학생들을 일찍 집에 가___ 했어요.",
+"게",
+[
+"도록은",
+"지만",
+"고도"
+],
+"The teacher let the students go home early.",
+"El profesor dejó que los alumnos se fueran temprano a casa."
+],
+[
+"그는 알___ 모르는 척했어요.",
+"고도",
+[
+"서야",
+"다가",
+"면서"
+],
+"He pretended not to know even though he knew.",
+"Fingió no saber aun sabiéndolo."
+],
+[
+"시장에 가는 ___ 우유도 사 오세요.",
+"김에",
+[
+"뒤에",
+"통에",
+"바람에"
+],
+"While you're going to the market, buy milk too.",
+"Ya que va al mercado, compre también leche."
+],
+[
+"운동도 할 ___ 공원에 갔어요.",
+"겸",
+[
+"동안",
+"뿐만",
+"대로"
+],
+"I went to the park partly to exercise.",
+"Fui al parque en parte para hacer ejercicio."
+],
+[
+"오늘은 손님이 많이 올 ___.",
+"듯해요",
+[
+"모양이에요",
+"법해요",
+"따름이에요"
+],
+"It seems many guests will come today.",
+"Parece que hoy vendrán muchos clientes."
+]
+],
+"order": [
+[
+"그 가게는 값이 쌀 뿐만 아니라 친절해요",
+"That shop is not only cheap but also kind.",
+"Esa tienda no solo es barata sino también amable.",
+[]
+],
+[
+"그는 노래를 잘할 뿐만 아니라 춤도 잘 춰요",
+"He not only sings well but also dances well.",
+"No solo canta bien sino que también baila bien.",
+[]
+],
+[
+"눈물이 날 만큼 감동적인 영화였어요",
+"It was a movie so moving that I could cry.",
+"Fue una película tan conmovedora que podría llorar.",
+[]
+],
+[
+"잠을 못 잘 만큼 걱정이 많았어요",
+"I was so worried I couldn't sleep.",
+"Estaba tan preocupado que no podía dormir.",
+[]
+],
+[
+"제가 말하는 대로 따라 해 보세요",
+"Please follow just as I say.",
+"Siga tal como yo digo.",
+[]
+],
+[
+"도착하는 대로 연락드리겠습니다",
+"I will contact you as soon as I arrive.",
+"Le contactaré en cuanto llegue.",
+[]
+],
+[
+"그는 알면서도 모르는 척했어요",
+"He pretended not to know even though he knew.",
+"Fingió no saber aunque lo sabía.",
+[]
+],
+[
+"피곤하지 않은 척하지 마세요",
+"Don't pretend you aren't tired.",
+"No finja que no está cansado.",
+[]
+],
+[
+"길이 막히는 모양이에요",
+"It seems the road is congested.",
+"Parece que hay atasco.",
+[]
+],
+[
+"그 사람은 어제 늦게 잔 모양이에요",
+"It seems he went to bed late yesterday.",
+"Parece que se acostó tarde ayer.",
+[]
+],
+[
+"저는 최선을 다했을 뿐이에요",
+"I just did my best.",
+"Solo hice lo mejor que pude.",
+[]
+],
+[
+"그냥 궁금했을 뿐이에요",
+"I was just curious.",
+"Solo tenía curiosidad.",
+[]
+],
+[
+"지금 가 봤자 문이 닫혀 있을 거예요",
+"Even if you go now, it'll be closed.",
+"Aunque vaya ahora, estará cerrado.",
+[]
+],
+[
+"울어 봤자 소용없어요",
+"Crying is useless.",
+"Llorar es inútil.",
+[]
+],
+[
+"선생님이 학생들을 일찍 집에 가게 했어요",
+"The teacher let the students go home early.",
+"El profesor dejó que los alumnos se fueran temprano a casa.",
+[]
+],
+[
+"엄마가 아이를 일찍 자게 했어요",
+"Mom made the child sleep early.",
+"La madre hizo que el niño durmiera temprano.",
+[]
+],
+[
+"그는 알고도 모르는 척했어요",
+"He pretended not to know even though he knew.",
+"Fingió no saber aun sabiéndolo.",
+[]
+],
+[
+"많이 먹고도 또 배가 고파요",
+"Even after eating a lot, I'm hungry again.",
+"Aun después de comer mucho, vuelvo a tener hambre.",
+[]
+],
+[
+"시장에 가는 김에 우유도 사 오세요",
+"While you're going to the market, buy milk too.",
+"Ya que va al mercado, compre también leche.",
+[]
+],
+[
+"서울에 온 김에 친구도 만났어요",
+"Since I came to Seoul, I also met a friend.",
+"Ya que vine a Seúl, también vi a un amigo.",
+[]
+],
+[
+"운동도 할 겸 공원에 갔어요",
+"I went to the park partly to exercise.",
+"Fui al parque en parte para hacer ejercicio.",
+[]
+],
+[
+"바람도 쐴 겸 드라이브를 갔어요",
+"I went for a drive partly to get some fresh air.",
+"Fui a dar una vuelta en coche, en parte para tomar el aire.",
+[]
+],
+[
+"오늘은 손님이 많이 올 듯해요",
+"It seems many guests will come today.",
+"Parece que hoy vendrán muchos clientes.",
+[]
+],
+[
+"그 사람은 화가 난 듯해요",
+"He seems to be angry.",
+"Parece que está enfadado.",
+[]
+]
+],
+"situation": []
+}

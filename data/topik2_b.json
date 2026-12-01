@@ -1,0 +1,1210 @@
+{
+"level": "T2",
+"words": {
+"일상생활": [
+[
+"아침",
+"achim",
+"morning",
+"la mañana"
+],
+[
+"점심",
+"jeomsim",
+"lunch / noon",
+"el almuerzo"
+],
+[
+"저녁",
+"jeonyeok",
+"evening / dinner",
+"la tarde / la cena"
+],
+[
+"주말",
+"jumal",
+"weekend",
+"el fin de semana"
+],
+[
+"휴일",
+"hyuil",
+"holiday / day off",
+"el día libre"
+],
+[
+"생일",
+"saengil",
+"birthday",
+"el cumpleaños"
+],
+[
+"선물",
+"seonmul",
+"gift",
+"el regalo"
+],
+[
+"파티",
+"pati",
+"party",
+"la fiesta"
+],
+[
+"청소",
+"cheongso",
+"cleaning",
+"la limpieza"
+],
+[
+"빨래",
+"ppalrae",
+"laundry",
+"la colada"
+],
+[
+"설거지",
+"seolgeoji",
+"washing dishes",
+"fregar los platos"
+],
+[
+"요리",
+"yori",
+"cooking",
+"la cocina"
+],
+[
+"세수",
+"sesu",
+"washing one's face",
+"el lavado de cara"
+],
+[
+"샤워",
+"syawo",
+"shower",
+"la ducha"
+],
+[
+"화장실",
+"hwajangsil",
+"restroom",
+"el baño"
+],
+[
+"냉장고",
+"naengjanggo",
+"refrigerator",
+"el refrigerador"
+],
+[
+"세탁기",
+"setakgi",
+"washing machine",
+"la lavadora"
+],
+[
+"에어컨",
+"eeokeon",
+"air conditioner",
+"el aire acondicionado"
+],
+[
+"전화번호",
+"jeonhwabeonho",
+"phone number",
+"el número de teléfono"
+],
+[
+"이메일",
+"imeil",
+"email",
+"el correo electrónico"
+],
+[
+"문자",
+"munja",
+"text message",
+"el mensaje de texto"
+]
+],
+"쇼핑과 음식": [
+[
+"가격",
+"gagyeok",
+"price",
+"el precio"
+],
+[
+"할인",
+"halin",
+"discount",
+"el descuento"
+],
+[
+"영수증",
+"yeongsujeung",
+"receipt",
+"el recibo"
+],
+[
+"봉투",
+"bongtu",
+"bag / envelope",
+"la bolsa / el sobre"
+],
+[
+"주문",
+"jumun",
+"order",
+"el pedido"
+],
+[
+"메뉴",
+"menyu",
+"menu",
+"el menú"
+],
+[
+"반찬",
+"banchan",
+"side dish",
+"el acompañamiento"
+],
+[
+"국물",
+"gukmul",
+"broth",
+"el caldo"
+],
+[
+"간장",
+"ganjang",
+"soy sauce",
+"la salsa de soja"
+],
+[
+"고추장",
+"gochujang",
+"red pepper paste",
+"la pasta de chile"
+],
+[
+"소금",
+"sogeum",
+"salt",
+"la sal"
+],
+[
+"설탕",
+"seoltang",
+"sugar",
+"el azúcar"
+],
+[
+"맵다",
+"maepda",
+"to be spicy",
+"ser picante"
+],
+[
+"달다",
+"dalda",
+"to be sweet",
+"ser dulce"
+],
+[
+"짜다",
+"jjada",
+"to be salty",
+"ser salado"
+],
+[
+"싱겁다",
+"singgeopda",
+"to be bland",
+"ser soso"
+],
+[
+"고기",
+"gogi",
+"meat",
+"la carne"
+],
+[
+"생선",
+"saengseon",
+"fish",
+"el pescado"
+],
+[
+"과일",
+"gwail",
+"fruit",
+"la fruta"
+],
+[
+"야채",
+"yachae",
+"vegetable",
+"la verdura"
+],
+[
+"디저트",
+"dijeoteu",
+"dessert",
+"el postre"
+]
+],
+"여행과 교통": [
+[
+"여행",
+"yeohaeng",
+"trip",
+"el viaje"
+],
+[
+"공항",
+"gonghang",
+"airport",
+"el aeropuerto"
+],
+[
+"비행기",
+"bihaenggi",
+"airplane",
+"el avión"
+],
+[
+"기차",
+"gicha",
+"train",
+"el tren"
+],
+[
+"표",
+"pyo",
+"ticket",
+"el boleto"
+],
+[
+"예약",
+"yeyak",
+"reservation",
+"la reserva"
+],
+[
+"호텔",
+"hotel",
+"hotel",
+"el hotel"
+],
+[
+"지도",
+"jido",
+"map",
+"el mapa"
+],
+[
+"길",
+"gil",
+"road / way",
+"el camino"
+],
+[
+"사거리",
+"sageori",
+"intersection",
+"el cruce"
+],
+[
+"신호등",
+"sinhodeung",
+"traffic light",
+"el semáforo"
+],
+[
+"횡단보도",
+"hoengdanbodo",
+"crosswalk",
+"el paso de peatones"
+],
+[
+"주차장",
+"juchajang",
+"parking lot",
+"el estacionamiento"
+]
+],
+"건강과 병원": [
+[
+"병원",
+"byeongwon",
+"hospital",
+"el hospital"
+],
+[
+"약국",
+"yakguk",
+"pharmacy",
+"la farmacia"
+],
+[
+"의사",
+"uisa",
+"doctor",
+"el médico"
+],
+[
+"간호사",
+"ganhosa",
+"nurse",
+"el enfermero"
+],
+[
+"환자",
+"hwanja",
+"patient",
+"el paciente"
+],
+[
+"감기",
+"gamgi",
+"cold",
+"el resfriado"
+],
+[
+"열",
+"yeol",
+"fever",
+"la fiebre"
+],
+[
+"배탈",
+"baetal",
+"stomachache",
+"el dolor de estómago"
+],
+[
+"건강",
+"geongang",
+"health",
+"la salud"
+],
+[
+"운동",
+"undong",
+"exercise",
+"el ejercicio"
+],
+[
+"다치다",
+"dachida",
+"to get hurt",
+"lastimarse"
+],
+[
+"쉬다",
+"swida",
+"to rest",
+"descansar"
+],
+[
+"낫다",
+"natda",
+"to recover",
+"curarse"
+],
+[
+"아프다",
+"apeuda",
+"to be sick / hurt",
+"doler / estar enfermo"
+]
+],
+"직장과 학교": [
+[
+"회사",
+"hoesa",
+"company",
+"la empresa"
+],
+[
+"사장",
+"sajang",
+"boss / president",
+"el jefe"
+],
+[
+"회의",
+"hoeui",
+"meeting",
+"la reunión"
+],
+[
+"월급",
+"wolgeup",
+"salary",
+"el sueldo"
+],
+[
+"휴가",
+"hyuga",
+"vacation",
+"las vacaciones"
+],
+[
+"퇴근",
+"toegeun",
+"leaving work",
+"la salida del trabajo"
+],
+[
+"출근",
+"chulgeun",
+"going to work",
+"la entrada al trabajo"
+],
+[
+"야근",
+"yageun",
+"overtime",
+"las horas extra"
+],
+[
+"서류",
+"seoryu",
+"documents",
+"los documentos"
+],
+[
+"숙제",
+"sukje",
+"homework",
+"la tarea"
+],
+[
+"시험",
+"siheom",
+"exam",
+"el examen"
+],
+[
+"졸업",
+"joleop",
+"graduation",
+"la graduación"
+],
+[
+"입학",
+"iphak",
+"admission",
+"la matrícula"
+],
+[
+"수업",
+"sueop",
+"class",
+"la clase"
+],
+[
+"방학",
+"banghak",
+"school vacation",
+"las vacaciones escolares"
+],
+[
+"도서관",
+"doseogwan",
+"library",
+"la biblioteca"
+],
+[
+"교실",
+"gyosil",
+"classroom",
+"el aula"
+]
+],
+"감정과 성격": [
+[
+"기분",
+"gibun",
+"mood / feeling",
+"el estado de ánimo"
+],
+[
+"걱정",
+"geokjeong",
+"worry",
+"la preocupación"
+],
+[
+"기쁘다",
+"gippeuda",
+"to be glad",
+"estar alegre"
+],
+[
+"슬프다",
+"seulpeuda",
+"to be sad",
+"estar triste"
+],
+[
+"화가 나다",
+"hwaga nada",
+"to get angry",
+"enojarse"
+],
+[
+"무섭다",
+"museopda",
+"to be scary / afraid",
+"dar miedo"
+],
+[
+"심심하다",
+"simsimhada",
+"to be bored",
+"aburrirse"
+],
+[
+"피곤하다",
+"pigonhada",
+"to be tired",
+"estar cansado"
+],
+[
+"친절하다",
+"chinjeolhada",
+"to be kind",
+"ser amable"
+],
+[
+"조용하다",
+"joyonghada",
+"to be quiet",
+"ser tranquilo"
+],
+[
+"활발하다",
+"hwalbalhada",
+"to be lively",
+"ser activo"
+],
+[
+"똑똑하다",
+"ttokttokhada",
+"to be smart",
+"ser inteligente"
+]
+],
+"동사 3": [
+[
+"가르치다",
+"gareuchida",
+"to teach",
+"enseñar"
+],
+[
+"배우다",
+"baeuda",
+"to learn",
+"aprender"
+],
+[
+"빌리다",
+"bilrida",
+"to borrow",
+"pedir prestado"
+],
+[
+"빌려주다",
+"bilryeojuda",
+"to lend",
+"prestar"
+],
+[
+"돌려주다",
+"dolryeojuda",
+"to return (something)",
+"devolver"
+],
+[
+"잃어버리다",
+"ilheobeorida",
+"to lose",
+"perder"
+],
+[
+"찾다",
+"chatda",
+"to find / look for",
+"buscar / encontrar"
+],
+[
+"버리다",
+"beorida",
+"to throw away",
+"tirar"
+],
+[
+"바꾸다",
+"bakkuda",
+"to change / exchange",
+"cambiar"
+],
+[
+"갈아타다",
+"galatada",
+"to transfer",
+"hacer transbordo"
+],
+[
+"내리다",
+"naerida",
+"to get off / go down",
+"bajar"
+],
+[
+"타다",
+"tada",
+"to ride",
+"subir / montar"
+],
+[
+"걸리다",
+"geolrida",
+"to take (time)",
+"tardar"
+],
+[
+"늦다",
+"neutda",
+"to be late",
+"llegar tarde"
+],
+[
+"서두르다",
+"seodureuda",
+"to hurry",
+"apresurarse"
+],
+[
+"기다리다",
+"gidarida",
+"to wait",
+"esperar"
+],
+[
+"초대하다",
+"chodaehada",
+"to invite",
+"invitar"
+],
+[
+"소개하다",
+"sogaehada",
+"to introduce",
+"presentar"
+],
+[
+"이사하다",
+"isahada",
+"to move (house)",
+"mudarse"
+],
+[
+"결혼하다",
+"gyeolhonhada",
+"to marry",
+"casarse"
+]
+],
+"형용사 3": [
+[
+"편리하다",
+"pyeonrihada",
+"to be convenient",
+"ser conveniente"
+],
+[
+"불편하다",
+"bulpyeonhada",
+"to be inconvenient",
+"ser incómodo"
+],
+[
+"복잡하다",
+"bokjaphada",
+"to be complicated / crowded",
+"ser complicado / concurrido"
+],
+[
+"깨끗하다",
+"kkaekkeuthada",
+"to be clean",
+"estar limpio"
+],
+[
+"더럽다",
+"deoreopda",
+"to be dirty",
+"estar sucio"
+],
+[
+"시끄럽다",
+"sikkeureopda",
+"to be noisy",
+"ser ruidoso"
+],
+[
+"위험하다",
+"wiheomhada",
+"to be dangerous",
+"ser peligroso"
+],
+[
+"안전하다",
+"anjeonhada",
+"to be safe",
+"ser seguro"
+],
+[
+"특별하다",
+"teukbyeolhada",
+"to be special",
+"ser especial"
+],
+[
+"비슷하다",
+"biseuthada",
+"to be similar",
+"ser parecido"
+],
+[
+"다르다",
+"dareuda",
+"to be different",
+"ser diferente"
+],
+[
+"필요하다",
+"pilyohada",
+"to be necessary",
+"ser necesario"
+],
+[
+"중요하다",
+"jungyohada",
+"to be important",
+"ser importante"
+],
+[
+"유명하다",
+"yumyeonghada",
+"to be famous",
+"ser famoso"
+],
+[
+"궁금하다",
+"gunggeumhada",
+"to be curious",
+"tener curiosidad"
+]
+],
+"부사와 표현": [
+[
+"벌써",
+"beolsseo",
+"already",
+"ya"
+],
+[
+"아직",
+"ajik",
+"still / not yet",
+"todavía"
+],
+[
+"이미",
+"imi",
+"already",
+"ya"
+],
+[
+"방금",
+"banggeum",
+"just now",
+"hace un momento"
+],
+[
+"갑자기",
+"gapjagi",
+"suddenly",
+"de repente"
+],
+[
+"계속",
+"gyesok",
+"continuously",
+"continuamente"
+],
+[
+"자주",
+"jaju",
+"often",
+"a menudo"
+],
+[
+"가끔",
+"gakkeum",
+"sometimes",
+"a veces"
+],
+[
+"보통",
+"botong",
+"usually",
+"normalmente"
+],
+[
+"처음",
+"cheoeum",
+"first / the first time",
+"la primera vez"
+],
+[
+"마지막",
+"majimak",
+"last",
+"el último"
+],
+[
+"다시",
+"dasi",
+"again",
+"otra vez"
+],
+[
+"함께",
+"hamkke",
+"together",
+"juntos"
+],
+[
+"혼자",
+"honja",
+"alone",
+"solo"
+],
+[
+"정말",
+"jeongmal",
+"really",
+"de verdad"
+],
+[
+"꼭",
+"kkok",
+"definitely",
+"sin falta"
+],
+[
+"빨리",
+"ppalri",
+"quickly",
+"rápido"
+],
+[
+"천천히",
+"cheoncheonhi",
+"slowly",
+"despacio"
+]
+]
+},
+"fill": [
+[
+"같이 영화를 볼___?",
+"까요",
+[
+"니까요",
+"지만요",
+"거든요"
+],
+"Shall we watch a movie together?",
+"¿Vemos una película juntos?"
+],
+[
+"제가 먼저 갈___.",
+"게요",
+[
+"는데요",
+"을까요",
+"네요"
+],
+"I'll go first.",
+"Yo iré primero."
+],
+[
+"이 옷을 한번 입어 ___.",
+"보세요",
+[
+"주세요",
+"했어요",
+"싶어요"
+],
+"Please try on these clothes.",
+"Pruébese esta ropa."
+],
+[
+"여기에서 사진을 찍지 ___.",
+"마세요",
+[
+"않아요",
+"못해요",
+"안 돼요"
+],
+"Please don't take photos here.",
+"No tome fotos aquí."
+],
+[
+"책을 빌리___ 도서관에 가요.",
+"러",
+[
+"려고",
+"면서",
+"아서"
+],
+"I go to the library to borrow a book.",
+"Voy a la biblioteca a pedir prestado un libro."
+],
+[
+"내일은 비가 올 ___.",
+"거예요",
+[
+"수 있어요",
+"적이 있어요",
+"것 같아요"
+],
+"It will rain tomorrow.",
+"Mañana lloverá."
+],
+[
+"내일 같이 운동하___ 했어요.",
+"기로",
+[
+"려고",
+"는데",
+"면서"
+],
+"We decided to exercise together tomorrow.",
+"Decidimos hacer ejercicio juntos mañana."
+],
+[
+"문이 열려 ___.",
+"있어요",
+[
+"가요",
+"봐요",
+"줘요"
+],
+"The door is open.",
+"La puerta está abierta."
+],
+[
+"저는 한국어를 할 ___ 알아요.",
+"줄",
+[
+"수",
+"것",
+"때"
+],
+"I know how to speak Korean.",
+"Sé hablar coreano."
+],
+[
+"한국에 온 ___ 일 년 됐어요.",
+"지",
+[
+"때",
+"후",
+"전"
+],
+"It has been a year since I came to Korea.",
+"Hace un año que vine a Corea."
+],
+[
+"저는 영화 보는 ___을 좋아해요.",
+"것",
+[
+"곳",
+"때",
+"데"
+],
+"I like watching movies.",
+"Me gusta ver películas."
+],
+[
+"밥을 먹고 ___ 약을 먹어요.",
+"나서",
+[
+"서",
+"는데",
+"니까"
+],
+"I take medicine after eating.",
+"Tomo la medicina después de comer."
+]
+],
+"order": [
+[
+"같이 영화를 볼까요",
+"Shall we watch a movie together?",
+"¿Vemos una película juntos?",
+[]
+],
+[
+"점심에 뭐 먹을까요",
+"What shall we eat for lunch?",
+"¿Qué comemos al mediodía?",
+[]
+],
+[
+"제가 먼저 갈게요",
+"I'll go first.",
+"Yo iré primero.",
+[]
+],
+[
+"내일은 일찍 올게요",
+"I'll come early tomorrow.",
+"Mañana vendré temprano.",
+[]
+],
+[
+"이 옷을 한번 입어 보세요",
+"Please try on these clothes.",
+"Pruébese esta ropa.",
+[]
+],
+[
+"한국 음식을 먹어 봤어요",
+"I have tried Korean food.",
+"He probado comida coreana.",
+[]
+],
+[
+"여기에서 사진을 찍지 마세요",
+"Please don't take photos here.",
+"No tome fotos aquí.",
+[]
+],
+[
+"너무 걱정하지 마세요",
+"Don't worry too much.",
+"No se preocupe demasiado.",
+[]
+],
+[
+"책을 빌리러 도서관에 가요",
+"I go to the library to borrow a book.",
+"Voy a la biblioteca a pedir prestado un libro.",
+[]
+],
+[
+"친구를 만나러 왔어요",
+"I came to meet a friend.",
+"Vine a ver a un amigo.",
+[]
+],
+[
+"내일은 비가 올 거예요",
+"It will rain tomorrow.",
+"Mañana lloverá.",
+[]
+],
+[
+"저는 다음 달에 이사할 거예요",
+"I will move next month.",
+"Me mudaré el mes que viene.",
+[]
+],
+[
+"내일 같이 운동하기로 했어요",
+"We decided to exercise together tomorrow.",
+"Decidimos hacer ejercicio juntos mañana.",
+[]
+],
+[
+"담배를 끊기로 했어요",
+"I decided to quit smoking.",
+"Decidí dejar de fumar.",
+[]
+],
+[
+"문이 열려 있어요",
+"The door is open.",
+"La puerta está abierta.",
+[]
+],
+[
+"의자에 앉아 있어요",
+"I am sitting on the chair.",
+"Estoy sentado en la silla.",
+[]
+],
+[
+"저는 한국어를 할 줄 알아요",
+"I know how to speak Korean.",
+"Sé hablar coreano.",
+[]
+],
+[
+"운전할 줄 몰라요",
+"I don't know how to drive.",
+"No sé conducir.",
+[]
+],
+[
+"한국에 온 지 일 년 됐어요",
+"It has been a year since I came to Korea.",
+"Hace un año que vine a Corea.",
+[]
+],
+[
+"이 회사에 다닌 지 삼 년 됐어요",
+"It's been three years since I joined this company.",
+"Hace tres años que trabajo en esta empresa.",
+[]
+],
+[
+"저는 영화 보는 것을 좋아해요",
+"I like watching movies.",
+"Me gusta ver películas.",
+[]
+],
+[
+"매운 음식을 먹는 것이 어려워요",
+"Eating spicy food is difficult.",
+"Comer comida picante es difícil.",
+[]
+],
+[
+"밥을 먹고 나서 약을 먹어요",
+"I take medicine after eating.",
+"Tomo la medicina después de comer.",
+[]
+],
+[
+"숙제를 하고 나서 놀아요",
+"I play after doing homework.",
+"Juego después de hacer la tarea.",
+[]
+]
+],
+"situation": []
+}

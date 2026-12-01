@@ -1,0 +1,189 @@
+{
+"level": "T3",
+"listening": [
+{
+"s": [
+"회의 자료는 다 준비했어요?",
+"거의 다 했는데 그래프만 더 만들면 돼요.",
+"내일 아침 아홉 시까지 끝낼 수 있겠어요?",
+"네, 오늘 저녁에 야근해서라도 끝내겠습니다."
+],
+"t": [
+"Have you prepared all the meeting materials? / I've almost finished, I just need to make the graph. / Can you finish by nine tomorrow morning? / Yes, I'll finish even if I have to work overtime tonight.",
+"¿Preparó todos los materiales de la reunión? / Casi todo, solo falta hacer el gráfico. / ¿Podrá terminar para las nueve de mañana por la mañana? / Sí, lo terminaré aunque tenga que hacer horas extra esta noche."
+],
+"q": [
+"남자가 아직 하지 못한 일은 무엇입니까?",
+"그래프 만들기",
+[
+"발표하기",
+"회의실 예약",
+"메일 보내기"
+],
+"What has the man not yet done?",
+"¿Qué no ha hecho todavía el hombre?"
+]
+},
+{
+"s": [
+"요즘 잠을 잘 못 자서 너무 피곤해요.",
+"혹시 자기 전에 커피를 마시지는 않으세요?",
+"사실 매일 저녁에 한 잔씩 마셔요.",
+"그럼 저녁에는 커피 대신 따뜻한 차를 드셔 보세요."
+],
+"t": [
+"I can't sleep well these days and I'm so tired. / Don't you drink coffee before bed? / Actually I have a cup every evening. / Then try warm tea instead of coffee in the evening.",
+"Últimamente duermo mal y estoy muy cansado. / ¿No tomará café antes de dormir? / En realidad tomo una taza cada tarde. / Entonces pruebe té caliente en vez de café por la tarde."
+],
+"q": [
+"여자는 남자에게 무엇을 권했습니까?",
+"저녁에 따뜻한 차를 마시기",
+[
+"운동을 하기",
+"일찍 자기",
+"병원에 가기"
+],
+"What did the woman suggest to the man?",
+"¿Qué le sugirió la mujer al hombre?"
+]
+},
+{
+"s": [
+"이번 주 토요일에 동아리 모임이 있는데 올 수 있어요?",
+"미안해요, 그날은 이사를 해야 해서 못 갈 것 같아요.",
+"아, 그래요? 그럼 다음 모임에는 꼭 오세요.",
+"네, 다음에는 꼭 참석할게요."
+],
+"t": [
+"We have a club meeting this Saturday, can you come? / Sorry, I have to move that day so I don't think I can. / Oh really? Then please come to the next meeting. / Yes, I'll definitely attend next time.",
+"Este sábado hay reunión del club, ¿puedes venir? / Lo siento, ese día tengo que mudarme y creo que no podré. / ¿Ah sí? Entonces ven sin falta a la próxima reunión. / Sí, la próxima vez asistiré sin falta."
+],
+"q": [
+"여자가 모임에 못 가는 이유는 무엇입니까?",
+"이사를 해야 해서",
+[
+"시험이 있어서",
+"아파서",
+"일이 많아서"
+],
+"Why can't the woman go to the meeting?",
+"¿Por qué no puede ir la mujer a la reunión?"
+]
+},
+{
+"s": [
+"안녕하세요. 이 집을 보러 왔는데요.",
+"네, 이쪽으로 오세요. 방이 두 개고 햇빛이 잘 들어요.",
+"월세는 얼마예요?",
+"보증금 천만 원에 월세 오십만 원이에요."
+],
+"t": [
+"Hello. I came to see this house. / Yes, this way. It has two rooms and gets good sunlight. / How much is the monthly rent? / The deposit is ten million won and the rent is five hundred thousand won.",
+"Hola. Vine a ver esta casa. / Sí, por aquí. Tiene dos habitaciones y entra mucho sol. / ¿Cuánto es el alquiler mensual? / La fianza es de diez millones de wones y el alquiler, de quinientos mil."
+],
+"q": [
+"월세는 얼마입니까?",
+"오십만 원",
+[
+"천만 원",
+"오만 원",
+"오백만 원"
+],
+"How much is the monthly rent?",
+"¿Cuánto es el alquiler mensual?"
+]
+},
+{
+"s": [
+"방금 뉴스 봤어요? 내일부터 지하철 요금이 오른대요.",
+"정말요? 얼마나 오르는데요?",
+"백오십 원 오른다고 하던데요.",
+"그럼 교통카드에 미리 충전해 놓아야겠네요."
+],
+"t": [
+"Did you just see the news? Subway fares will rise from tomorrow. / Really? How much will they rise? / They say it'll go up by 150 won. / Then I should top up my transport card in advance.",
+"¿Viste las noticias? Desde mañana sube la tarifa del metro. / ¿De verdad? ¿Cuánto sube? / Dicen que sube 150 wones. / Entonces tendré que recargar la tarjeta de transporte de antemano."
+],
+"q": [
+"여자는 무엇을 하려고 합니까?",
+"교통카드를 미리 충전한다",
+[
+"택시를 탄다",
+"버스를 탄다",
+"걸어서 간다"
+],
+"What does the woman plan to do?",
+"¿Qué piensa hacer la mujer?"
+]
+},
+{
+"s": [
+"이번 학기에 장학금을 받게 됐다면서요? 축하해요!",
+"고마워요. 열심히 공부한 보람이 있어요.",
+"부모님께서 기뻐하셨겠어요.",
+"네, 전화드렸더니 눈물을 흘리셨어요."
+],
+"t": [
+"I heard you got a scholarship this semester? Congratulations! / Thank you. My hard studying paid off. / Your parents must have been happy. / Yes, when I called them they shed tears.",
+"¿Me dijeron que conseguiste una beca este semestre? ¡Felicidades! / Gracias. Valió la pena estudiar tanto. / Tus padres se habrán alegrado. / Sí, cuando les llamé se echaron a llorar."
+],
+"q": [
+"여자에게 어떤 좋은 일이 있었습니까?",
+"장학금을 받게 되었다",
+[
+"취직을 했다",
+"상을 받았다",
+"이사를 했다"
+],
+"What good thing happened to the woman?",
+"¿Qué cosa buena le pasó a la mujer?"
+]
+},
+{
+"s": [
+"고객님, 주문하신 물건이 오늘 오후에 도착할 예정입니다.",
+"오후 몇 시쯤 올까요? 저는 세 시에 나가야 해서요.",
+"두 시에서 네 시 사이에 배달될 것 같습니다.",
+"그럼 경비실에 맡겨 주실 수 있나요?"
+],
+"t": [
+"Customer, your order is scheduled to arrive this afternoon. / About what time in the afternoon? I have to leave at three. / It will probably be delivered between two and four. / Then could you leave it with the security office?",
+"Cliente, su pedido llegará esta tarde. / ¿A qué hora de la tarde? Tengo que salir a las tres. / Probablemente se entregue entre las dos y las cuatro. / Entonces, ¿podría dejarlo en la conserjería?"
+],
+"q": [
+"고객은 왜 시간을 물어봅니까?",
+"세 시에 나가야 해서",
+[
+"집에 없을 것 같아서",
+"물건이 급해서",
+"비가 와서"
+],
+"Why does the customer ask about the time?",
+"¿Por qué pregunta la hora el cliente?"
+]
+},
+{
+"s": [
+"한국어를 처음 배울 때 가장 힘들었던 게 뭐예요?",
+"존댓말이요. 상황에 따라 말이 달라져서 어려웠어요.",
+"지금은 많이 익숙해졌죠?",
+"네, 한국 친구들과 자주 이야기하다 보니 자연스러워졌어요."
+],
+"t": [
+"What was hardest when you first learned Korean? / Honorific speech. It was hard because the speech changes by situation. / Now you've gotten used to it, right? / Yes, since I talk often with Korean friends, it has become natural.",
+"¿Qué fue lo más difícil al empezar a aprender coreano? / El habla honorífica. Era difícil porque cambia según la situación. / Ahora ya te has acostumbrado, ¿verdad? / Sí, como hablo a menudo con amigos coreanos, se ha vuelto natural."
+],
+"q": [
+"한국어를 배울 때 가장 어려웠던 것은 무엇입니까?",
+"존댓말",
+[
+"발음",
+"한글",
+"숫자"
+],
+"What was most difficult when learning Korean?",
+"¿Qué fue lo más difícil al aprender coreano?"
+]
+}
+]
+}

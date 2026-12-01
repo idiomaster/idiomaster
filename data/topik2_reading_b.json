@@ -1,0 +1,155 @@
+{
+"level": "T2",
+"reading": [
+{
+"title": "주말 계획",
+"text": "이번 주말에 친구들과 한강에 갈 거예요. 우리는 자전거를 타고 치킨을 먹을 거예요. 토요일에는 날씨가 좋을 것 같아요. 그래서 아침 열 시에 만나기로 했어요.",
+"en": "This weekend I will go to the Han River with friends. We will ride bikes and eat chicken. The weather seems like it will be nice on Saturday. So we decided to meet at ten in the morning.",
+"es": "Este fin de semana iré al río Han con mis amigos. Andaremos en bicicleta y comeremos pollo. Parece que el sábado hará buen tiempo. Por eso quedamos en vernos a las diez de la mañana.",
+"q": [
+[
+"이 사람은 한강에서 무엇을 할 거예요?",
+"자전거를 타고 치킨을 먹는다",
+[
+"수영을 한다",
+"영화를 본다",
+"쇼핑을 한다"
+],
+"What will this person do at the Han River?",
+"¿Qué hará esta persona en el río Han?"
+],
+[
+"몇 시에 만나요?",
+"아침 열 시",
+[
+"저녁 열 시",
+"아침 아홉 시",
+"낮 열두 시"
+],
+"What time will they meet?",
+"¿A qué hora se reúnen?"
+]
+]
+},
+{
+"title": "약국에서",
+"text": "어제부터 머리가 아프고 열이 나서 약국에 갔어요. 약사가 감기라고 했어요. 약을 하루에 세 번, 밥을 먹은 후에 먹어야 해요. 그리고 물을 많이 마시고 푹 쉬어야 해요.",
+"en": "Since yesterday I have had a headache and a fever, so I went to the pharmacy. The pharmacist said it was a cold. I must take the medicine three times a day, after meals. And I must drink a lot of water and rest well.",
+"es": "Desde ayer tengo dolor de cabeza y fiebre, así que fui a la farmacia. El farmacéutico dijo que era un resfriado. Debo tomar la medicina tres veces al día, después de comer. Y debo beber mucha agua y descansar bien.",
+"q": [
+[
+"약은 언제 먹어야 해요?",
+"밥을 먹은 후에",
+[
+"밥을 먹기 전에",
+"잠자기 전에",
+"아침에만"
+],
+"When should the medicine be taken?",
+"¿Cuándo hay que tomar la medicina?"
+],
+[
+"이 사람은 어디가 아파요?",
+"머리가 아프고 열이 나요",
+[
+"배가 아파요",
+"다리를 다쳤어요",
+"이가 아파요"
+],
+"What is wrong with this person?",
+"¿Qué le pasa a esta persona?"
+]
+]
+},
+{
+"title": "지하철 분실물",
+"text": "어제 지하철에서 가방을 잃어버렸어요. 그래서 분실물 센터에 전화했어요. 직원이 가방의 색깔과 모양을 물어봤어요. 오늘 오후에 센터에 가서 가방을 찾을 거예요.",
+"en": "Yesterday I lost my bag on the subway. So I called the lost-and-found center. The staff asked about the color and shape of the bag. This afternoon I will go to the center and pick up my bag.",
+"es": "Ayer perdí mi bolso en el metro. Por eso llamé al centro de objetos perdidos. El empleado me preguntó el color y la forma del bolso. Esta tarde iré al centro a recoger mi bolso.",
+"q": [
+[
+"이 사람은 오늘 오후에 무엇을 할 거예요?",
+"센터에 가서 가방을 찾는다",
+[
+"새 가방을 산다",
+"지하철을 탄다",
+"직원에게 전화한다"
+],
+"What will this person do this afternoon?",
+"¿Qué hará esta persona esta tarde?"
+],
+[
+"직원은 무엇을 물어봤어요?",
+"가방의 색깔과 모양",
+[
+"이름과 나이",
+"전화번호",
+"지하철 역 이름"
+],
+"What did the staff ask?",
+"¿Qué preguntó el empleado?"
+]
+]
+},
+{
+"title": "한국어 공부",
+"text": "저는 한국어를 배운 지 육 개월 됐어요. 처음에는 한글을 읽는 것이 어려웠어요. 하지만 매일 삼십 분씩 연습해서 지금은 쉬운 책을 읽을 수 있어요. 다음 달에는 토픽 시험을 볼 거예요.",
+"en": "It has been six months since I started learning Korean. At first, reading Hangul was hard. But I practiced thirty minutes every day, so now I can read easy books. Next month I will take the TOPIK exam.",
+"es": "Hace seis meses que aprendo coreano. Al principio leer el hangul era difícil. Pero practiqué treinta minutos cada día, así que ahora puedo leer libros fáciles. El mes que viene haré el examen TOPIK.",
+"q": [
+[
+"이 사람은 한국어를 얼마나 배웠어요?",
+"육 개월",
+[
+"일 년",
+"삼 개월",
+"이 개월"
+],
+"How long has this person studied Korean?",
+"¿Cuánto tiempo lleva estudiando coreano esta persona?"
+],
+[
+"다음 달에 무엇을 할 거예요?",
+"토픽 시험을 본다",
+[
+"여행을 간다",
+"이사를 한다",
+"책을 산다"
+],
+"What will this person do next month?",
+"¿Qué hará esta persona el mes que viene?"
+]
+]
+},
+{
+"title": "식당 예약",
+"text": "오늘 저녁 일곱 시에 식당을 예약했어요. 가족 네 명이 갈 거예요. 그 식당은 불고기가 유명하고 가격도 비싸지 않아요. 주차장이 없어서 지하철을 타고 가기로 했어요.",
+"en": "I booked a restaurant for seven this evening. Four family members will go. That restaurant is famous for bulgogi and the price is not expensive either. There is no parking lot, so we decided to go by subway.",
+"es": "Reservé un restaurante para las siete de esta tarde. Iremos cuatro familiares. Ese restaurante es famoso por el bulgogi y el precio tampoco es caro. No hay estacionamiento, así que decidimos ir en metro.",
+"q": [
+[
+"왜 지하철을 타고 가요?",
+"주차장이 없어서",
+[
+"길이 멀어서",
+"차가 고장 나서",
+"비가 와서"
+],
+"Why do they go by subway?",
+"¿Por qué van en metro?"
+],
+[
+"그 식당은 무엇이 유명해요?",
+"불고기",
+[
+"김치찌개",
+"비빔밥",
+"치킨"
+],
+"What is the restaurant famous for?",
+"¿Por qué es famoso el restaurante?"
+]
+]
+}
+]
+}

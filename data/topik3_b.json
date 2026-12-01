@@ -1,0 +1,1010 @@
+{
+"level": "T3",
+"words": {
+"사회와 생활": [
+[
+"이웃",
+"iut",
+"neighbor",
+"el vecino"
+],
+[
+"주민",
+"jumin",
+"resident",
+"el residente"
+],
+[
+"시민",
+"simin",
+"citizen",
+"el ciudadano"
+],
+[
+"공공장소",
+"gonggongjangso",
+"public place",
+"el lugar público"
+],
+[
+"질서",
+"jilseo",
+"order",
+"el orden"
+],
+[
+"예절",
+"yejeol",
+"etiquette",
+"la etiqueta"
+],
+[
+"소음",
+"soeum",
+"noise",
+"el ruido"
+],
+[
+"쓰레기",
+"sseuregi",
+"trash",
+"la basura"
+],
+[
+"분리수거",
+"bunrisugeo",
+"recycling sorting",
+"la separación de residuos"
+],
+[
+"재활용",
+"jaehwalyong",
+"recycling",
+"el reciclaje"
+],
+[
+"환경",
+"hwangyeong",
+"environment",
+"el medio ambiente"
+],
+[
+"오염",
+"oyeom",
+"pollution",
+"la contaminación"
+],
+[
+"날씨",
+"nalssi",
+"weather",
+"el tiempo"
+],
+[
+"기온",
+"gion",
+"temperature",
+"la temperatura"
+],
+[
+"태풍",
+"taepung",
+"typhoon",
+"el tifón"
+],
+[
+"홍수",
+"hongsu",
+"flood",
+"la inundación"
+],
+[
+"지진",
+"jijin",
+"earthquake",
+"el terremoto"
+],
+[
+"인구",
+"ingu",
+"population",
+"la población"
+],
+[
+"도시",
+"dosi",
+"city",
+"la ciudad"
+],
+[
+"농촌",
+"nongchon",
+"rural area",
+"el campo"
+],
+[
+"교외",
+"gyooe",
+"suburb",
+"las afueras"
+],
+[
+"관리비",
+"gwanribi",
+"maintenance fee",
+"los gastos de comunidad"
+],
+[
+"보증금",
+"bojeunggeum",
+"deposit",
+"la fianza"
+]
+],
+"직장과 경제": [
+[
+"경력",
+"gyeongryeok",
+"career / experience",
+"la experiencia laboral"
+],
+[
+"지원",
+"jiwon",
+"application / support",
+"la solicitud / el apoyo"
+],
+[
+"합격",
+"hapgyeok",
+"passing",
+"la aprobación"
+],
+[
+"불합격",
+"bulhapgyeok",
+"failing",
+"el suspenso"
+],
+[
+"동료",
+"dongryo",
+"colleague",
+"el compañero de trabajo"
+],
+[
+"후배",
+"hubae",
+"junior",
+"el subordinado / el menor"
+],
+[
+"선배",
+"seonbae",
+"senior",
+"el mayor / el veterano"
+],
+[
+"승진",
+"seungjin",
+"promotion",
+"el ascenso"
+],
+[
+"연봉",
+"yeonbong",
+"annual salary",
+"el sueldo anual"
+],
+[
+"보너스",
+"boneoseu",
+"bonus",
+"la bonificación"
+],
+[
+"이자",
+"ija",
+"interest",
+"el interés"
+],
+[
+"소비",
+"sobi",
+"consumption",
+"el consumo"
+],
+[
+"수출",
+"suchul",
+"export",
+"la exportación"
+],
+[
+"경기",
+"gyeonggi",
+"economy / game",
+"la economía / el partido"
+],
+[
+"업무",
+"eopmu",
+"work duties",
+"las tareas laborales"
+],
+[
+"책임",
+"chaekim",
+"responsibility",
+"la responsabilidad"
+]
+],
+"교육과 학문": [
+[
+"전공",
+"jeongong",
+"major",
+"la especialidad"
+],
+[
+"학점",
+"hakjeom",
+"credit / grade",
+"el crédito / la nota"
+],
+[
+"장학금",
+"janghakgeum",
+"scholarship",
+"la beca"
+],
+[
+"발표",
+"balpyo",
+"presentation",
+"la presentación"
+],
+[
+"토론",
+"toron",
+"debate",
+"el debate"
+],
+[
+"강의",
+"gangui",
+"lecture",
+"la clase magistral"
+],
+[
+"교수",
+"gyosu",
+"professor",
+"el profesor"
+],
+[
+"유학",
+"yuhak",
+"studying abroad",
+"estudiar en el extranjero"
+],
+[
+"자격증",
+"jagyeokjeung",
+"certificate",
+"el certificado"
+],
+[
+"과정",
+"gwajeong",
+"process / course",
+"el proceso / el curso"
+],
+[
+"경험",
+"gyeongheom",
+"experience",
+"la experiencia"
+],
+[
+"실력",
+"silryeok",
+"skill",
+"la habilidad"
+],
+[
+"목표",
+"mokpyo",
+"goal",
+"la meta"
+],
+[
+"성공",
+"seonggong",
+"success",
+"el éxito"
+],
+[
+"실패",
+"silpae",
+"failure",
+"el fracaso"
+],
+[
+"노력",
+"noryeok",
+"effort",
+"el esfuerzo"
+]
+],
+"건강과 문화": [
+[
+"습관",
+"seupgwan",
+"habit",
+"el hábito"
+],
+[
+"스트레스",
+"seuteureseu",
+"stress",
+"el estrés"
+],
+[
+"체력",
+"cheryeok",
+"physical strength",
+"la resistencia física"
+],
+[
+"비만",
+"biman",
+"obesity",
+"la obesidad"
+],
+[
+"영양",
+"yeongyang",
+"nutrition",
+"la nutrición"
+],
+[
+"치료",
+"chiryo",
+"treatment",
+"el tratamiento"
+],
+[
+"예방",
+"yebang",
+"prevention",
+"la prevención"
+],
+[
+"검사",
+"geomsa",
+"examination",
+"el examen médico"
+],
+[
+"전시회",
+"jeonsihoe",
+"exhibition",
+"la exposición"
+],
+[
+"공연",
+"gongyeon",
+"performance",
+"el espectáculo"
+],
+[
+"축제",
+"chukje",
+"festival",
+"el festival"
+],
+[
+"전통",
+"jeontong",
+"tradition",
+"la tradición"
+],
+[
+"문화재",
+"munhwajae",
+"cultural property",
+"el patrimonio cultural"
+],
+[
+"유적지",
+"yujeokji",
+"historic site",
+"el sitio histórico"
+],
+[
+"관람",
+"gwanram",
+"viewing",
+"la visita"
+],
+[
+"취미생활",
+"chwimisaenghwal",
+"hobby life",
+"la afición"
+]
+],
+"감정과 관계": [
+[
+"우정",
+"ujeong",
+"friendship",
+"la amistad"
+],
+[
+"사랑",
+"sarang",
+"love",
+"el amor"
+],
+[
+"신뢰",
+"sinroe",
+"trust",
+"la confianza"
+],
+[
+"양보",
+"yangbo",
+"concession",
+"la cesión"
+],
+[
+"존중",
+"jonjung",
+"respect",
+"el respeto"
+],
+[
+"실망",
+"silmang",
+"disappointment",
+"la decepción"
+],
+[
+"감동",
+"gamdong",
+"being moved",
+"la emoción"
+],
+[
+"만족",
+"manjok",
+"satisfaction",
+"la satisfacción"
+],
+[
+"불만",
+"bulman",
+"complaint",
+"la queja"
+]
+],
+"동사 4": [
+[
+"신청하다",
+"sincheonghada",
+"to apply",
+"solicitar"
+],
+[
+"제출하다",
+"jechulhada",
+"to submit",
+"presentar"
+],
+[
+"확인하다",
+"hwakinhada",
+"to confirm",
+"confirmar"
+],
+[
+"취소하다",
+"chwisohada",
+"to cancel",
+"cancelar"
+],
+[
+"변경하다",
+"byeongyeonghada",
+"to change",
+"modificar"
+],
+[
+"연락하다",
+"yeonrakhada",
+"to contact",
+"contactar"
+],
+[
+"이해하다",
+"ihaehada",
+"to understand",
+"comprender"
+],
+[
+"추천하다",
+"chucheonhada",
+"to recommend",
+"recomendar"
+],
+[
+"극복하다",
+"geukbokhada",
+"to overcome",
+"superar"
+],
+[
+"지키다",
+"jikida",
+"to keep / protect",
+"cumplir / proteger"
+],
+[
+"늘다",
+"neulda",
+"to increase",
+"aumentar"
+],
+[
+"줄다",
+"julda",
+"to decrease",
+"disminuir"
+],
+[
+"참다",
+"chamda",
+"to endure",
+"aguantar"
+],
+[
+"포기하다",
+"pogihada",
+"to give up",
+"rendirse"
+],
+[
+"도전하다",
+"dojeonhada",
+"to challenge",
+"desafiar"
+]
+],
+"형용사 4": [
+[
+"적극적이다",
+"jeokgeukjeokida",
+"to be active / proactive",
+"ser activo"
+],
+[
+"소극적이다",
+"sogeukjeokida",
+"to be passive",
+"ser pasivo"
+],
+[
+"긍정적이다",
+"geungjeongjeokida",
+"to be positive",
+"ser positivo"
+],
+[
+"부정적이다",
+"bujeongjeokida",
+"to be negative",
+"ser negativo"
+],
+[
+"다양하다",
+"dayanghada",
+"to be diverse",
+"ser diverso"
+],
+[
+"어색하다",
+"eosaekhada",
+"to be awkward",
+"ser incómodo / raro"
+],
+[
+"자연스럽다",
+"jayeonseureopda",
+"to be natural",
+"ser natural"
+],
+[
+"익숙하다",
+"iksukhada",
+"to be familiar",
+"estar acostumbrado"
+],
+[
+"낯설다",
+"natseolda",
+"to be unfamiliar",
+"ser desconocido"
+],
+[
+"뚜렷하다",
+"tturyeothada",
+"to be distinct",
+"ser nítido"
+]
+],
+"부사와 접속": [
+[
+"그러나",
+"geureona",
+"however",
+"sin embargo"
+],
+[
+"그래서",
+"geuraeseo",
+"so",
+"por eso"
+],
+[
+"그러므로",
+"geureomeuro",
+"therefore",
+"por lo tanto"
+],
+[
+"따라서",
+"ttaraseo",
+"therefore",
+"por consiguiente"
+],
+[
+"게다가",
+"gedaga",
+"moreover",
+"además"
+],
+[
+"반드시",
+"bandeusi",
+"by all means",
+"sin falta"
+],
+[
+"아마",
+"ama",
+"perhaps",
+"quizás"
+],
+[
+"결국",
+"gyeolguk",
+"in the end",
+"al final"
+],
+[
+"드디어",
+"deudieo",
+"at last",
+"por fin"
+],
+[
+"사실",
+"sasil",
+"in fact",
+"en realidad"
+],
+[
+"특히",
+"teukhi",
+"especially",
+"especialmente"
+],
+[
+"대부분",
+"daebubun",
+"mostly",
+"la mayoría"
+],
+[
+"전혀",
+"jeonhyeo",
+"not at all",
+"en absoluto"
+],
+[
+"거의",
+"geoui",
+"almost",
+"casi"
+]
+]
+},
+"fill": [
+[
+"늦지 않___ 일찍 일어났어요.",
+"도록",
+[
+"으니까",
+"지만",
+"는데"
+],
+"I got up early so as not to be late.",
+"Me levanté temprano para no llegar tarde."
+],
+[
+"저는 아침에 일찍 일어나는 ___.",
+"편이에요",
+[
+"적이에요",
+"줄이에요",
+"때문이에요"
+],
+"I tend to get up early in the morning.",
+"Suelo levantarme temprano por la mañana."
+],
+[
+"제가 요리하는 ___ 아이는 놀았어요.",
+"동안",
+[
+"때문",
+"후에",
+"대신"
+],
+"While I cooked, the child played.",
+"Mientras yo cocinaba, el niño jugó."
+],
+[
+"밖이 추울 ___ 옷을 따뜻하게 입으세요.",
+"테니까",
+[
+"지만",
+"는데도",
+"더라도"
+],
+"It will be cold outside, so dress warmly.",
+"Hará frío fuera, así que abríguese."
+],
+[
+"내일은 눈이 올___ 몰라요.",
+"지도",
+[
+"수도",
+"만도",
+"것도"
+],
+"It might snow tomorrow.",
+"Puede que nieve mañana."
+],
+[
+"길을 가___ 친구를 만났어요.",
+"다가",
+[
+"면서",
+"고서",
+"지만"
+],
+"While walking, I met a friend.",
+"Mientras caminaba, me encontré con un amigo."
+],
+[
+"손님이 오기 전에 청소해 ___.",
+"놓았어요",
+[
+"있었어요",
+"갔어요",
+"봤어요"
+],
+"I cleaned in advance before the guests came.",
+"Limpié de antemano antes de que llegaran los invitados."
+],
+[
+"오늘은 휴일이___.",
+"잖아요",
+[
+"거든요",
+"네요",
+"군요"
+],
+"Today is a holiday, you know.",
+"Hoy es festivo, ¿sabes?"
+],
+[
+"계단에서 넘어질 ___했어요.",
+"뻔",
+[
+"듯",
+"척",
+"만"
+],
+"I almost fell down the stairs.",
+"Casi me caigo por las escaleras."
+],
+[
+"친구가 내일 온___ 했어요.",
+"다고",
+[
+"려고",
+"는데",
+"면서"
+],
+"My friend said he would come tomorrow.",
+"Mi amigo dijo que vendría mañana."
+],
+[
+"늦을___ 택시를 탔어요.",
+"까 봐",
+[
+"기 때문에",
+"는 바람에",
+"느라고"
+],
+"I took a taxi for fear of being late.",
+"Tomé un taxi por miedo a llegar tarde."
+],
+[
+"회의가 끝난 ___ 점심을 먹읍시다.",
+"다음에",
+[
+"전에",
+"동안",
+"때문에"
+],
+"Let's have lunch after the meeting ends.",
+"Almorcemos después de que termine la reunión."
+]
+],
+"order": [
+[
+"늦지 않도록 일찍 일어났어요",
+"I got up early so as not to be late.",
+"Me levanté temprano para no llegar tarde.",
+[]
+],
+[
+"모두가 들을 수 있도록 크게 말해 주세요",
+"Please speak loudly so that everyone can hear.",
+"Hable alto para que todos puedan oír.",
+[]
+],
+[
+"저는 아침에 일찍 일어나는 편이에요",
+"I tend to get up early in the morning.",
+"Suelo levantarme temprano por la mañana.",
+[]
+],
+[
+"이 식당은 값이 싼 편이에요",
+"This restaurant tends to be cheap.",
+"Este restaurante suele ser barato.",
+[]
+],
+[
+"제가 요리하는 동안 아이는 놀았어요",
+"While I cooked, the child played.",
+"Mientras yo cocinaba, el niño jugó.",
+[]
+],
+[
+"방학하는 동안 한국어를 공부했어요",
+"I studied Korean during the vacation.",
+"Estudié coreano durante las vacaciones.",
+[]
+],
+[
+"밖이 추울 테니까 옷을 따뜻하게 입으세요",
+"It will be cold outside, so dress warmly.",
+"Hará frío fuera, así que abríguese.",
+[]
+],
+[
+"내가 도와줄 테니까 걱정하지 마세요",
+"I'll help you, so don't worry.",
+"Yo le ayudaré, no se preocupe.",
+[]
+],
+[
+"내일은 눈이 올지도 몰라요",
+"It might snow tomorrow.",
+"Puede que nieve mañana.",
+[]
+],
+[
+"그 사람이 벌써 갔을지도 몰라요",
+"He might have already left.",
+"Puede que ya se haya ido.",
+[]
+],
+[
+"길을 가다가 친구를 만났어요",
+"While walking, I met a friend.",
+"Mientras caminaba, me encontré con un amigo.",
+[]
+],
+[
+"공부하다가 잠이 들었어요",
+"I fell asleep while studying.",
+"Me quedé dormido mientras estudiaba.",
+[]
+],
+[
+"손님이 오기 전에 청소해 놓았어요",
+"I cleaned in advance before the guests came.",
+"Limpié de antemano antes de que llegaran los invitados.",
+[]
+],
+[
+"창문을 열어 놓으세요",
+"Please leave the window open.",
+"Deje la ventana abierta.",
+[]
+],
+[
+"제가 어제 말했잖아요",
+"I told you yesterday, remember?",
+"Te lo dije ayer, ¿recuerdas?",
+[]
+],
+[
+"계단에서 넘어질 뻔했어요",
+"I almost fell down the stairs.",
+"Casi me caigo por las escaleras.",
+[]
+],
+[
+"버스를 놓칠 뻔했어요",
+"I almost missed the bus.",
+"Casi pierdo el autobús.",
+[]
+],
+[
+"친구가 내일 온다고 했어요",
+"My friend said he would come tomorrow.",
+"Mi amigo dijo que vendría mañana.",
+[]
+],
+[
+"뉴스에서 비가 많이 온다고 해요",
+"The news says it will rain a lot.",
+"Las noticias dicen que lloverá mucho.",
+[]
+],
+[
+"늦을까 봐 택시를 탔어요",
+"I took a taxi for fear of being late.",
+"Tomé un taxi por miedo a llegar tarde.",
+[]
+],
+[
+"비가 올까 봐 우산을 가져왔어요",
+"I brought an umbrella in case it rained.",
+"Traje un paraguas por si llovía.",
+[]
+],
+[
+"회의가 끝난 다음에 점심을 먹읍시다",
+"Let's have lunch after the meeting ends.",
+"Almorcemos después de que termine la reunión.",
+[]
+],
+[
+"서류를 확인한 다음에 서명해 주세요",
+"Please sign after checking the documents.",
+"Firme después de revisar los documentos.",
+[]
+]
+],
+"situation": []
+}

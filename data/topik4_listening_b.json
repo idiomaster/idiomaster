@@ -1,0 +1,189 @@
+{
+"level": "T4",
+"listening": [
+{
+"s": [
+"이번 신제품 광고를 어떻게 만들면 좋을까요?",
+"젊은 층을 겨냥해서 짧은 영상으로 만드는 건 어떨까요?",
+"좋은 생각이에요. 그렇지만 비용이 문제일 텐데요.",
+"예산 안에서 할 수 있도록 방법을 찾아보겠습니다."
+],
+"t": [
+"How should we make the ad for the new product? / How about making a short video aimed at young people? / Good idea. But cost would be a problem. / I'll find a way to do it within the budget.",
+"¿Cómo hacemos el anuncio del nuevo producto? / ¿Y si hacemos un vídeo corto dirigido a los jóvenes? / Buena idea. Pero el costo sería un problema. / Buscaré la forma de hacerlo dentro del presupuesto."
+],
+"q": [
+"남자가 제안한 것은 무엇입니까?",
+"젊은 층을 위한 짧은 영상",
+[
+"긴 드라마",
+"신문 광고",
+"라디오 광고"
+],
+"What did the man propose?",
+"¿Qué propuso el hombre?"
+]
+},
+{
+"s": [
+"이번 달 전기 요금이 너무 많이 나왔어요.",
+"에어컨을 계속 켜 놓았으니까 그럴 수밖에 없죠.",
+"앞으로는 선풍기를 같이 쓰면서 온도를 조금 높여야겠어요.",
+"네, 그러면 요금도 줄고 환경에도 도움이 될 거예요."
+],
+"t": [
+"This month's electricity bill came out too high. / Since we left the air conditioner on all the time, it can't be helped. / From now on I should use a fan together and raise the temperature a bit. / Yes, then the bill will drop and it will help the environment too.",
+"La factura de la luz de este mes ha salido muy alta. / Como dejamos el aire acondicionado siempre encendido, es normal. / A partir de ahora usaré también un ventilador y subiré un poco la temperatura. / Sí, así bajará la factura y ayudará al medio ambiente."
+],
+"q": [
+"전기 요금이 많이 나온 이유는 무엇입니까?",
+"에어컨을 계속 켜 놓아서",
+[
+"전기가 비싸서",
+"새 냉장고를 사서",
+"집이 커서"
+],
+"Why was the electricity bill high?",
+"¿Por qué fue alta la factura de la luz?"
+]
+},
+{
+"s": [
+"다음 주에 있을 취업 박람회에 참석하실 거예요?",
+"네, 이력서를 미리 준비해 가려고 해요.",
+"면접 연습도 해 두는 게 좋을 것 같아요.",
+"맞아요. 친구랑 같이 해 보려고요."
+],
+"t": [
+"Will you attend the job fair next week? / Yes, I plan to prepare my resume in advance. / It would be good to practice interviews too. / Right. I'm going to try with a friend.",
+"¿Asistirá a la feria de empleo de la próxima semana? / Sí, pienso preparar el currículum con antelación. / Sería bueno practicar también las entrevistas. / Cierto. Voy a intentarlo con un amigo."
+],
+"q": [
+"여자는 박람회 전에 무엇을 하려고 합니까?",
+"이력서를 준비하고 면접 연습을 한다",
+[
+"여행을 간다",
+"새 옷을 산다",
+"박람회를 취소한다"
+],
+"What will the woman do before the fair?",
+"¿Qué hará la mujer antes de la feria?"
+]
+},
+{
+"s": [
+"어제 본 영화 어땠어요?",
+"내용은 감동적이었는데 너무 길어서 지루한 부분도 있었어요.",
+"저도 보고 싶었는데 어떻게 할까 고민이에요.",
+"시간이 있다면 한번 보세요. 배우들의 연기는 정말 뛰어나요."
+],
+"t": [
+"How was the movie you saw yesterday? / The story was moving, but it was so long that some parts were boring. / I wanted to see it too but I'm unsure what to do. / If you have time, watch it once. The actors' performances are truly outstanding.",
+"¿Qué tal la película que viste ayer? / La historia fue conmovedora, pero era tan larga que algunas partes resultaban aburridas. / Yo también quería verla pero no sé qué hacer. / Si tienes tiempo, véala una vez. La actuación de los actores es realmente sobresaliente."
+],
+"q": [
+"영화의 좋은 점은 무엇입니까?",
+"배우들의 연기",
+[
+"짧은 시간",
+"재미있는 음악",
+"저렴한 값"
+],
+"What is good about the movie?",
+"¿Qué tiene de bueno la película?"
+]
+},
+{
+"s": [
+"도서관 이용 시간이 바뀐다면서요?",
+"네, 다음 달부터 평일은 저녁 열 시까지 연다고 해요.",
+"그럼 퇴근하고 가도 되겠네요.",
+"주말에는 오히려 한 시간 일찍 닫는대요."
+],
+"t": [
+"I heard the library hours are changing? / Yes, from next month it will open until ten in the evening on weekdays. / Then I can go after work. / On weekends, on the contrary, it will close an hour early.",
+"¿Dicen que cambia el horario de la biblioteca? / Sí, desde el mes que viene abrirá hasta las diez de la noche entre semana. / Entonces podré ir después del trabajo. / Los fines de semana, en cambio, cerrará una hora antes."
+],
+"q": [
+"주말 이용 시간은 어떻게 바뀝니까?",
+"한 시간 일찍 닫는다",
+[
+"한 시간 늦게 닫는다",
+"변화가 없다",
+"문을 닫는다"
+],
+"How will the weekend hours change?",
+"¿Cómo cambiará el horario del fin de semana?"
+]
+},
+{
+"s": [
+"제 발표 자료 좀 봐 주시겠어요?",
+"네, 그런데 글자가 너무 작아서 뒤에서는 안 보일 것 같아요.",
+"그렇군요. 글자 크기를 키우겠습니다.",
+"그리고 그래프를 하나 넣으면 훨씬 이해하기 쉬울 거예요."
+],
+"t": [
+"Could you look at my presentation material? / Yes, but the letters are too small so I think they won't be visible from the back. / I see. I'll enlarge the font size. / And if you add a graph it will be much easier to understand.",
+"¿Podría revisar mi material de presentación? / Sí, pero las letras son tan pequeñas que creo que no se verán desde atrás. / Ya veo. Aumentaré el tamaño de letra. / Y si añade un gráfico será mucho más fácil de entender."
+],
+"q": [
+"남자의 지적은 무엇입니까?",
+"글자가 너무 작다",
+[
+"내용이 틀렸다",
+"발표가 길다",
+"색이 어둡다"
+],
+"What does the man point out?",
+"¿Qué señala el hombre?"
+]
+},
+{
+"s": [
+"새로 이사한 집은 어때요?",
+"조용하고 교통도 편리한데 오래된 건물이라 겨울에 좀 추워요.",
+"난방이 잘 안 되나 봐요.",
+"네, 그래서 집주인에게 수리를 요청했어요."
+],
+"t": [
+"How is the new house you moved to? / It's quiet and transport is convenient, but it's an old building so it's a bit cold in winter. / Heating must not work well. / Yes, so I asked the landlord for repairs.",
+"¿Qué tal la casa nueva a la que te mudaste? / Es tranquila y el transporte es cómodo, pero es un edificio viejo y en invierno hace algo de frío. / Debe de no funcionar bien la calefacción. / Sí, por eso le pedí al casero que lo arreglara."
+],
+"q": [
+"남자는 집주인에게 무엇을 요청했습니까?",
+"수리",
+[
+"이사",
+"월세 인하",
+"청소"
+],
+"What did the man ask the landlord for?",
+"¿Qué le pidió el hombre al casero?"
+]
+},
+{
+"s": [
+"오늘 면접은 어땠어요?",
+"긴장해서 말을 잘 못한 것 같아요. 준비한 답을 다 말하지 못했어요.",
+"너무 걱정하지 마세요. 결과는 기다려 봐야 알죠.",
+"네, 일주일 뒤에 연락이 온다고 했어요."
+],
+"t": [
+"How was today's interview? / I was nervous and don't think I spoke well. I couldn't say all the answers I prepared. / Don't worry too much. You can only know the result by waiting. / Yes, they said they'd contact me in a week.",
+"¿Qué tal la entrevista de hoy? / Estaba nervioso y creo que no hablé bien. No pude decir todas las respuestas que había preparado. / No te preocupes demasiado. El resultado hay que esperarlo. / Sí, dijeron que me contactarían en una semana."
+],
+"q": [
+"결과는 언제 알 수 있습니까?",
+"일주일 뒤",
+[
+"내일",
+"한 달 뒤",
+"오늘"
+],
+"When will the result be known?",
+"¿Cuándo se sabrá el resultado?"
+]
+}
+]
+}

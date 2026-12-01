@@ -1,0 +1,478 @@
+{
+"level": "T6",
+"grammar": [
+{
+"p": "-건만 (대조)",
+"e": [
+"'Although ~'. Literary contrast; the result is opposite to expectation.",
+"'Aunque ~'. Contraste literario; el resultado es contrario a lo esperado."
+],
+"ex": [
+[
+"열심히 했건만 결과가 좋지 않았어요.",
+"Although I worked hard, the result wasn't good.",
+"Aunque trabajé duro, el resultado no fue bueno."
+],
+[
+"기다리고 기다렸건만 그는 오지 않았어요.",
+"Though I waited and waited, he didn't come.",
+"Aunque esperé y esperé, él no vino."
+]
+],
+"q": [
+[
+"열심히 했___ 결과가 좋지 않았어요.",
+"건만",
+[
+"으니까",
+"기에",
+"므로"
+],
+"Although I worked hard, the result wasn't good.",
+"Aunque trabajé duro, el resultado no fue bueno."
+],
+[
+"기다리고 기다렸___ 그는 오지 않았어요.",
+"건만",
+[
+"으니까",
+"기에",
+"므로"
+],
+"Though I waited and waited, he didn't come.",
+"Aunque esperé y esperé, él no vino."
+]
+]
+},
+{
+"p": "-(으)ㄴ들 (양보)",
+"e": [
+"'Even if ~'. Concession: even if so, it is no use.",
+"'Aunque ~'. Concesión: aunque sea así, es inútil."
+],
+"ex": [
+[
+"후회한들 소용없어요.",
+"Even if you regret it, it's no use.",
+"Aunque te arrepientas, es inútil."
+],
+[
+"지금 와서 사과한들 무슨 소용이 있겠어요?",
+"Even if you apologize now, what use would it be?",
+"Aunque te disculpes ahora, ¿de qué serviría?"
+]
+],
+"q": [
+[
+"후회한___ 소용없어요.",
+"들",
+[
+"고서",
+"자마자",
+"채로"
+],
+"Even if you regret it, it's no use.",
+"Aunque te arrepientas, es inútil."
+],
+[
+"지금 와서 사과한___ 무슨 소용이 있겠어요?",
+"들",
+[
+"고서",
+"자마자",
+"채로"
+],
+"Even if you apologize now, what use would it be?",
+"Aunque te disculpes ahora, ¿de qué serviría?"
+]
+]
+},
+{
+"p": "-(으)나마 (불충분한 양보)",
+"e": [
+"'Though small/little, ~'. Even if not enough.",
+"'Aunque sea poco ~'. Aunque no sea suficiente."
+],
+"ex": [
+[
+"작으나마 선물을 준비했어요.",
+"Though small, I prepared a gift.",
+"Aunque pequeño, preparé un regalo."
+],
+[
+"적으나마 도움이 되었으면 좋겠어요.",
+"I hope it helps, even if only a little.",
+"Ojalá ayude, aunque sea poco."
+]
+],
+"q": [
+[
+"작___ 선물을 준비했어요.",
+"으나마",
+[
+"으니까",
+"으면서",
+"은데도"
+],
+"Though small, I prepared a gift.",
+"Aunque pequeño, preparé un regalo."
+],
+[
+"적___ 도움이 되었으면 좋겠어요.",
+"으나마",
+[
+"으니까",
+"으면서",
+"은데도"
+],
+"I hope it helps, even if only a little.",
+"Ojalá ayude, aunque sea poco."
+]
+]
+},
+{
+"p": "-다 못해 (한계 초과)",
+"e": [
+"'So ~ that (it goes beyond)'. Beyond the limit, then another reaction.",
+"'Tan ~ que (se supera el límite)'. Más allá del límite surge otra reacción."
+],
+"ex": [
+[
+"기다리다 못해 직접 찾아갔어요.",
+"I couldn't wait any longer and went to see him myself.",
+"Ya no pude esperar más y fui a verlo yo mismo."
+],
+[
+"참다 못해 한마디 했어요.",
+"I couldn't bear it any longer and said something.",
+"No pude aguantar más y dije algo."
+]
+],
+"q": [
+[
+"기다리___ 직접 찾아갔어요.",
+"다 못해",
+[
+"느라고",
+"기에",
+"자마자"
+],
+"I couldn't wait any longer and went to see him myself.",
+"Ya no pude esperar más y fui a verlo yo mismo."
+],
+[
+"참___ 한마디 했어요.",
+"다 못해",
+[
+"느라고",
+"기에",
+"자마자"
+],
+"I couldn't bear it any longer and said something.",
+"No pude aguantar más y dije algo."
+]
+]
+},
+{
+"p": "-는 둥 마는 둥 (건성)",
+"e": [
+"'Half-heartedly ~'. Doing something perfunctorily.",
+"'Haciendo ~ a medias'. Hacer algo por cumplir."
+],
+"ex": [
+[
+"밥을 먹는 둥 마는 둥 하고 나갔어요.",
+"He ate half-heartedly and left.",
+"Comió a medias y salió."
+],
+[
+"청소를 하는 둥 마는 둥 했어요.",
+"I cleaned half-heartedly.",
+"Limpié a medias."
+]
+],
+"q": [
+[
+"밥을 먹는 ___ 하고 나갔어요.",
+"둥 마는 둥",
+[
+"자마자",
+"는 대로",
+"다시피"
+],
+"He ate half-heartedly and left.",
+"Comió a medias y salió."
+],
+[
+"청소를 하는 ___ 했어요.",
+"둥 마는 둥",
+[
+"자마자",
+"는 대로",
+"다시피"
+],
+"I cleaned half-heartedly.",
+"Limpié a medias."
+]
+]
+},
+{
+"p": "-느냐에 달려 있다 (좌우됨)",
+"e": [
+"'Depends on whether/how ~'. Something is determined by a factor.",
+"'Depende de si/cómo ~'. Algo depende de un factor."
+],
+"ex": [
+[
+"성공은 노력하느냐에 달려 있어요.",
+"Success depends on whether you make an effort.",
+"El éxito depende de si te esfuerzas."
+],
+[
+"결과는 어떻게 하느냐에 달려 있어요.",
+"The result depends on how you do it.",
+"El resultado depende de cómo lo hagas."
+]
+],
+"q": [
+[
+"성공은 노력하느냐에 ___ 있어요.",
+"달려",
+[
+"관해",
+"비해",
+"대해"
+],
+"Success depends on whether you make an effort.",
+"El éxito depende de si te esfuerzas."
+],
+[
+"결과는 어떻게 하느냐에 ___ 있어요.",
+"달려",
+[
+"관해",
+"비해",
+"대해"
+],
+"The result depends on how you do it.",
+"El resultado depende de cómo lo hagas."
+]
+]
+},
+{
+"p": "-(으)ㅁ으로써 (수단)",
+"e": [
+"'By means of ~ing'. Method or means (formal).",
+"'Mediante ~'. Medio o método (formal)."
+],
+"ex": [
+[
+"꾸준히 운동함으로써 건강을 지킬 수 있습니다.",
+"By exercising steadily you can keep healthy.",
+"Haciendo ejercicio con constancia se puede mantener la salud."
+],
+[
+"대화를 통해 갈등을 해결함으로써 관계가 좋아졌습니다.",
+"By resolving the conflict through dialogue, the relationship improved.",
+"Al resolver el conflicto mediante el diálogo, mejoró la relación."
+]
+],
+"q": [
+[
+"꾸준히 운동함___ 건강을 지킬 수 있습니다.",
+"으로써",
+[
+"에도",
+"까닭에",
+"만큼"
+],
+"By exercising steadily you can keep healthy.",
+"Haciendo ejercicio con constancia se puede mantener la salud."
+],
+[
+"대화를 통해 갈등을 해결함___ 관계가 좋아졌습니다.",
+"으로써",
+[
+"에도",
+"까닭에",
+"만큼"
+],
+"By resolving the conflict through dialogue, the relationship improved.",
+"Al resolver el conflicto mediante el diálogo, mejoró la relación."
+]
+]
+},
+{
+"p": "-아/어 내다 (끝까지 해냄)",
+"e": [
+"'Manage to ~ / carry through'. Completing something difficult.",
+"'Lograr ~ / llevar a cabo'. Completar algo difícil."
+],
+"ex": [
+[
+"어려움을 이겨 냈어요.",
+"I overcame the difficulty.",
+"Superé la dificultad."
+],
+[
+"그는 끝까지 참아 냈습니다.",
+"He endured to the end.",
+"Aguantó hasta el final."
+]
+],
+"q": [
+[
+"어려움을 이겨 ___.",
+"냈어요",
+[
+"봤어요",
+"놨어요",
+"뒀어요"
+],
+"I overcame the difficulty.",
+"Superé la dificultad."
+],
+[
+"그는 끝까지 참아 ___.",
+"냈습니다",
+[
+"봤어요",
+"놨어요",
+"뒀어요"
+],
+"He endured to the end.",
+"Aguantó hasta el final."
+]
+]
+},
+{
+"p": "-(으)로 인해 (원인·격식)",
+"e": [
+"'Due to ~'. Formal cause (noun + (으)로 인해).",
+"'Debido a ~'. Causa formal."
+],
+"ex": [
+[
+"폭우로 인해 도로가 막혔습니다.",
+"The road was blocked due to the heavy rain.",
+"La carretera quedó bloqueada por el aguacero."
+],
+[
+"기술 발달로 인해 생활이 편리해졌습니다.",
+"Life became convenient due to technological development.",
+"La vida se hizo cómoda debido al desarrollo tecnológico."
+]
+],
+"q": [
+[
+"폭우___ 도로가 막혔습니다.",
+"로 인해",
+[
+"에도 불구하고",
+"에 비해",
+"에 앞서"
+],
+"The road was blocked due to the heavy rain.",
+"La carretera quedó bloqueada por el aguacero."
+],
+[
+"기술 발달___ 생활이 편리해졌습니다.",
+"로 인해",
+[
+"에도 불구하고",
+"에 비해",
+"에 앞서"
+],
+"Life became convenient due to technological development.",
+"La vida se hizo cómoda debido al desarrollo tecnológico."
+]
+]
+},
+{
+"p": "-에 힘입어 (도움 받아)",
+"e": [
+"'Thanks to ~ / backed by ~'. Positive support leads to result.",
+"'Gracias al impulso de ~'. Un apoyo positivo lleva al resultado."
+],
+"ex": [
+[
+"정부의 지원에 힘입어 사업이 크게 성장했습니다.",
+"Backed by government support, the business grew greatly.",
+"Gracias al apoyo del gobierno, el negocio creció mucho."
+],
+[
+"팬들의 응원에 힘입어 우승할 수 있었습니다.",
+"Thanks to fans' support, we could win.",
+"Gracias al apoyo de los aficionados, pudimos ganar."
+]
+],
+"q": [
+[
+"정부의 지원___ 사업이 크게 성장했습니다.",
+"에 힘입어",
+[
+"에도 불구하고",
+"을 비롯해",
+"에 앞서"
+],
+"Backed by government support, the business grew greatly.",
+"Gracias al apoyo del gobierno, el negocio creció mucho."
+],
+[
+"팬들의 응원___ 우승할 수 있었습니다.",
+"에 힘입어",
+[
+"에도 불구하고",
+"을 비롯해",
+"에 앞서"
+],
+"Thanks to fans' support, we could win.",
+"Gracias al apoyo de los aficionados, pudimos ganar."
+]
+]
+},
+{
+"p": "-에 비추어 (기준 삼아)",
+"e": [
+"'In light of ~'. Judging by a standard or past experience.",
+"'A la luz de ~'. Juzgar según un criterio o experiencia."
+],
+"ex": [
+[
+"과거의 경험에 비추어 판단하면 성공할 가능성이 높습니다.",
+"Judging in light of past experience, the likelihood of success is high.",
+"A la luz de la experiencia pasada, la probabilidad de éxito es alta."
+],
+[
+"법에 비추어 볼 때 이 행동은 문제가 있습니다.",
+"In light of the law, this behavior is problematic.",
+"A la luz de la ley, este comportamiento es problemático."
+]
+],
+"q": [
+[
+"과거의 경험___ 판단하면 성공할 가능성이 높습니다.",
+"에 비추어",
+[
+"에 반해",
+"에 앞서",
+"에도 불구하고"
+],
+"Judging in light of past experience, the likelihood of success is high.",
+"A la luz de la experiencia pasada, la probabilidad de éxito es alta."
+],
+[
+"법___ 볼 때 이 행동은 문제가 있습니다.",
+"에 비추어",
+[
+"에 반해",
+"에 앞서",
+"에도 불구하고"
+],
+"In light of the law, this behavior is problematic.",
+"A la luz de la ley, este comportamiento es problemático."
+]
+]
+}
+]
+}

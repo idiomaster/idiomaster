@@ -1,0 +1,189 @@
+{
+"level": "T2",
+"listening": [
+{
+"s": [
+"내일 같이 점심 먹을까요?",
+"좋아요. 어디에서 먹을까요?",
+"회사 앞에 새로 생긴 식당에 가 봐요.",
+"네, 그럼 열두 시에 로비에서 만나요."
+],
+"t": [
+"Shall we have lunch together tomorrow? / Good. Where shall we eat? / Let's try the new restaurant in front of the office. / Yes, then let's meet in the lobby at twelve.",
+"¿Almorzamos juntos mañana? / Bien. ¿Dónde comemos? / Probemos el restaurante nuevo frente a la oficina. / Sí, entonces nos vemos en el vestíbulo a las doce."
+],
+"q": [
+"두 사람은 어디에서 만나요?",
+"로비",
+[
+"식당 앞",
+"지하철역",
+"사무실"
+],
+"Where will the two meet?",
+"¿Dónde se encuentran los dos?"
+]
+},
+{
+"s": [
+"이 옷 한번 입어 봐도 돼요?",
+"네, 저쪽 탈의실에서 입어 보세요.",
+"조금 작은 것 같아요. 더 큰 사이즈 있어요?",
+"네, 잠깐만 기다려 주세요."
+],
+"t": [
+"May I try this on? / Yes, please try it in the fitting room over there. / It seems a little small. Do you have a bigger size? / Yes, please wait a moment.",
+"¿Puedo probarme esto? / Sí, pruébeselo en el probador de allá. / Parece un poco pequeña. ¿Tiene una talla más grande? / Sí, espere un momento, por favor."
+],
+"q": [
+"손님은 왜 더 큰 사이즈를 찾아요?",
+"옷이 작아서",
+[
+"옷이 비싸서",
+"색이 마음에 안 들어서",
+"옷이 커서"
+],
+"Why does the customer ask for a bigger size?",
+"¿Por qué pide el cliente una talla más grande?"
+]
+},
+{
+"s": [
+"어제 왜 학교에 안 왔어요?",
+"배가 아파서 병원에 갔어요.",
+"지금은 괜찮아요?",
+"네, 약을 먹고 푹 쉬어서 많이 나았어요."
+],
+"t": [
+"Why didn't you come to school yesterday? / My stomach hurt so I went to the hospital. / Are you OK now? / Yes, I took medicine and rested well so I got much better.",
+"¿Por qué no viniste ayer a la escuela? / Me dolía el estómago y fui al hospital. / ¿Estás bien ahora? / Sí, tomé medicina y descansé bien, así que mejoré mucho."
+],
+"q": [
+"어제 학교에 안 온 이유는 무엇입니까?",
+"배가 아파서",
+[
+"늦잠을 자서",
+"시험이 없어서",
+"여행을 가서"
+],
+"Why didn't the person come to school yesterday?",
+"¿Por qué no fue ayer a la escuela?"
+]
+},
+{
+"s": [
+"여보세요? 김 선생님 계세요?",
+"지금 회의 중이세요. 한 시간 후에 다시 전화해 주시겠어요?",
+"네, 알겠습니다. 그럼 메시지를 남겨도 될까요?",
+"물론이죠. 성함과 전화번호를 말씀해 주세요."
+],
+"t": [
+"Hello? Is Mr. Kim there? / He's in a meeting now. Could you call back in an hour? / Yes. Then may I leave a message? / Of course. Please tell me your name and phone number.",
+"¿Hola? ¿Está el señor Kim? / Está en una reunión ahora. ¿Podría llamar en una hora? / Sí. ¿Puedo dejar un mensaje entonces? / Claro. Dígame su nombre y número de teléfono."
+],
+"q": [
+"김 선생님은 지금 무엇을 하고 있어요?",
+"회의를 하고 있다",
+[
+"식사를 하고 있다",
+"출장 중이다",
+"퇴근했다"
+],
+"What is Mr. Kim doing now?",
+"¿Qué está haciendo ahora el señor Kim?"
+]
+},
+{
+"s": [
+"주말에 뭐 할 거예요?",
+"친구랑 등산하러 갈 거예요.",
+"날씨가 안 좋을 것 같은데요.",
+"그래도 비가 안 오면 갈 거예요."
+],
+"t": [
+"What will you do this weekend? / I'll go hiking with a friend. / The weather doesn't look good. / Still, if it doesn't rain, I'll go.",
+"¿Qué harás el fin de semana? / Iré de excursión con un amigo. / Parece que hará mal tiempo. / Aun así, si no llueve, iré."
+],
+"q": [
+"비가 안 오면 어떻게 해요?",
+"등산하러 간다",
+[
+"집에 있는다",
+"영화를 본다",
+"친구를 초대한다"
+],
+"What will the person do if it doesn't rain?",
+"¿Qué hará la persona si no llueve?"
+]
+},
+{
+"s": [
+"손님, 어떻게 도와 드릴까요?",
+"이 신발을 교환하고 싶어요.",
+"영수증 가지고 오셨어요?",
+"네, 여기 있어요. 사이즈가 안 맞아서요."
+],
+"t": [
+"Customer, how may I help you? / I'd like to exchange these shoes. / Did you bring the receipt? / Yes, here. The size doesn't fit.",
+"Cliente, ¿en qué puedo ayudarle? / Quiero cambiar estos zapatos. / ¿Trajo el recibo? / Sí, aquí está. La talla no me queda."
+],
+"q": [
+"손님은 왜 신발을 교환해요?",
+"사이즈가 안 맞아서",
+[
+"색이 싫어서",
+"값이 비싸서",
+"망가져서"
+],
+"Why is the customer exchanging the shoes?",
+"¿Por qué cambia los zapatos el cliente?"
+]
+},
+{
+"s": [
+"이번 방학에 뭐 할 거예요?",
+"한국에서 한 달 동안 여행할 거예요.",
+"와, 어디에 가 보고 싶어요?",
+"제주도하고 부산에 꼭 가 보고 싶어요."
+],
+"t": [
+"What will you do this vacation? / I'll travel in Korea for a month. / Wow, where do you want to go? / I really want to go to Jeju and Busan.",
+"¿Qué harás estas vacaciones? / Viajaré por Corea durante un mes. / Vaya, ¿adónde quieres ir? / Quiero ir sin falta a Jeju y a Busan."
+],
+"q": [
+"이 사람은 어디에 가 보고 싶어 해요?",
+"제주도와 부산",
+[
+"서울과 인천",
+"대구와 광주",
+"강릉과 대전"
+],
+"Where does this person want to go?",
+"¿Adónde quiere ir esta persona?"
+]
+},
+{
+"s": [
+"길을 잃어버렸는데 도와주시겠어요?",
+"어디에 가세요?",
+"한국대학교에 가려고 해요.",
+"이 길로 쭉 가다가 사거리에서 오른쪽으로 가세요."
+],
+"t": [
+"I'm lost, could you help me? / Where are you going? / I'm trying to get to Hanguk University. / Go straight along this road, then turn right at the intersection.",
+"Me perdí, ¿podría ayudarme? / ¿Adónde va? / Quiero ir a la Universidad Hanguk. / Siga recto por esta calle y gire a la derecha en el cruce."
+],
+"q": [
+"사거리에서 어디로 가야 해요?",
+"오른쪽",
+[
+"왼쪽",
+"앞으로 쭉",
+"뒤로"
+],
+"Which way at the intersection?",
+"¿Hacia dónde en el cruce?"
+]
+}
+]
+}

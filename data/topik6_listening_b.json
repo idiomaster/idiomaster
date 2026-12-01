@@ -1,0 +1,189 @@
+{
+"level": "T6",
+"listening": [
+{
+"s": [
+"이번 개혁안이 실제로 효과를 거둘 수 있을지 의문입니다.",
+"재원 마련에 대한 구체적 계획이 없는 한 어렵다고 봅니다.",
+"그렇다면 어떤 보완이 필요하다고 생각하십니까?",
+"단계별 목표와 평가 기준을 명확히 제시해야 합니다."
+],
+"t": [
+"I doubt whether this reform plan can actually be effective. / I think it's difficult as long as there is no concrete plan to secure funding. / Then what supplement do you think is needed? / Stage-by-stage goals and evaluation criteria must be clearly presented.",
+"Dudo que este plan de reforma pueda tener efecto real. / Creo que es difícil mientras no haya un plan concreto para obtener financiación. / Entonces, ¿qué complemento cree necesario? / Hay que presentar con claridad objetivos por etapas y criterios de evaluación."
+],
+"q": [
+"남자가 보완해야 한다고 한 것은 무엇입니까?",
+"단계별 목표와 평가 기준",
+[
+"재원 줄이기",
+"담당자 교체",
+"시행 연기"
+],
+"What does the man say needs to be supplemented?",
+"¿Qué dice el hombre que hay que complementar?"
+]
+},
+{
+"s": [
+"이 소설은 개인의 고독을 사회 구조와 연결해서 다루고 있습니다.",
+"그래서 읽는 내내 불편하면서도 생각하게 만드는 작품이었어요.",
+"작가가 의도한 것도 바로 그 불편함이겠지요.",
+"네, 독자가 문제를 외면하지 못하도록 만들려는 것 같습니다."
+],
+"t": [
+"This novel deals with individual loneliness by connecting it to social structure. / So it was a work that was uncomfortable but made me think throughout. / The writer's intention must be precisely that discomfort. / Yes, it seems the aim is to make readers unable to turn away from the problem.",
+"Esta novela trata la soledad individual conectándola con la estructura social. / Por eso fue una obra incómoda pero que me hizo pensar todo el tiempo. / La intención de la autora será precisamente esa incomodidad. / Sí, parece que pretende que los lectores no puedan ignorar el problema."
+],
+"q": [
+"작가의 의도는 무엇이라고 했습니까?",
+"독자가 문제를 외면하지 못하게 하는 것",
+[
+"독자를 웃게 하는 것",
+"역사를 알리는 것",
+"돈을 버는 것"
+],
+"What was said about the writer's intention?",
+"¿Qué se dijo sobre la intención de la autora?"
+]
+},
+{
+"s": [
+"기후 변화 대응을 위해 각국이 탄소 배출 감축 목표를 제시했습니다.",
+"그러나 실제 이행 여부에 대한 감시 장치는 아직 미흡합니다.",
+"결국 목표를 세우는 것보다 지키는 것이 더 중요하다는 말씀이군요.",
+"그렇습니다. 국제적인 협력이 뒷받침되지 않으면 실효성이 떨어질 수밖에 없습니다."
+],
+"t": [
+"To respond to climate change, countries have presented carbon emission reduction targets. / However, monitoring mechanisms for actual implementation are still insufficient. / So you mean keeping the targets matters more than setting them. / That's right. Without international cooperation backing it, effectiveness will inevitably fall.",
+"Para responder al cambio climático, los países han presentado objetivos de reducción de emisiones de carbono. / Sin embargo, los mecanismos para vigilar su cumplimiento real aún son insuficientes. / O sea que cumplir los objetivos es más importante que fijarlos. / Así es. Sin el respaldo de la cooperación internacional, la eficacia inevitablemente disminuye."
+],
+"q": [
+"효과가 떨어질 수밖에 없는 조건은 무엇입니까?",
+"국제적인 협력이 없을 때",
+[
+"목표가 높을 때",
+"비용이 적을 때",
+"시간이 길 때"
+],
+"Under what condition will effectiveness inevitably fall?",
+"¿En qué condición disminuirá inevitablemente la eficacia?"
+]
+},
+{
+"s": [
+"작품의 제목이 상징하는 바가 무엇이라고 생각하십니까?",
+"주인공이 끝내 도달하지 못한 이상향을 뜻한다고 봅니다.",
+"그렇다면 결말도 같은 맥락에서 해석할 수 있겠군요.",
+"네, 비극적이지만 역설적으로 희망을 암시하는 결말입니다."
+],
+"t": [
+"What do you think the title of the work symbolizes? / I think it means the utopia the protagonist never reached. / Then the ending can be interpreted in the same context. / Yes, it is a tragic but paradoxically hope-suggesting ending.",
+"¿Qué cree que simboliza el título de la obra? / Creo que significa el ideal que el protagonista nunca alcanzó. / Entonces el final puede interpretarse en el mismo contexto. / Sí, es un final trágico pero que paradójicamente sugiere esperanza."
+],
+"q": [
+"결말에 대한 설명으로 맞는 것은 무엇입니까?",
+"비극적이지만 희망을 암시한다",
+[
+"행복하게 끝난다",
+"주인공이 성공한다",
+"의미가 없다"
+],
+"Which is correct about the ending?",
+"¿Qué es correcto sobre el final?"
+]
+},
+{
+"s": [
+"이 제도가 소비자를 보호한다는 취지에는 모두 공감합니다.",
+"다만 중소 상인에게 과도한 부담을 주지는 않을까 우려됩니다.",
+"그 점을 고려해 시행 시기를 단계적으로 조정하는 방안은 어떻습니까?",
+"좋은 절충안이 될 수 있다고 생각합니다."
+],
+"t": [
+"Everyone agrees with the purpose of this system protecting consumers. / However, I worry it may place an excessive burden on small merchants. / Taking that into account, how about adjusting the implementation timing in stages? / I think it could be a good compromise.",
+"Todos coincidimos con el propósito de que este sistema proteja a los consumidores. / Sin embargo, me preocupa que imponga una carga excesiva a los pequeños comerciantes. / Teniendo eso en cuenta, ¿qué tal ajustar el calendario de aplicación por etapas? / Creo que podría ser una buena solución intermedia."
+],
+"q": [
+"두 사람이 좋은 절충안이라고 본 것은 무엇입니까?",
+"시행 시기를 단계적으로 조정",
+[
+"제도 폐지",
+"즉시 시행",
+"상인 벌금"
+],
+"What do they see as a good compromise?",
+"¿Qué ven como una buena solución intermedia?"
+]
+},
+{
+"s": [
+"연구 결과를 발표하기에 앞서 한 가지 말씀드리겠습니다.",
+"이번 실험은 표본이 적어서 일반화하기에는 한계가 있습니다.",
+"그렇다면 추가 연구가 필요하겠군요.",
+"네, 규모를 넓혀 가설을 다시 검증할 계획입니다."
+],
+"t": [
+"Before announcing the research results, let me say one thing. / This experiment had few samples, so there are limits to generalizing. / Then further research would be necessary. / Yes, we plan to expand the scale and re-verify the hypothesis.",
+"Antes de presentar los resultados, quiero decir una cosa. / Este experimento tuvo pocas muestras, por lo que tiene límites para generalizar. / Entonces haría falta más investigación. / Sí, planeamos ampliar la escala y volver a verificar la hipótesis."
+],
+"q": [
+"연구의 한계는 무엇입니까?",
+"표본이 적다",
+[
+"비용이 많다",
+"기간이 길다",
+"참여자가 없다"
+],
+"What is the limit of the study?",
+"¿Cuál es el límite del estudio?"
+]
+},
+{
+"s": [
+"오늘 강연의 핵심은 결국 말과 행동이 일치해야 한다는 것입니다.",
+"말로는 책임을 지겠다고 하면서 행동하지 않는 사람이 많지요.",
+"그런 사람에게는 신뢰를 기대할 수 없습니다.",
+"신뢰는 작은 약속을 지키는 데서부터 시작된다고 봅니다."
+],
+"t": [
+"The core of today's lecture is that words and actions must agree. / Many people say they will take responsibility but don't act. / You cannot expect trust from such people. / I think trust begins from keeping small promises.",
+"El núcleo de la conferencia de hoy es que las palabras y los actos deben coincidir. / Mucha gente dice que asumirá responsabilidades pero no actúa. / No se puede esperar confianza de esas personas. / Creo que la confianza empieza por cumplir las pequeñas promesas."
+],
+"q": [
+"신뢰는 어디에서 시작된다고 했습니까?",
+"작은 약속을 지키는 것",
+[
+"큰 성공",
+"많은 말",
+"높은 지위"
+],
+"Where did they say trust begins?",
+"¿Dónde dijeron que empieza la confianza?"
+]
+},
+{
+"s": [
+"이 지역의 전통 축제가 사라질 위기에 처해 있다고 합니다.",
+"젊은 세대의 참여가 급격히 줄었기 때문이겠지요.",
+"그렇다면 축제를 현대적으로 재구성해 보는 것은 어떨까요?",
+"전통의 본질을 해치지 않는 범위에서 시도해 볼 만합니다."
+],
+"t": [
+"They say this region's traditional festival is in danger of disappearing. / It must be because young generation's participation has fallen sharply. / Then how about reconstructing the festival in a modern way? / It's worth trying within a range that doesn't harm the essence of tradition.",
+"Dicen que el festival tradicional de esta región corre el riesgo de desaparecer. / Será porque la participación de la generación joven ha caído bruscamente. / Entonces, ¿qué tal reconstruir el festival de forma moderna? / Vale la pena intentarlo dentro de un límite que no dañe la esencia de la tradición."
+],
+"q": [
+"축제가 위기에 처한 이유는 무엇입니까?",
+"젊은 세대의 참여가 줄어서",
+[
+"비용이 올라서",
+"날씨가 나빠서",
+"장소가 없어서"
+],
+"Why is the festival in crisis?",
+"¿Por qué está en crisis el festival?"
+]
+}
+]
+}

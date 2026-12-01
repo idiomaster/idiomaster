@@ -1,0 +1,727 @@
+{
+"level": "T6",
+"words": {
+"사회와 정치": [
+[
+"정권",
+"jeonggwon",
+"regime / administration",
+"el gobierno"
+],
+[
+"권력",
+"gwonryeok",
+"power",
+"el poder"
+],
+[
+"권한",
+"gwonhan",
+"authority",
+"la autoridad"
+],
+[
+"헌법",
+"heonbeop",
+"constitution",
+"la constitución"
+],
+[
+"국가",
+"gukga",
+"nation",
+"el Estado"
+],
+[
+"국제",
+"gukje",
+"international",
+"internacional"
+],
+[
+"외교",
+"oegyo",
+"diplomacy",
+"la diplomacia"
+],
+[
+"안보",
+"anbo",
+"security",
+"la seguridad nacional"
+],
+[
+"분단",
+"bundan",
+"division",
+"la división"
+],
+[
+"통일",
+"tongil",
+"unification",
+"la unificación"
+],
+[
+"개혁",
+"gaehyeok",
+"reform",
+"la reforma"
+],
+[
+"혁신",
+"hyeoksin",
+"innovation",
+"la innovación"
+],
+[
+"책임감",
+"chaekimgam",
+"sense of responsibility",
+"el sentido de responsabilidad"
+],
+[
+"공익",
+"gongik",
+"public interest",
+"el interés público"
+],
+[
+"사익",
+"saik",
+"private interest",
+"el interés privado"
+],
+[
+"형평성",
+"hyeongpyeongseong",
+"fairness",
+"la equidad"
+]
+],
+"경제와 산업": [
+[
+"무역",
+"muyeok",
+"trade",
+"el comercio"
+],
+[
+"관세",
+"gwanse",
+"tariff",
+"el arancel"
+],
+[
+"세계화",
+"segyehwa",
+"globalization",
+"la globalización"
+],
+[
+"금리",
+"geumri",
+"interest rate",
+"el tipo de interés"
+],
+[
+"인플레이션",
+"inpeulreisyeon",
+"inflation",
+"la inflación"
+],
+[
+"자산",
+"jasan",
+"assets",
+"los activos"
+],
+[
+"부채",
+"buchae",
+"debt",
+"la deuda"
+],
+[
+"적자",
+"jeokja",
+"deficit",
+"el déficit"
+],
+[
+"흑자",
+"heukja",
+"surplus",
+"el superávit"
+],
+[
+"구조조정",
+"gujojojeong",
+"restructuring",
+"la reestructuración"
+],
+[
+"독점",
+"dokjeom",
+"monopoly",
+"el monopolio"
+],
+[
+"소득",
+"sodeuk",
+"income",
+"el ingreso"
+],
+[
+"분배",
+"bunbae",
+"distribution",
+"la distribución"
+]
+],
+"학문과 사상": [
+[
+"사상",
+"sasang",
+"thought",
+"el pensamiento"
+],
+[
+"본질",
+"bonjil",
+"essence",
+"la esencia"
+],
+[
+"현상",
+"hyeonsang",
+"phenomenon",
+"el fenómeno"
+],
+[
+"가설",
+"gaseol",
+"hypothesis",
+"la hipótesis"
+],
+[
+"검증",
+"geomjeung",
+"verification",
+"la verificación"
+],
+[
+"추론",
+"churon",
+"inference",
+"la inferencia"
+],
+[
+"모순",
+"mosun",
+"contradiction",
+"la contradicción"
+],
+[
+"통찰",
+"tongchal",
+"insight",
+"la perspicacia"
+],
+[
+"성찰",
+"seongchal",
+"reflection",
+"la reflexión"
+]
+],
+"예술과 문화": [
+[
+"미학",
+"mihak",
+"aesthetics",
+"la estética"
+],
+[
+"상징",
+"sangjing",
+"symbol",
+"el símbolo"
+],
+[
+"은유",
+"eunyu",
+"metaphor",
+"la metáfora"
+],
+[
+"풍자",
+"pungja",
+"satire",
+"la sátira"
+],
+[
+"비극",
+"bigeuk",
+"tragedy",
+"la tragedia"
+],
+[
+"서사",
+"seosa",
+"narrative",
+"la narrativa"
+],
+[
+"전승",
+"jeonseung",
+"transmission",
+"la transmisión"
+],
+[
+"유산",
+"yusan",
+"heritage",
+"el legado"
+],
+[
+"정서",
+"jeongseo",
+"sentiment",
+"el sentimiento"
+],
+[
+"감수성",
+"gamsuseong",
+"sensibility",
+"la sensibilidad"
+]
+],
+"동사 7": [
+[
+"모색하다",
+"mosaekhada",
+"to explore",
+"buscar"
+],
+[
+"제기하다",
+"jegihada",
+"to raise (an issue)",
+"plantear"
+],
+[
+"입증하다",
+"ipjeunghada",
+"to prove",
+"demostrar"
+],
+[
+"시사하다",
+"sisahada",
+"to suggest",
+"sugerir"
+],
+[
+"함축하다",
+"hamchukhada",
+"to imply",
+"implicar"
+],
+[
+"수렴하다",
+"suryeomhada",
+"to gather (opinions)",
+"recabar"
+],
+[
+"반영하다",
+"banyeonghada",
+"to reflect",
+"reflejar"
+],
+[
+"표방하다",
+"pyobanghada",
+"to advocate",
+"proclamar"
+],
+[
+"지양하다",
+"jiyanghada",
+"to avoid",
+"evitar"
+],
+[
+"지향하다",
+"jihyanghada",
+"to aim for",
+"aspirar a"
+],
+[
+"묵살하다",
+"muksalhada",
+"to ignore",
+"desoír"
+],
+[
+"비롯되다",
+"birotdoeda",
+"to originate",
+"derivar de"
+]
+],
+"형용사 7": [
+[
+"방대하다",
+"bangdaehada",
+"to be vast",
+"ser vasto"
+],
+[
+"미묘하다",
+"mimyohada",
+"to be subtle",
+"ser sutil"
+],
+[
+"모호하다",
+"mohohada",
+"to be vague",
+"ser ambiguo"
+],
+[
+"획기적이다",
+"hoekgijeokida",
+"to be groundbreaking",
+"ser revolucionario"
+],
+[
+"전폭적이다",
+"jeonpokjeokida",
+"to be wholehearted",
+"ser pleno"
+],
+[
+"역설적이다",
+"yeokseoljeokida",
+"to be paradoxical",
+"ser paradójico"
+],
+[
+"일관되다",
+"ilgwandoeda",
+"to be consistent",
+"ser coherente"
+],
+[
+"타당하다",
+"tadanghada",
+"to be valid",
+"ser válido"
+]
+],
+"부사와 표현": [
+[
+"엄연히",
+"eomyeonhi",
+"undeniably",
+"ciertamente"
+],
+[
+"고스란히",
+"goseuranhi",
+"intact",
+"íntegramente"
+],
+[
+"굳이",
+"guti",
+"necessarily",
+"necesariamente"
+],
+[
+"끊임없이",
+"kkeunhimeopsi",
+"ceaselessly",
+"sin cesar"
+],
+[
+"비단",
+"bidan",
+"not only",
+"no solo"
+],
+[
+"하물며",
+"hamulmyeo",
+"let alone",
+"cuánto más"
+],
+[
+"한낱",
+"hannat",
+"a mere",
+"un simple"
+],
+[
+"급기야",
+"geupgiya",
+"eventually",
+"finalmente"
+]
+]
+},
+"fill": [
+[
+"열심히 했___ 결과가 좋지 않았어요.",
+"건만",
+[
+"으니까",
+"기에",
+"므로"
+],
+"Although I worked hard, the result wasn't good.",
+"Aunque trabajé duro, el resultado no fue bueno."
+],
+[
+"후회한___ 소용없어요.",
+"들",
+[
+"고서",
+"자마자",
+"채로"
+],
+"Even if you regret it, it's no use.",
+"Aunque te arrepientas, es inútil."
+],
+[
+"작___ 선물을 준비했어요.",
+"으나마",
+[
+"으니까",
+"으면서",
+"은데도"
+],
+"Though small, I prepared a gift.",
+"Aunque pequeño, preparé un regalo."
+],
+[
+"기다리___ 직접 찾아갔어요.",
+"다 못해",
+[
+"느라고",
+"기에",
+"자마자"
+],
+"I couldn't wait any longer and went to see him myself.",
+"Ya no pude esperar más y fui a verlo yo mismo."
+],
+[
+"밥을 먹는 ___ 하고 나갔어요.",
+"둥 마는 둥",
+[
+"자마자",
+"는 대로",
+"다시피"
+],
+"He ate half-heartedly and left.",
+"Comió a medias y salió."
+],
+[
+"성공은 노력하느냐에 ___ 있어요.",
+"달려",
+[
+"관해",
+"비해",
+"대해"
+],
+"Success depends on whether you make an effort.",
+"El éxito depende de si te esfuerzas."
+],
+[
+"꾸준히 운동함___ 건강을 지킬 수 있습니다.",
+"으로써",
+[
+"에도",
+"까닭에",
+"만큼"
+],
+"By exercising steadily you can keep healthy.",
+"Haciendo ejercicio con constancia se puede mantener la salud."
+],
+[
+"어려움을 이겨 ___.",
+"냈어요",
+[
+"봤어요",
+"놨어요",
+"뒀어요"
+],
+"I overcame the difficulty.",
+"Superé la dificultad."
+],
+[
+"폭우___ 도로가 막혔습니다.",
+"로 인해",
+[
+"에도 불구하고",
+"에 비해",
+"에 앞서"
+],
+"The road was blocked due to the heavy rain.",
+"La carretera quedó bloqueada por el aguacero."
+],
+[
+"정부의 지원___ 사업이 크게 성장했습니다.",
+"에 힘입어",
+[
+"에도 불구하고",
+"을 비롯해",
+"에 앞서"
+],
+"Backed by government support, the business grew greatly.",
+"Gracias al apoyo del gobierno, el negocio creció mucho."
+],
+[
+"과거의 경험___ 판단하면 성공할 가능성이 높습니다.",
+"에 비추어",
+[
+"에 반해",
+"에 앞서",
+"에도 불구하고"
+],
+"Judging in light of past experience, the likelihood of success is high.",
+"A la luz de la experiencia pasada, la probabilidad de éxito es alta."
+]
+],
+"order": [
+[
+"열심히 했건만 결과가 좋지 않았어요",
+"Although I worked hard, the result wasn't good.",
+"Aunque trabajé duro, el resultado no fue bueno.",
+[]
+],
+[
+"기다리고 기다렸건만 그는 오지 않았어요",
+"Though I waited and waited, he didn't come.",
+"Aunque esperé y esperé, él no vino.",
+[]
+],
+[
+"지금 와서 사과한들 무슨 소용이 있겠어요",
+"Even if you apologize now, what use would it be?",
+"Aunque te disculpes ahora, ¿de qué serviría?",
+[]
+],
+[
+"작으나마 선물을 준비했어요",
+"Though small, I prepared a gift.",
+"Aunque pequeño, preparé un regalo.",
+[]
+],
+[
+"적으나마 도움이 되었으면 좋겠어요",
+"I hope it helps, even if only a little.",
+"Ojalá ayude, aunque sea poco.",
+[]
+],
+[
+"기다리다 못해 직접 찾아갔어요",
+"I couldn't wait any longer and went to see him myself.",
+"Ya no pude esperar más y fui a verlo yo mismo.",
+[]
+],
+[
+"참다 못해 한마디 했어요",
+"I couldn't bear it any longer and said something.",
+"No pude aguantar más y dije algo.",
+[]
+],
+[
+"밥을 먹는 둥 마는 둥 하고 나갔어요",
+"He ate half-heartedly and left.",
+"Comió a medias y salió.",
+[]
+],
+[
+"청소를 하는 둥 마는 둥 했어요",
+"I cleaned half-heartedly.",
+"Limpié a medias.",
+[]
+],
+[
+"성공은 노력하느냐에 달려 있어요",
+"Success depends on whether you make an effort.",
+"El éxito depende de si te esfuerzas.",
+[]
+],
+[
+"결과는 어떻게 하느냐에 달려 있어요",
+"The result depends on how you do it.",
+"El resultado depende de cómo lo hagas.",
+[]
+],
+[
+"꾸준히 운동함으로써 건강을 지킬 수 있습니다",
+"By exercising steadily you can keep healthy.",
+"Haciendo ejercicio con constancia se puede mantener la salud.",
+[]
+],
+[
+"대화를 통해 갈등을 해결함으로써 관계가 좋아졌습니다",
+"By resolving the conflict through dialogue, the relationship improved.",
+"Al resolver el conflicto mediante el diálogo, mejoró la relación.",
+[]
+],
+[
+"어려움을 이겨 냈어요",
+"I overcame the difficulty.",
+"Superé la dificultad.",
+[]
+],
+[
+"그는 끝까지 참아 냈습니다",
+"He endured to the end.",
+"Aguantó hasta el final.",
+[]
+],
+[
+"폭우로 인해 도로가 막혔습니다",
+"The road was blocked due to the heavy rain.",
+"La carretera quedó bloqueada por el aguacero.",
+[]
+],
+[
+"기술 발달로 인해 생활이 편리해졌습니다",
+"Life became convenient due to technological development.",
+"La vida se hizo cómoda debido al desarrollo tecnológico.",
+[]
+],
+[
+"정부의 지원에 힘입어 사업이 크게 성장했습니다",
+"Backed by government support, the business grew greatly.",
+"Gracias al apoyo del gobierno, el negocio creció mucho.",
+[]
+],
+[
+"팬들의 응원에 힘입어 우승할 수 있었습니다",
+"Thanks to fans' support, we could win.",
+"Gracias al apoyo de los aficionados, pudimos ganar.",
+[]
+],
+[
+"과거의 경험에 비추어 판단하면 성공할 가능성이 높습니다",
+"Judging in light of past experience, the likelihood of success is high.",
+"A la luz de la experiencia pasada, la probabilidad de éxito es alta.",
+[]
+],
+[
+"법에 비추어 볼 때 이 행동은 문제가 있습니다",
+"In light of the law, this behavior is problematic.",
+"A la luz de la ley, este comportamiento es problemático.",
+[]
+]
+],
+"situation": []
+}

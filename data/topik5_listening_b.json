@@ -1,0 +1,189 @@
+{
+"level": "T5",
+"listening": [
+{
+"s": [
+"최근 청년 실업률이 다시 오르고 있다고 합니다.",
+"기업들이 신입 사원 채용을 줄인 것이 가장 큰 원인이라고 봅니다.",
+"그렇다면 정부는 어떤 대책을 마련해야 할까요?",
+"청년 고용을 늘린 기업에 세금 혜택을 주는 방안을 검토해야 합니다."
+],
+"t": [
+"They say the youth unemployment rate is rising again recently. / I think the biggest cause is that companies reduced hiring of new employees. / Then what measures should the government prepare? / It should consider a plan that gives tax benefits to companies that increased youth employment.",
+"Dicen que la tasa de desempleo juvenil vuelve a subir. / Creo que la mayor causa es que las empresas redujeron la contratación de nuevos empleados. / Entonces, ¿qué medidas debe preparar el gobierno? / Debería considerar un plan que dé beneficios fiscales a las empresas que aumenten el empleo juvenil."
+],
+"q": [
+"남자가 제안한 대책은 무엇입니까?",
+"청년 고용 기업에 세금 혜택 주기",
+[
+"최저 임금 인하",
+"정년 연장",
+"학비 인상"
+],
+"What measure does the man propose?",
+"¿Qué medida propone el hombre?"
+]
+},
+{
+"s": [
+"이 도시는 인구가 계속 줄고 있어 걱정입니다.",
+"젊은 사람들이 일자리를 찾아 대도시로 떠나기 때문이겠죠.",
+"지역 경제를 살릴 수 있는 방법이 있을까요?",
+"특색 있는 축제를 열어 관광객을 끌어들이는 것도 하나의 방법입니다."
+],
+"t": [
+"I'm worried that this city's population keeps declining. / It must be because young people leave for big cities looking for jobs. / Is there a way to revive the local economy? / Holding distinctive festivals to attract tourists is one way.",
+"Me preocupa que la población de esta ciudad siga disminuyendo. / Será porque los jóvenes se van a las grandes ciudades en busca de trabajo. / ¿Hay alguna forma de reactivar la economía local? / Organizar festivales con carácter propio para atraer turistas es una forma."
+],
+"q": [
+"인구가 줄어드는 원인으로 말한 것은 무엇입니까?",
+"젊은 사람들이 일자리를 찾아 떠나서",
+[
+"출산율이 높아서",
+"집값이 내려서",
+"학교가 많아서"
+],
+"What cause is given for the population decline?",
+"¿Qué causa se da para el descenso de población?"
+]
+},
+{
+"s": [
+"선생님, 새로 도입된 평가 제도에 대해 어떻게 생각하십니까?",
+"학생들의 다양한 능력을 평가할 수 있다는 점은 긍정적입니다.",
+"그렇다면 문제점은 무엇이라고 보십니까?",
+"평가 기준이 명확하지 않아 혼란이 생길 수 있다는 점입니다."
+],
+"t": [
+"Teacher, what do you think about the newly introduced evaluation system? / It's positive that it can evaluate students' various abilities. / Then what do you see as the problem? / That the evaluation criteria are not clear, which can cause confusion.",
+"Profesor, ¿qué opina del nuevo sistema de evaluación? / Es positivo que pueda evaluar las diversas capacidades de los alumnos. / Entonces, ¿cuál ve como el problema? / Que los criterios de evaluación no son claros y pueden causar confusión."
+],
+"q": [
+"새 평가 제도의 문제점은 무엇입니까?",
+"평가 기준이 명확하지 않다",
+[
+"시험이 너무 많다",
+"학생들이 싫어한다",
+"비용이 많이 든다"
+],
+"What is the problem with the new system?",
+"¿Cuál es el problema del nuevo sistema?"
+]
+},
+{
+"s": [
+"요즘 사람들이 점점 현금을 안 쓰는 것 같아요.",
+"맞아요. 카드나 모바일 결제가 편리하다 보니 그렇게 된 것 같아요.",
+"하지만 노인들은 사용하기 어려워하시잖아요.",
+"그래서 현금 사용도 일정 부분 보장해야 한다고 생각해요."
+],
+"t": [
+"It seems people increasingly don't use cash these days. / True. Since card or mobile payments are convenient, it seems that's how it became. / But the elderly find it hard to use, you know. / So I think cash use should also be guaranteed to some extent.",
+"Parece que la gente usa cada vez menos efectivo. / Cierto. Como el pago con tarjeta o móvil es cómodo, parece que se ha llegado a eso. / Pero a los mayores les cuesta usarlo, ¿sabes? / Por eso creo que también debería garantizarse hasta cierto punto el uso de efectivo."
+],
+"q": [
+"여자의 생각은 무엇입니까?",
+"현금 사용도 일정 부분 보장해야 한다",
+[
+"현금을 없애야 한다",
+"카드를 금지해야 한다",
+"모바일 결제를 늘려야 한다"
+],
+"What does the woman think?",
+"¿Qué piensa la mujer?"
+]
+},
+{
+"s": [
+"이번 연구에서는 하루 일곱 시간 이상 자는 사람의 집중력이 더 높게 나타났습니다.",
+"그렇다면 수면 시간을 줄여서 공부하는 것은 오히려 비효율적이겠군요.",
+"그렇습니다. 충분한 수면이 학습 능력에 큰 영향을 미칩니다.",
+"그럼 학생들에게도 이 결과를 알려 줘야겠네요."
+],
+"t": [
+"In this study, people who sleep more than seven hours a day showed higher concentration. / Then studying by reducing sleep time is rather inefficient. / That's right. Sufficient sleep greatly affects learning ability. / Then we should tell students this result too.",
+"En este estudio, las personas que duermen más de siete horas al día mostraron mayor concentración. / Entonces estudiar reduciendo el sueño es más bien ineficaz. / Así es. Dormir lo suficiente influye mucho en la capacidad de aprendizaje. / Entonces deberíamos informar también de este resultado a los estudiantes."
+],
+"q": [
+"연구 결과는 무엇입니까?",
+"일곱 시간 이상 자면 집중력이 높다",
+[
+"잠을 적게 자면 성적이 오른다",
+"낮잠이 효과적이다",
+"운동이 가장 중요하다"
+],
+"What was the study result?",
+"¿Cuál fue el resultado del estudio?"
+]
+},
+{
+"s": [
+"이번 정책이 시행되면 소비자들의 부담이 줄어들 것으로 기대됩니다.",
+"하지만 중소기업은 오히려 비용이 늘어날 수도 있지 않습니까?",
+"그 점을 고려해 정부가 일부 비용을 지원할 계획입니다.",
+"그렇다면 일단 지켜볼 만하겠군요."
+],
+"t": [
+"When this policy is implemented, consumers' burden is expected to decrease. / But might small businesses' costs rather increase? / Taking that into account, the government plans to support part of the costs. / Then it's worth watching for now.",
+"Cuando se aplique esta política, se espera que disminuya la carga de los consumidores. / Pero ¿no podrían aumentar más bien los costos de las pymes? / Teniendo eso en cuenta, el gobierno planea apoyar parte de los costos. / Entonces vale la pena observarlo por ahora."
+],
+"q": [
+"정부는 중소기업을 위해 무엇을 할 계획입니까?",
+"비용 일부를 지원한다",
+[
+"세금을 올린다",
+"정책을 취소한다",
+"기업을 합친다"
+],
+"What does the government plan for small businesses?",
+"¿Qué planea el gobierno para las pymes?"
+]
+},
+{
+"s": [
+"그 작가의 새 소설을 읽어 보셨어요?",
+"네, 사회의 편견을 다룬 점이 인상 깊었어요.",
+"저는 결말이 조금 아쉬웠어요.",
+"그래도 독자에게 생각할 거리를 준다는 점에서 의미가 있다고 생각해요."
+],
+"t": [
+"Have you read that writer's new novel? / Yes, it was impressive that it dealt with society's prejudice. / I found the ending a bit disappointing. / Still, I think it's meaningful in that it gives readers something to think about.",
+"¿Ha leído la nueva novela de esa autora? / Sí, me impresionó que tratara los prejuicios de la sociedad. / A mí el final me decepcionó un poco. / Aun así creo que tiene valor porque da a los lectores algo en lo que pensar."
+],
+"q": [
+"여자가 이 소설에서 인상 깊었던 점은 무엇입니까?",
+"사회의 편견을 다룬 점",
+[
+"결말",
+"등장인물",
+"문체"
+],
+"What impressed the woman about this novel?",
+"¿Qué impresionó a la mujer de esta novela?"
+]
+},
+{
+"s": [
+"신입 사원 교육은 어떻게 진행되나요?",
+"처음 일주일은 업무 이론을 배우고, 그다음 한 달은 부서에서 실습합니다.",
+"실습 기간에는 급여를 받을 수 있나요?",
+"물론입니다. 정식 사원과 동일하게 지급됩니다."
+],
+"t": [
+"How is new employee training conducted? / The first week you learn work theory, and the next month you do practical training in your department. / Can I receive pay during the practical training period? / Of course. It's paid the same as regular employees.",
+"¿Cómo es la formación de los nuevos empleados? / La primera semana se aprende teoría del trabajo y el mes siguiente se hacen prácticas en el departamento. / ¿Se cobra durante las prácticas? / Por supuesto. Se paga igual que a los empleados regulares."
+],
+"q": [
+"실습 기간의 급여는 어떻게 됩니까?",
+"정식 사원과 같다",
+[
+"받지 못한다",
+"절반만 받는다",
+"교육 후에 받는다"
+],
+"What about pay during practical training?",
+"¿Qué pasa con el pago durante las prácticas?"
+]
+}
+]
+}

@@ -1,0 +1,478 @@
+{
+"level": "T5",
+"grammar": [
+{
+"p": "-(으)ㄴ 끝에 (결과)",
+"e": [
+"'After ~ing (for a long time), finally ~'. The result of long effort.",
+"'Tras ~ (mucho tiempo), finalmente ~'. Resultado de un largo esfuerzo."
+],
+"ex": [
+[
+"고민한 끝에 결정을 내렸어요.",
+"After much worrying, I made a decision.",
+"Tras mucho dudar, tomé una decisión."
+],
+[
+"오랜 노력 끝에 시험에 합격했어요.",
+"After long effort, I passed the exam.",
+"Tras un largo esfuerzo, aprobé el examen."
+]
+],
+"q": [
+[
+"고민한 ___ 결정을 내렸어요.",
+"끝에",
+[
+"나머지",
+"는 바람에",
+"탓에"
+],
+"After much worrying, I made a decision.",
+"Tras mucho dudar, tomé una decisión."
+],
+[
+"오랜 노력 ___ 시험에 합격했어요.",
+"끝에",
+[
+"나머지",
+"는 바람에",
+"탓에"
+],
+"After long effort, I passed the exam.",
+"Tras un largo esfuerzo, aprobé el examen."
+]
+]
+},
+{
+"p": "-는 한 (조건)",
+"e": [
+"'As long as ~'. A condition that continues.",
+"'Mientras ~'. Una condición que continúa."
+],
+"ex": [
+[
+"이 문제가 해결되지 않는 한 회의를 끝낼 수 없어요.",
+"As long as this problem isn't solved, we can't end the meeting.",
+"Mientras este problema no se resuelva, no podemos terminar la reunión."
+],
+[
+"건강이 허락하는 한 계속 일하고 싶어요.",
+"I want to keep working as long as my health allows.",
+"Quiero seguir trabajando mientras la salud me lo permita."
+]
+],
+"q": [
+[
+"이 문제가 해결되지 않는 ___ 회의를 끝낼 수 없어요.",
+"한",
+[
+"동안",
+"대로",
+"이상은"
+],
+"As long as this problem isn't solved, we can't end the meeting.",
+"Mientras este problema no se resuelva, no podemos terminar la reunión."
+],
+[
+"건강이 허락하는 ___ 계속 일하고 싶어요.",
+"한",
+[
+"동안",
+"대로",
+"이상은"
+],
+"I want to keep working as long as my health allows.",
+"Quiero seguir trabajando mientras la salud me lo permita."
+]
+]
+},
+{
+"p": "-고자 (의도·격식)",
+"e": [
+"'In order to ~'. Formal intention.",
+"'Con el fin de ~'. Intención formal."
+],
+"ex": [
+[
+"이 문제를 해결하고자 회의를 열었습니다.",
+"We held a meeting in order to solve this problem.",
+"Celebramos una reunión para resolver este problema."
+],
+[
+"의견을 듣고자 설문 조사를 했습니다.",
+"We conducted a survey to hear opinions.",
+"Hicimos una encuesta para escuchar opiniones."
+]
+],
+"q": [
+[
+"이 문제를 해결하___ 회의를 열었습니다.",
+"고자",
+[
+"느라고",
+"려면",
+"도록은"
+],
+"We held a meeting in order to solve this problem.",
+"Celebramos una reunión para resolver este problema."
+],
+[
+"의견을 듣___ 설문 조사를 했습니다.",
+"고자",
+[
+"느라고",
+"려면",
+"도록은"
+],
+"We conducted a survey to hear opinions.",
+"Hicimos una encuesta para escuchar opiniones."
+]
+]
+},
+{
+"p": "-다 보면 (반복의 결과)",
+"e": [
+"'If you keep ~ing, ...'. Repeated action leads to a result.",
+"'Si sigues ~, ...'. Una acción repetida lleva a un resultado."
+],
+"ex": [
+[
+"계속 연습하다 보면 실력이 늘 거예요.",
+"If you keep practicing, your skills will grow.",
+"Si sigues practicando, mejorarás."
+],
+[
+"한국에서 살다 보면 한국어가 늘어요.",
+"If you live in Korea, your Korean improves.",
+"Si vives en Corea, tu coreano mejora."
+]
+],
+"q": [
+[
+"계속 연습하___ 실력이 늘 거예요.",
+"다 보면",
+[
+"는 바람에",
+"기 때문에",
+"는데도"
+],
+"If you keep practicing, your skills will grow.",
+"Si sigues practicando, mejorarás."
+],
+[
+"한국에서 살___ 한국어가 늘어요.",
+"다 보면",
+[
+"는 바람에",
+"기 때문에",
+"는데도"
+],
+"If you live in Korea, your Korean improves.",
+"Si vives en Corea, tu coreano mejora."
+]
+]
+},
+{
+"p": "-(으)ㄹ 지경이다 (극단적 정도)",
+"e": [
+"'To the point of ~'. An extreme state.",
+"'Hasta el punto de ~'. Un estado extremo."
+],
+"ex": [
+[
+"너무 피곤해서 쓰러질 지경이에요.",
+"I'm so tired I could collapse.",
+"Estoy tan cansado que podría desplomarme."
+],
+[
+"배가 고파서 쓰러질 지경이에요.",
+"I'm so hungry I could faint.",
+"Tengo tanta hambre que podría desmayarme."
+]
+],
+"q": [
+[
+"너무 피곤해서 쓰러질 ___.",
+"지경이에요",
+[
+"뿐이에요",
+"셈이에요",
+"따름이에요"
+],
+"I'm so tired I could collapse.",
+"Estoy tan cansado que podría desplomarme."
+],
+[
+"배가 고파서 쓰러질 ___.",
+"지경이에요",
+[
+"뿐이에요",
+"셈이에요",
+"따름이에요"
+],
+"I'm so hungry I could faint.",
+"Tengo tanta hambre que podría desmayarme."
+]
+]
+},
+{
+"p": "-기 십상이다 (쉬운 부정 결과)",
+"e": [
+"'It's easy to end up ~'. A likely, usually bad, outcome.",
+"'Es fácil acabar ~'. Un resultado probable, normalmente negativo."
+],
+"ex": [
+[
+"준비 없이 가면 실패하기 십상이에요.",
+"Going unprepared makes failure likely.",
+"Ir sin preparación hace fácil fracasar."
+],
+[
+"무리하면 병나기 십상이에요.",
+"If you overdo it, you're likely to get sick.",
+"Si te excedes, es fácil enfermar."
+]
+],
+"q": [
+[
+"준비 없이 가면 실패하___.",
+"기 십상이에요",
+[
+"는 편이에요",
+"ㄹ 만해요",
+"ㄹ 뿐이에요"
+],
+"Going unprepared makes failure likely.",
+"Ir sin preparación hace fácil fracasar."
+],
+[
+"무리하면 병나___.",
+"기 십상이에요",
+[
+"는 편이에요",
+"ㄹ 만해요",
+"ㄹ 뿐이에요"
+],
+"If you overdo it, you're likely to get sick.",
+"Si te excedes, es fácil enfermar."
+]
+]
+},
+{
+"p": "-는 가운데 (상황 속)",
+"e": [
+"'Amid ~ / while ~'. In the midst of a situation.",
+"'En medio de ~'. En el transcurso de una situación."
+],
+"ex": [
+[
+"많은 사람들이 지켜보는 가운데 경기가 시작됐습니다.",
+"The game started with many people watching.",
+"El partido empezó con mucha gente mirando."
+],
+[
+"비가 내리는 가운데 행사가 진행됐습니다.",
+"The event proceeded amid the rain.",
+"El evento se desarrolló bajo la lluvia."
+]
+],
+"q": [
+[
+"많은 사람들이 지켜보는 ___ 경기가 시작됐습니다.",
+"가운데",
+[
+"덕분에",
+"대신에",
+"까닭에"
+],
+"The game started with many people watching.",
+"El partido empezó con mucha gente mirando."
+],
+[
+"비가 내리는 ___ 행사가 진행됐습니다.",
+"가운데",
+[
+"덕분에",
+"대신에",
+"까닭에"
+],
+"The event proceeded amid the rain.",
+"El evento se desarrolló bajo la lluvia."
+]
+]
+},
+{
+"p": "-(으)ㄹ뿐더러 (첨가·격식)",
+"e": [
+"'Not only ~ but also ~'. Formal addition.",
+"'No solo ~ sino además ~'. Adición formal."
+],
+"ex": [
+[
+"이 제품은 가격이 저렴할뿐더러 품질도 좋습니다.",
+"This product is not only cheap but also of good quality.",
+"Este producto no solo es barato sino que además es de buena calidad."
+],
+[
+"그는 성실할뿐더러 실력도 뛰어납니다.",
+"He is not only diligent but also highly skilled.",
+"No solo es diligente sino que además es muy hábil."
+]
+],
+"q": [
+[
+"이 제품은 가격이 저렴할___ 품질도 좋습니다.",
+"뿐더러",
+[
+"는데도",
+"이지만",
+"고자"
+],
+"This product is not only cheap but also of good quality.",
+"Este producto no solo es barato sino que además es de buena calidad."
+],
+[
+"그는 성실할___ 실력도 뛰어납니다.",
+"뿐더러",
+[
+"는데도",
+"이지만",
+"고자"
+],
+"He is not only diligent but also highly skilled.",
+"No solo es diligente sino que además es muy hábil."
+]
+]
+},
+{
+"p": "-느니 (차라리)",
+"e": [
+"'Rather than ~, (I'd rather) ~'. Comparison of two bad options.",
+"'En lugar de ~, (preferiría) ~'. Comparación de dos opciones malas."
+],
+"ex": [
+[
+"후회하느니 차라리 도전해 보겠어요.",
+"Rather than regret it, I'll try challenging it.",
+"En lugar de arrepentirme, preferiría intentarlo."
+],
+[
+"기다리느니 차라리 걸어가겠어요.",
+"Rather than wait, I'll walk.",
+"En lugar de esperar, prefiero caminar."
+]
+],
+"q": [
+[
+"후회하___ 차라리 도전해 보겠어요.",
+"느니",
+[
+"다가",
+"고자",
+"는 한"
+],
+"Rather than regret it, I'll try challenging it.",
+"En lugar de arrepentirme, preferiría intentarlo."
+],
+[
+"기다리___ 차라리 걸어가겠어요.",
+"느니",
+[
+"다가",
+"고자",
+"는 한"
+],
+"Rather than wait, I'll walk.",
+"En lugar de esperar, prefiero caminar."
+]
+]
+},
+{
+"p": "-다시피 (공유된 사실)",
+"e": [
+"'As you know / as ~'. As the listener also does or knows.",
+"'Como ya sabe ~'. Como el oyente también sabe o hace."
+],
+"ex": [
+[
+"아시다시피 요즘 경기가 좋지 않습니다.",
+"As you know, the economy isn't good these days.",
+"Como sabe, la economía no va bien estos días."
+],
+[
+"보시다시피 상황이 매우 심각합니다.",
+"As you can see, the situation is very serious.",
+"Como puede ver, la situación es muy grave."
+]
+],
+"q": [
+[
+"아시___ 요즘 경기가 좋지 않습니다.",
+"다시피",
+[
+"는 한",
+"는 가운데",
+"느니"
+],
+"As you know, the economy isn't good these days.",
+"Como sabe, la economía no va bien estos días."
+],
+[
+"보시___ 상황이 매우 심각합니다.",
+"다시피",
+[
+"는 한",
+"는 가운데",
+"느니"
+],
+"As you can see, the situation is very serious.",
+"Como puede ver, la situación es muy grave."
+]
+]
+},
+{
+"p": "-거니와 (첨가·격식)",
+"e": [
+"'Not only ~ but also ~'. Formal; 'although ~, also ~'.",
+"'No solo ~ sino también ~'. Formal."
+],
+"ex": [
+[
+"그 일은 시간이 오래 걸리거니와 비용도 많이 듭니다.",
+"That work takes a long time and also costs a lot.",
+"Ese trabajo tarda mucho y además cuesta mucho."
+],
+[
+"그는 인품이 훌륭하거니와 능력도 뛰어납니다.",
+"He has excellent character and is also very capable.",
+"Tiene un carácter excelente y además es muy capaz."
+]
+],
+"q": [
+[
+"그 일은 시간이 오래 걸리___ 비용도 많이 듭니다.",
+"거니와",
+[
+"느니",
+"고자",
+"다시피"
+],
+"That work takes a long time and also costs a lot.",
+"Ese trabajo tarda mucho y además cuesta mucho."
+],
+[
+"그는 인품이 훌륭하___ 능력도 뛰어납니다.",
+"거니와",
+[
+"느니",
+"고자",
+"다시피"
+],
+"He has excellent character and is also very capable.",
+"Tiene un carácter excelente y además es muy capaz."
+]
+]
+}
+]
+}
