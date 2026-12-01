@@ -1,88 +1,49 @@
 {
-"level": "T2",
-"words": {
-"일상과 계획": [
-["약속","yaksok","appointment (promise)","la cita (la promesa)"],
-["계획","gyehoek","plan","el plan"],
-["준비","junbi","preparation","la preparación"],
-["연습","yeonseup","practice","la práctica"],
-["경험","gyeongheom","experience","la experiencia"],
-["취미","chwimi","hobby","el pasatiempo"]
-],
-"장소와 교통": [
-["공항","gonghang","airport","el aeropuerto"],
-["정류장","jeongnyujang","bus stop","la parada de autobús"],
-["출구","chulgu","exit","la salida"],
-["길","gil","road (way)","el camino"]
-],
-"쇼핑과 식당": [
-["가격","gagyeok","price","el precio"],
-["할인","harin","discount","el descuento"],
-["영수증","yeongsujeung","receipt","el recibo"],
-["주문","jumun","order","el pedido"],
-["예약","yeyak","reservation","la reserva"]
-],
-"건강과 사람": [
-["병원","byeongwon","hospital","el hospital"],
-["증상","jeungsang","symptom","el síntoma"],
-["이웃","iut","neighbor","el vecino"],
-["손님","sonnim","guest (customer)","el cliente"]
-],
-"동사": [
-["걱정하다","geokjeonghada","to worry","preocuparse"],
-["도착하다","dochakada","to arrive","llegar"],
-["출발하다","chulbalhada","to depart","salir"],
-["바꾸다","bakkuda","to change (exchange)","cambiar"],
-["빌리다","billida","to borrow","pedir prestado"],
-["결정하다","gyeoljeonghada","to decide","decidir"],
-["초대하다","chodaehada","to invite","invitar"]
-],
-"형용사": [
-["복잡하다","bokjapada","to be crowded (complicated)","estar concurrido (ser complicado)"],
-["편리하다","pyeollihada","to be convenient","ser cómodo"],
-["조용하다","joyonghada","to be quiet","ser tranquilo"],
-["위험하다","wiheomhada","to be dangerous","ser peligroso"]
-]
-},
-"fill": [
-["저는 주말에 여행을 가고 ___.","싶어요",["좋아요","많아요","예뻐요"],"I want to go on a trip on the weekend.","Quiero ir de viaje el fin de semana."],
-["저는 매일 아침 공원___ 운동해요.","에서",["에","를","와"],"I exercise at the park every morning.","Hago ejercicio en el parque todas las mañanas."],
-["친구___ 선물을 줬어요.","에게",["에서","까지","보다"],"I gave a present to my friend.","Le di un regalo a mi amigo."],
-["서울에서 부산___ 기차로 세 시간 걸려요.","까지",["에게","마다","보다"],"It takes three hours by train from Seoul to Busan.","En tren se tardan tres horas de Seúl a Busan."],
-["이 가방은 저 가방___ 더 비싸요.","보다",["까지","에게","마다"],"This bag is more expensive than that bag.","Este bolso es más caro que aquel."],
-["아침 일곱 시___ 열 시까지 일해요.","부터",["에게","보다","처럼"],"I work from seven in the morning until ten.","Trabajo desde las siete de la mañana hasta las diez."],
-["저는 수영을 하___ 수영장에 갔어요.","러",["를","에서","까지"],"I went to the pool to swim.","Fui a la piscina a nadar."],
-["내일은 비가 올 ___ 같아요.","것",["수","데","적"],"It looks like it will rain tomorrow.","Parece que mañana va a llover."],
-["한국어를 조금 말할 ___ 있어요.","수",["것","번","개"],"I can speak a little Korean.","Puedo hablar un poco de coreano."],
-["여기에서 사진을 찍___ 마세요.","지",["고","게","면"],"Please don't take photos here.","Por favor, no tome fotos aquí."],
-["잠깐만 기다려 ___.","주세요",["싶어요","있어요","좋아요"],"Please wait a moment.","Espere un momento, por favor."],
-["밥을 먹기 ___ 손을 씻어요.","전에",["후에","동안","중에"],"I wash my hands before eating.","Me lavo las manos antes de comer."],
-["수업이 끝난 ___ 같이 점심을 먹어요.","후에",["전에","동안","때문에"],"Let's have lunch together after class ends.","Almorcemos juntos después de que termine la clase."],
-["공항에 ___ 전화해 주세요.","도착하면",["도착하러","도착하는","도착해요"],"Please call me when you arrive at the airport.","Llámame cuando llegues al aeropuerto."],
-["여기는 사람이 많아서 너무 ___.","복잡해요",["조용해요","한가해요","깨끗해요"],"It's so crowded here because there are many people.","Aquí hay mucha gente, así que está muy concurrido."]
-],
-"order": [
-["저는 어제 친구를 만났어요","I met a friend yesterday.","Ayer me encontré con un amigo.",["어제 저는 친구를 만났어요"]],
-["내일 아침에 병원에 가야 해요","I have to go to the hospital tomorrow morning.","Mañana por la mañana tengo que ir al hospital.",[]],
-["주말에 가족과 함께 여행을 갈 거예요","I'm going to travel with my family on the weekend.","El fin de semana viajaré con mi familia.",["가족과 함께 주말에 여행을 갈 거예요"]],
-["이 식당은 음식이 맛있고 가격도 싸요","The food at this restaurant is delicious and the price is cheap, too.","En este restaurante la comida es rica y el precio también es barato.",[]],
-["한국어를 배운 지 일 년이 됐어요","It has been one year since I started learning Korean.","Ha pasado un año desde que empecé a aprender coreano.",[]],
-["지하철을 타면 공항까지 한 시간 걸려요","If you take the subway, it takes one hour to the airport.","Si tomas el metro, se tarda una hora hasta el aeropuerto.",[]],
-["비가 오니까 우산을 가져가세요","It's raining, so take an umbrella.","Como llueve, lleva un paraguas.",[]],
-["저는 매일 저녁에 한 시간씩 운동해요","I exercise for an hour every evening.","Hago ejercicio una hora cada noche.",["매일 저녁에 저는 한 시간씩 운동해요"]],
-["죄송하지만 창문을 좀 닫아 주시겠어요","Excuse me, but could you close the window, please?","Disculpe, ¿podría cerrar la ventana, por favor?",[]],
-["다음 주에 친구를 집에 초대하고 싶어요","I want to invite a friend to my house next week.","Quiero invitar a un amigo a mi casa la próxima semana.",["친구를 다음 주에 집에 초대하고 싶어요"]]
-],
-"situation": [
-["어서 오세요. 몇 분이세요?","두 명이에요.",["저는 학생이에요.","어제 갔어요.","오천 원이에요."],"Welcome. How many people?","Bienvenido. ¿Cuántas personas son?"],
-["주말에 보통 뭐 해요?","친구를 만나거나 영화를 봐요.",["일곱 시예요.","네, 맞아요.","병원에 갔어요."],"What do you usually do on weekends?","¿Qué sueles hacer los fines de semana?"],
-["이거 얼마예요?","만 이천 원이에요.",["서울에 살아요.","내일 만나요.","저는 회사원이에요."],"How much is this?","¿Cuánto cuesta esto?"],
-["어디가 아프세요?","머리가 아프고 열이 나요.",["공원에 갔어요.","정말 맛있어요.","내일 출발해요."],"Where does it hurt?","¿Dónde le duele?"],
-["공항에 어떻게 가요?","지하철을 타면 편해요.",["지금 열 시예요.","제 이름은 민수예요.","네, 있어요."],"How do I get to the airport?","¿Cómo se va al aeropuerto?"],
-["내일 같이 점심 먹을까요?","좋아요. 몇 시에 만날까요?",["아니요, 학생이에요.","어제 먹었어요.","오천 원이에요."],"Shall we have lunch together tomorrow?","¿Almorzamos juntos mañana?"],
-["죄송합니다. 늦었어요.","괜찮아요. 천천히 오세요.",["네, 맛있어요.","저는 의사예요.","삼 층에 있어요."],"I'm sorry. I'm late.","Lo siento. Llegué tarde."],
-["여기에서 사진 찍어도 돼요?","네, 괜찮아요. 찍으세요.",["아니요, 한국 사람이에요.","이천 원이에요.","내일 갈 거예요."],"May I take photos here?","¿Puedo tomar fotos aquí?"],
-["주문하시겠어요?","네, 비빔밥 하나 주세요.",["아니요, 어제 왔어요.","저는 기자예요.","지하철역 앞이에요."],"Would you like to order?","¿Desea ordenar?"],
-["한국어 공부가 어때요?","조금 어렵지만 재미있어요.",["내일 비가 와요.","열두 시예요.","저는 삼십 살이에요."],"How is studying Korean?","¿Cómo va el estudio del coreano?"]
-]
+  "target": "ko",
+  "level": "T2",
+  "words": [
+    {"w":"약속","r":"yaksok","t":{"en":"appointment","es":"cita"}},
+    {"w":"준비","r":"junbi","t":{"en":"preparation","es":"preparación"}},
+    {"w":"연락","r":"yeollak","t":{"en":"contact","es":"contacto"}},
+    {"w":"계획","r":"gyehoek","t":{"en":"plan","es":"plan"}},
+    {"w":"경험","r":"gyeongheom","t":{"en":"experience","es":"experiencia"}},
+    {"w":"이유","r":"iyu","t":{"en":"reason","es":"razón"}},
+    {"w":"방법","r":"bangbeop","t":{"en":"method","es":"método"}},
+    {"w":"문제","r":"munje","t":{"en":"problem","es":"problema"}},
+    {"w":"소개","r":"sogae","t":{"en":"introduction","es":"presentación"}},
+    {"w":"초대","r":"chodae","t":{"en":"invitation","es":"invitación"}},
+    {"w":"선물","r":"seonmul","t":{"en":"gift","es":"regalo"}},
+    {"w":"날씨","r":"nalssi","t":{"en":"weather","es":"clima"}},
+    {"w":"계절","r":"gyejeol","t":{"en":"season","es":"estación"}},
+    {"w":"병원","r":"byeongwon","t":{"en":"hospital","es":"hospital"}},
+    {"w":"약국","r":"yakguk","t":{"en":"pharmacy","es":"farmacia"}},
+    {"w":"은행","r":"eunhaeng","t":{"en":"bank","es":"banco"}},
+    {"w":"우체국","r":"ucheguk","t":{"en":"post office","es":"oficina de correos"}},
+    {"w":"도서관","r":"doseogwan","t":{"en":"library","es":"biblioteca"}},
+    {"w":"교통","r":"gyotong","t":{"en":"transportation","es":"transporte"}},
+    {"w":"길","r":"gil","t":{"en":"road","es":"camino"}},
+    {"w":"빌리다","r":"billida","t":{"en":"to borrow","es":"pedir prestado"}},
+    {"w":"바꾸다","r":"bakkuda","t":{"en":"to change","es":"cambiar"}},
+    {"w":"도착하다","r":"dochakhada","t":{"en":"to arrive","es":"llegar"}},
+    {"w":"출발하다","r":"chulbalhada","t":{"en":"to depart","es":"salir"}}
+  ],
+  "fill": [
+    {"q":"저는 어제 도서관에서 책을 ___.","a":"읽었어요","x":["읽을 거예요","읽고 싶어요","읽으세요"],"t":{"en":"Yesterday I read a book at the library.","es":"Ayer leí un libro en la biblioteca."}},
+    {"q":"내일 비가 ___ 우산을 가져가세요.","a":"오면","x":["와서","오는","왔어요"],"t":{"en":"If it rains tomorrow, take an umbrella.","es":"Si mañana llueve, lleve un paraguas."}},
+    {"q":"저는 한국 음식을 먹어 ___.","a":"봤어요","x":["줬어요","갔어요","왔어요"],"t":{"en":"I have tried Korean food.","es":"He probado la comida coreana."}},
+    {"q":"지금 은행에 ___ 있어요.","a":"가고","x":["가서","가면","간"],"t":{"en":"I'm going to the bank now.","es":"Ahora voy al banco."}},
+    {"q":"저는 친구___ 선물을 줬어요.","a":"에게","x":["을","에서","보다"],"t":{"en":"I gave a present to my friend.","es":"Le di un regalo a mi amigo."}},
+    {"q":"저는 한국에 ___ 싶어요.","a":"가고","x":["가서","가면","간"],"t":{"en":"I want to go to Korea.","es":"Quiero ir a Corea."}}
+  ],
+  "order": [
+    {"s":"저는 주말에 친구를 만날 거예요.","alt":["주말에 저는 친구를 만날 거예요.","저는 친구를 주말에 만날 거예요."],"t":{"en":"I'm going to meet a friend on the weekend.","es":"El fin de semana voy a quedar con un amigo."}},
+    {"s":"병원은 우체국 옆에 있어요.","alt":[],"t":{"en":"The hospital is next to the post office.","es":"El hospital está al lado de la oficina de correos."}},
+    {"s":"도서관에서 책을 빌렸어요.","alt":["책을 도서관에서 빌렸어요."],"t":{"en":"I borrowed a book from the library.","es":"Pedí prestado un libro en la biblioteca."}},
+    {"s":"내일 아침에 일찍 출발할 거예요.","alt":["일찍 내일 아침에 출발할 거예요."],"t":{"en":"I'll leave early tomorrow morning.","es":"Saldré temprano mañana por la mañana."}}
+  ],
+  "situation": [
+    {"p":"실례합니다. 우체국이 어디에 있어요?","a":"저기 은행 옆에 있어요.","x":["네, 맛있어요.","어제 갔어요.","저는 학생이에요."],"t":{"en":"Excuse me. Where is the post office?","es":"Disculpe, ¿dónde está la oficina de correos?"}},
+    {"p":"주말에 뭐 할 거예요?","a":"친구하고 영화를 볼 거예요.","x":["어제 영화를 봤어요.","저는 의사예요.","지금 비가 와요."],"t":{"en":"What are you going to do this weekend?","es":"¿Qué vas a hacer el fin de semana?"}},
+    {"p":"생일 선물로 뭘 받고 싶어요?","a":"새 가방을 받고 싶어요.","x":["어제 친구를 만났어요.","병원에 가요.","한국어를 공부해요."],"t":{"en":"What would you like to get for your birthday?","es":"¿Qué te gustaría recibir de regalo de cumpleaños?"}}
+  ]
 }

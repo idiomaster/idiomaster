@@ -1,86 +1,49 @@
 {
-"level": "T6",
-"words": {
-"정치와 사회": [
-["공약","gongyak","pledge (campaign promise)","la promesa electoral"],
-["정당","jeongdang","political party","el partido político"],
-["선거","seongeo","election","la elección"],
-["법안","beoban","bill (legislation)","el proyecto de ley"],
-["책임","chaegim","responsibility","la responsabilidad"],
-["갈등","galdeung","conflict","el conflicto"]
-],
-"경제와 환경": [
-["격차","gyeokcha","gap (disparity)","la brecha"],
-["자원","jawon","resources","los recursos"],
-["오염","oyeom","pollution","la contaminación"],
-["재활용","jaehwaryong","recycling","el reciclaje"],
-["에너지","eneoji","energy","la energía"]
-],
-"학문과 사고": [
-["통찰","tongchal","insight","la perspicacia"],
-["가치관","gachigwan","values (worldview)","el sistema de valores"],
-["비유","biyu","metaphor (analogy)","la metáfora"],
-["논쟁","nonjaeng","controversy (debate)","la polémica"],
-["맥락","maengnak","context","el contexto"]
-],
-"동사": [
-["초월하다","chowolhada","to transcend","trascender"],
-["모색하다","mosaekada","to seek (explore)","buscar (explorar)"],
-["지향하다","jihyanghada","to aim for","aspirar a"],
-["간주하다","ganjuhada","to regard as","considerar"],
-["수반하다","subanhada","to entail","conllevar"],
-["해명하다","haemyeonghada","to clarify (explain oneself)","aclarar"],
-["논의하다","nonuihada","to discuss","debatir"],
-["제기하다","jegihada","to raise (an issue)","plantear"],
-["도출하다","dochulhada","to derive (draw a conclusion)","derivar"]
-],
-"형용사": [
-["시급하다","sigeupada","to be urgent","ser urgente"],
-["막중하다","makjunghada","to be of great weight","ser de gran peso"],
-["요원하다","yowonhada","to be far off","ser lejano"],
-["팽팽하다","paengpaenghada","to be tense (evenly matched)","ser reñido"],
-["심각하다","simgakada","to be serious","ser grave"]
-]
-},
-"fill": [
-["형은 활발한 ___ 반해 동생은 조용해요.","데",["수","줄","번"],"While my older brother is lively, my younger sibling is quiet.","Mientras que mi hermano mayor es activo, mi hermano menor es callado."],
-["그 정도 실수는 누구나 할 ___ 해요.","법도",["수도","리도","뿐도"],"Anyone could well make that kind of mistake.","Cualquiera podría muy bien cometer ese tipo de error."],
-["도와주셔서 그저 감사할 ___입니다.","따름",["때문","동안","도중"],"I can only be grateful for your help.","Solo puedo estar agradecido por su ayuda."],
-["열심히 노력했음에도 ___ 결과는 좋지 않았어요.","불구하고",["때문에","덕분에","대신에"],"Despite having worked hard, the result wasn't good.","A pesar de haberme esforzado, el resultado no fue bueno."],
-["저는 새로운 도전을 하___ 회사를 그만뒀어요.","고자",["를","에서","까지"],"I quit my company in order to take on a new challenge.","Dejé mi empresa para asumir un nuevo desafío."],
-["너무 놀란 ___ 말도 못 했어요.","나머지",["뿐","수록","동안"],"I was so shocked that I couldn't even speak.","Me asusté tanto que ni pude hablar."],
-["그가 그런 말을 할 리가 ___.","만무해요",["많아요","좋아요","적어요"],"There's no way he would say such a thing.","No hay forma de que él diga algo así."],
-["여러분도 아시___ 경제 상황이 어려워요.","다시피",["도록","러","를"],"As you all know, the economic situation is difficult.","Como todos ustedes saben, la situación económica es difícil."],
-["무리하게 운동하면 다치___ 십상이에요.","기",["는","던","게"],"If you exercise too hard, you're likely to get hurt.","Si haces ejercicio en exceso, es muy probable que te lastimes."],
-["이 제품은 가격이 저렴할___ 품질도 좋아요.","뿐더러",["도록","러","를"],"This product is not only cheap but also of good quality.","Este producto no solo es barato, sino que además tiene buena calidad."],
-["선거를 앞두고 각 정당이 새로운 ___을 발표했어요.","공약",["비유","오염","에너지"],"Ahead of the election, each party announced new pledges.","Ante las elecciones, cada partido anunció nuevas promesas."],
-["소득 ___가 커지면서 사회적 갈등이 깊어지고 있어요.","격차",["공약","비유","재활용"],"As the income gap widens, social conflict is deepening.","A medida que crece la brecha de ingresos, se profundiza el conflicto social."],
-["환경 ___을 줄이려면 쓰레기를 분리해서 버려야 해요.","오염",["공약","갈등","통찰"],"To reduce environmental pollution, you have to sort your trash.","Para reducir la contaminación ambiental, hay que separar la basura."],
-["문제를 해결할 새로운 방법을 ___하고 있어요.","모색",["초월","수반","간주"],"We are seeking a new way to solve the problem.","Estamos buscando una nueva forma de resolver el problema."],
-["이 사안은 매우 ___ 해결해야 합니다.","시급히",["막중히","요원히","팽팽히"],"This matter must be resolved very urgently.","Este asunto debe resolverse con suma urgencia."]
-],
-"order": [
-["정부는 격차를 줄이기 위한 대책을 발표했어요","The government announced measures to reduce the gap.","El gobierno anunció medidas para reducir la brecha.",[]],
-["환경 오염이 심각해질수록 재활용의 중요성이 커져요","The more serious pollution becomes, the more important recycling gets.","Cuanto más grave es la contaminación, más importante es el reciclaje.",[]],
-["그 법안을 둘러싼 논쟁이 쉽게 끝나지 않을 거예요","The debate surrounding that bill will not end easily.","La polémica en torno a ese proyecto de ley no terminará fácilmente.",[]],
-["맥락을 고려하지 않으면 말의 뜻을 오해하기 쉬워요","If you don't consider the context, it's easy to misunderstand the meaning of words.","Si no se considera el contexto, es fácil malinterpretar el significado de las palabras.",[]],
-["그는 평생 공정한 사회를 지향하며 살아왔어요","He has lived his whole life aiming for a fair society.","Ha vivido toda su vida aspirando a una sociedad justa.",["평생 그는 공정한 사회를 지향하며 살아왔어요"]],
-["책임이 막중한 만큼 신중하게 결정해야 해요","Since the responsibility is heavy, you must decide carefully.","Dado que la responsabilidad es enorme, hay que decidir con cuidado.",[]],
-["양측의 입장이 팽팽하게 맞서고 있어요","The positions of both sides are in a tense standoff.","Las posturas de ambas partes están reñidamente enfrentadas.",[]],
-["새로운 에너지 정책이 경제에 미칠 영향을 논의했어요","We discussed the impact the new energy policy will have on the economy.","Debatimos el impacto que tendrá la nueva política energética en la economía.",[]],
-["이번 선거에서는 청년 일자리가 가장 큰 쟁점이에요","In this election, youth jobs are the biggest issue.","En estas elecciones, el empleo juvenil es el tema más importante.",["청년 일자리가 이번 선거에서는 가장 큰 쟁점이에요"]],
-["그는 오해를 풀기 위해 사실을 해명했어요","He clarified the facts in order to clear up the misunderstanding.","Aclaró los hechos para disipar el malentendido.",[]]
-],
-"situation": [
-["이번 공약이 실현 가능하다고 보십니까?","재원 마련 방안이 구체적이지 않아 우려됩니다.",["저는 학생입니다.","어제 갔습니다.","오천 원입니다."],"Do you think this pledge is feasible?","¿Cree que esta promesa es viable?"],
-["환경 문제를 해결하려면 무엇이 가장 시급할까요?","기업과 정부가 함께 온실가스를 줄여야 합니다.",["네, 맛있게 드세요.","지하철로 갑니다.","열두 시입니다."],"What is most urgent for solving environmental problems?","¿Qué es lo más urgente para resolver los problemas ambientales?"],
-["소득 격차를 줄일 방안이 있을까요?","교육 기회를 넓히는 것이 근본적인 해결책입니다.",["저는 의사입니다.","내일 비가 옵니다.","삼 층에 있습니다."],"Is there a way to reduce the income gap?","¿Hay alguna forma de reducir la brecha de ingresos?"],
-["그 논란에 대해 해명하실 말씀이 있으십니까?","오해를 불러일으킨 점에 대해 사과드립니다.",["아니요, 한국 사람입니다.","이천 원입니다.","공항에 갑니다."],"Do you have anything to say to clarify the controversy?","¿Tiene algo que aclarar sobre la polémica?"],
-["양측의 협상이 좀처럼 진전되지 않네요.","서로 한발씩 양보하지 않으면 합의가 어려울 겁니다.",["네, 두 명입니다.","저는 커피를 마십니다.","백 원입니다."],"The negotiations between the two sides are hardly progressing.","Las negociaciones entre ambas partes apenas avanzan."],
-["이 논문의 핵심 주장은 무엇인가요?","사회적 불평등이 세대 간에 대물림된다는 점입니다.",["어제 영화를 봤습니다.","오천 원입니다.","병원이 멉니다."],"What is the core argument of this paper?","¿Cuál es el argumento central de este artículo?"],
-["새로운 제도를 도입하면 어떤 부작용이 따를까요?","초기에는 혼란이 수반될 수 있습니다.",["저는 삼십 살입니다.","네, 감사합니다.","사과를 좋아합니다."],"What side effects would follow if a new system is introduced?","¿Qué efectos secundarios tendría introducir un nuevo sistema?"],
-["그의 발언을 어떻게 받아들이셨습니까?","맥락을 고려하면 이해할 만한 발언이라고 생각합니다.",["서울에 삽니다.","일곱 시에 일어납니다.","학교에 갑니다."],"How did you take his remark?","¿Cómo interpretó su comentario?"],
-["재활용 정책이 실효성이 있다고 생각하세요?","시민의 참여가 뒷받침되지 않으면 한계가 있습니다.",["아니요, 학생입니다.","내일 만납니다.","열 개 주세요."],"Do you think the recycling policy is effective?","¿Cree que la política de reciclaje es eficaz?"],
-["이 사안은 언제까지 처리해야 합니까?","사안이 시급하니 가능한 한 빨리 처리해 주십시오.",["오천 원입니다.","저는 회사원입니다.","네, 맞습니다."],"By when does this matter have to be handled?","¿Para cuándo hay que tramitar este asunto?"]
-]
+  "target": "ko",
+  "level": "T6",
+  "words": [
+    {"w":"고찰","r":"gochal","t":{"en":"reflection","es":"reflexión"}},
+    {"w":"통념","r":"tongnyeom","t":{"en":"conventional wisdom","es":"creencia común"}},
+    {"w":"양상","r":"yangsang","t":{"en":"aspect","es":"aspecto"}},
+    {"w":"쟁점","r":"jaengjeom","t":{"en":"point at issue","es":"punto en disputa"}},
+    {"w":"담론","r":"damnon","t":{"en":"discourse","es":"discurso"}},
+    {"w":"사안","r":"saan","t":{"en":"matter","es":"asunto"}},
+    {"w":"편견","r":"pyeongyeon","t":{"en":"prejudice","es":"prejuicio"}},
+    {"w":"모순","r":"mosun","t":{"en":"contradiction","es":"contradicción"}},
+    {"w":"맥락","r":"maengnak","t":{"en":"context","es":"contexto"}},
+    {"w":"함의","r":"hamui","t":{"en":"implication","es":"implicación"}},
+    {"w":"역설","r":"yeokseol","t":{"en":"paradox","es":"paradoja"}},
+    {"w":"한계","r":"hangye","t":{"en":"limit","es":"límite"}},
+    {"w":"균형","r":"gyunhyeong","t":{"en":"balance","es":"equilibrio"}},
+    {"w":"심화되다","r":"simhwadoeda","t":{"en":"to deepen","es":"profundizarse"}},
+    {"w":"확산되다","r":"hwaksandoeda","t":{"en":"to spread","es":"difundirse"}},
+    {"w":"초래하다","r":"choraehada","t":{"en":"to bring about","es":"provocar"}},
+    {"w":"간과하다","r":"gangwahada","t":{"en":"to overlook","es":"pasar por alto"}},
+    {"w":"도모하다","r":"domohada","t":{"en":"to seek","es":"procurar"}},
+    {"w":"고수하다","r":"gosuhada","t":{"en":"to adhere to","es":"aferrarse a"}},
+    {"w":"수반하다","r":"subanhada","t":{"en":"to accompany","es":"conllevar"}},
+    {"w":"대두되다","r":"daedudoeda","t":{"en":"to emerge","es":"surgir"}},
+    {"w":"타당하다","r":"tadanghada","t":{"en":"valid","es":"válido"}},
+    {"w":"불가피하다","r":"bulgapihada","t":{"en":"inevitable","es":"inevitable"}},
+    {"w":"모호하다","r":"mohohada","t":{"en":"ambiguous","es":"ambiguo"}}
+  ],
+  "fill": [
+    {"q":"그 문제는 오랫동안 간과되어 ___ 점에서 더욱 심각하다.","a":"왔다는","x":["오는","올","와서는"],"t":{"en":"That problem is more serious in that it has long been overlooked.","es":"Ese problema es aún más grave porque ha sido pasado por alto durante mucho tiempo."}},
+    {"q":"기술이 발전할수록 윤리적 논란도 ___ 마련이다.","a":"커지기","x":["커지는","커진","커져서"],"t":{"en":"The more technology advances, the more ethical controversy tends to grow.","es":"Cuanto más avanza la tecnología, más suele crecer la controversia ética."}},
+    {"q":"성급한 결론은 오히려 문제를 악화시킬 ___ 있다.","a":"우려가","x":["뿐이","듯이","만큼이"],"t":{"en":"A hasty conclusion may actually worsen the problem.","es":"Una conclusión precipitada podría agravar el problema."}},
+    {"q":"이번 정책은 소비자의 부담을 ___ 데 목적이 있다.","a":"줄이는","x":["줄인","줄일까","줄이고"],"t":{"en":"This policy aims to reduce the burden on consumers.","es":"El objetivo de esta política es reducir la carga de los consumidores."}},
+    {"q":"아무리 노력해도 ___ 한계가 분명히 존재한다.","a":"넘을 수 없는","x":["넘을 수 있는","넘는","넘고"],"t":{"en":"However hard one tries, there are clearly limits that cannot be overcome.","es":"Por mucho que uno se esfuerce, existen límites claros que no se pueden superar."}},
+    {"q":"그의 주장은 언뜻 ___ 보이나 실제로는 모순이 많다.","a":"타당해","x":["타당한","타당하고","타당하면"],"t":{"en":"His claim seems valid at first glance, but is actually full of contradictions.","es":"Su argumento parece válido a primera vista, pero en realidad tiene muchas contradicciones."}}
+  ],
+  "order": [
+    {"s":"이러한 현상은 사회 전반에 걸쳐 확산되고 있다.","alt":[],"t":{"en":"This phenomenon is spreading throughout society.","es":"Este fenómeno se está extendiendo por toda la sociedad."}},
+    {"s":"문제의 본질을 간과해서는 안 된다.","alt":[],"t":{"en":"We must not overlook the essence of the problem.","es":"No se debe pasar por alto la esencia del problema."}},
+    {"s":"갈등이 심화될수록 대화의 필요성은 커진다.","alt":[],"t":{"en":"The more conflict deepens, the greater the need for dialogue.","es":"Cuanto más se profundiza el conflicto, mayor es la necesidad de diálogo."}},
+    {"s":"그 결정은 불가피했다고 볼 수 있다.","alt":[],"t":{"en":"That decision can be seen as inevitable.","es":"Se puede considerar que esa decisión fue inevitable."}}
+  ],
+  "situation": [
+    {"p":"이번 사안의 쟁점이 무엇이라고 보십니까?","a":"핵심은 책임의 범위를 어디까지 볼 것인가입니다.","x":["어제 친구와 영화를 봤습니다.","저는 서울에 살고 있습니다.","커피 한 잔 주시겠어요?"],"t":{"en":"What do you see as the key issue in this matter?","es":"¿Cuál considera que es el punto central de este asunto?"}},
+    {"p":"그 제안은 현실적으로 실행하기 어렵지 않을까요?","a":"일리가 있지만, 단계적으로 추진하면 가능하다고 봅니다.","x":["네, 저는 학생입니다.","오늘은 날씨가 맑습니다.","지하철이 곧 도착합니다."],"t":{"en":"Wouldn't that proposal be hard to implement in reality?","es":"¿No sería difícil llevar a cabo esa propuesta en la práctica?"}},
+    {"p":"편견을 없애려면 어떻게 해야 할까요?","a":"다양한 사람들과 직접 소통해 보는 것이 중요합니다.","x":["저는 어제 시장에 갔습니다.","이 책은 아주 재미있습니다.","내일 비가 올 것 같습니다."],"t":{"en":"What should we do to get rid of prejudice?","es":"¿Qué deberíamos hacer para eliminar los prejuicios?"}}
+  ]
 }

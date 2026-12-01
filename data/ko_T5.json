@@ -1,0 +1,49 @@
+{
+  "target": "ko",
+  "level": "T5",
+  "words": [
+    {"w":"현상","r":"hyeonsang","t":{"en":"phenomenon","es":"fenómeno"}},
+    {"w":"원인","r":"wonin","t":{"en":"cause","es":"causa"}},
+    {"w":"가치","r":"gachi","t":{"en":"value","es":"valor"}},
+    {"w":"관점","r":"gwanjeom","t":{"en":"viewpoint","es":"punto de vista"}},
+    {"w":"주장","r":"jujang","t":{"en":"claim","es":"afirmación"}},
+    {"w":"근거","r":"geungeo","t":{"en":"grounds","es":"fundamento"}},
+    {"w":"현실","r":"hyeonsil","t":{"en":"reality","es":"realidad"}},
+    {"w":"갈등","r":"galdeung","t":{"en":"conflict","es":"conflicto"}},
+    {"w":"협력","r":"hyeomnyeok","t":{"en":"cooperation","es":"cooperación"}},
+    {"w":"제도","r":"jedo","t":{"en":"system","es":"sistema"}},
+    {"w":"정책","r":"jeongchaek","t":{"en":"policy","es":"política"}},
+    {"w":"인구","r":"ingu","t":{"en":"population","es":"población"}},
+    {"w":"산업","r":"saneop","t":{"en":"industry","es":"industria"}},
+    {"w":"기술","r":"gisul","t":{"en":"technology","es":"tecnología"}},
+    {"w":"발달","r":"baldal","t":{"en":"development","es":"desarrollo"}},
+    {"w":"과정","r":"gwajeong","t":{"en":"process","es":"proceso"}},
+    {"w":"특징","r":"teukjing","t":{"en":"characteristic","es":"característica"}},
+    {"w":"차이","r":"chai","t":{"en":"difference","es":"diferencia"}},
+    {"w":"분석","r":"bunseok","t":{"en":"analysis","es":"análisis"}},
+    {"w":"판단","r":"pandan","t":{"en":"judgment","es":"juicio"}},
+    {"w":"해결","r":"haegyeol","t":{"en":"solution","es":"solución"}},
+    {"w":"비판","r":"bipan","t":{"en":"criticism","es":"crítica"}},
+    {"w":"인정하다","r":"injeonghada","t":{"en":"to acknowledge","es":"reconocer"}},
+    {"w":"강조하다","r":"gangjohada","t":{"en":"to emphasize","es":"enfatizar"}}
+  ],
+  "fill": [
+    {"q":"저는 환경 보호가 중요하다고 ___.","a":"생각합니다","x":["생각하세요","생각해 보세요","생각합시다"],"t":{"en":"I think that protecting the environment is important.","es":"Creo que proteger el medio ambiente es importante."}},
+    {"q":"기술이 발달___ 생활이 편리해졌습니다.","a":"하면서","x":["하러","하려고","하는데도"],"t":{"en":"As technology developed, life became more convenient.","es":"A medida que se desarrolló la tecnología, la vida se volvió más cómoda."}},
+    {"q":"이 정책이 효과가 있는지 ___ 필요가 있습니다.","a":"분석해 볼","x":["분석해 본","분석해서","분석하는데"],"t":{"en":"We need to analyze whether this policy is effective.","es":"Es necesario analizar si esta política es eficaz."}},
+    {"q":"많은 사람이 반대함에도 불구하고 그 제도는 ___.","a":"유지되었습니다","x":["유지하자","유지하세요","유지할까요"],"t":{"en":"Despite opposition from many people, the system was maintained.","es":"A pesar de la oposición de muchos, el sistema se mantuvo."}},
+    {"q":"의견이 ___ 갈등이 생기기도 합니다.","a":"다르면","x":["다르게","다른","달라서도"],"t":{"en":"Conflicts sometimes arise when opinions differ.","es":"A veces surgen conflictos cuando las opiniones difieren."}},
+    {"q":"전문가들은 이 현상이 앞으로 더 ___ 것이라고 말합니다.","a":"심해질","x":["심해진","심해서","심해도"],"t":{"en":"Experts say this phenomenon will become more severe.","es":"Los expertos dicen que este fenómeno se agravará."}}
+  ],
+  "order": [
+    {"s":"저는 이 문제를 다른 관점에서 보고 싶습니다.","alt":[],"t":{"en":"I want to look at this problem from a different viewpoint.","es":"Quiero ver este problema desde otro punto de vista."}},
+    {"s":"정부는 새로운 정책을 발표했습니다.","alt":["새로운 정책을 정부는 발표했습니다."],"t":{"en":"The government announced a new policy.","es":"El gobierno anunció una nueva política."}},
+    {"s":"두 나라는 기술 분야에서 협력하기로 했습니다.","alt":[],"t":{"en":"The two countries agreed to cooperate in the field of technology.","es":"Los dos países acordaron cooperar en el ámbito de la tecnología."}},
+    {"s":"원인을 정확히 분석하는 것이 중요합니다.","alt":[],"t":{"en":"It is important to analyze the cause accurately.","es":"Es importante analizar la causa con precisión."}}
+  ],
+  "situation": [
+    {"p":"이 정책에 대해 어떻게 생각하세요?","a":"장점도 있지만 보완할 점도 많다고 생각해요.","x":["어제 친구를 만났어요.","저는 서울에 살아요.","커피를 마시고 싶어요."],"t":{"en":"What do you think about this policy?","es":"¿Qué piensa de esta política?"}},
+    {"p":"인구가 계속 줄고 있다는 뉴스를 보셨어요?","a":"네, 앞으로 산업에도 큰 영향을 줄 것 같아요.","x":["아니요, 저는 학생이에요.","네, 어제 시장에 갔어요.","저는 커피를 안 마셔요."],"t":{"en":"Did you see the news that the population keeps shrinking?","es":"¿Vio la noticia de que la población sigue disminuyendo?"}},
+    {"p":"그 주장의 근거가 충분하다고 보세요?","a":"글쎄요, 자료를 더 확인해 봐야 할 것 같아요.","x":["네, 저는 한국 사람이에요.","내일 비가 올 거예요.","버스가 곧 와요."],"t":{"en":"Do you think the grounds for that claim are sufficient?","es":"¿Cree que los fundamentos de esa afirmación son suficientes?"}}
+  ]
+}
