@@ -1177,6 +1177,456 @@
 "geupgeuphada",
 "to be preoccupied",
 "estar absorto"
+],
+[
+"기고만장",
+"gigomanjang",
+"being puffed up with pride",
+"la arrogancia desmedida"
+],
+[
+"기라성",
+"giraseong",
+"galaxy of stars (luminaries)",
+"la constelación de figuras"
+],
+[
+"기상천외",
+"gisangcheonoe",
+"being bizarre / extraordinary",
+"lo extravagante"
+],
+[
+"기사회생",
+"gisahoesaeng",
+"narrow escape from death",
+"el renacer milagroso"
+],
+[
+"기우",
+"giu",
+"groundless fear",
+"el temor infundado"
+],
+[
+"기정사실",
+"gijeongsasil",
+"established fact",
+"el hecho consumado"
+],
+[
+"기치",
+"gichi",
+"banner / cause",
+"el estandarte"
+],
+[
+"기피하다",
+"gipihada",
+"to evade",
+"eludir"
+],
+[
+"기하급수",
+"gihageupsu",
+"geometric progression",
+"la progresión geométrica"
+],
+[
+"기형",
+"gihyeong",
+"deformity",
+"la deformidad"
+],
+[
+"긴요하다",
+"ginyohada",
+"to be essential",
+"ser esencial"
+],
+[
+"길흉",
+"gilhyung",
+"good and bad fortune",
+"la fortuna y el infortunio"
+],
+[
+"깃",
+"git",
+"feather / collar",
+"la pluma / el cuello"
+],
+[
+"깐깐하다",
+"kkankkanhada",
+"to be strict",
+"ser estricto"
+],
+[
+"꺼림칙하다",
+"kkeorimchikada",
+"to feel uneasy",
+"sentirse incómodo"
+],
+[
+"꼴불견",
+"kkolbulgyeon",
+"eyesore",
+"lo ridículo"
+],
+[
+"꽁무니",
+"kkongmuni",
+"tail end",
+"la cola"
+],
+[
+"꾀",
+"kkoe",
+"trick / wit",
+"el ardid"
+],
+[
+"꿍꿍이",
+"kkungkkungi",
+"scheme",
+"la intriga"
+],
+[
+"끄트머리",
+"kkeuteumeori",
+"very end",
+"el extremo"
+],
+[
+"끼적이다",
+"kkijeogida",
+"to scribble",
+"garabatear"
+],
+[
+"낙엽귀근",
+"nagyeopgwigeun",
+"returning to one's roots",
+"el regreso a las raíces"
+],
+[
+"난공불락",
+"nangongbullak",
+"impregnability",
+"lo inexpugnable"
+],
+[
+"난형난제",
+"nanhyeongnanje",
+"hard to tell which is better",
+"la paridad"
+],
+[
+"남가일몽",
+"namgailmong",
+"fleeting dream",
+"el sueño efímero"
+],
+[
+"내우외환",
+"naeuoehwan",
+"troubles at home and abroad",
+"los males internos y externos"
+],
+[
+"노심초사",
+"nosimchosa",
+"anxious worry",
+"la gran preocupación"
+],
+[
+"누란지위",
+"nuranjiwi",
+"precarious situation",
+"la situación precaria"
+],
+[
+"다다익선",
+"dadaikseon",
+"the more the better",
+"cuanto más, mejor"
+],
+[
+"단도직입",
+"dandojigip",
+"getting straight to the point",
+"ir al grano"
+],
+[
+"대기만성",
+"daegimanseong",
+"late bloomer",
+"el éxito tardío"
+],
+[
+"대동소이",
+"daedongsoi",
+"almost the same",
+"casi igual"
+],
+[
+"동병상련",
+"dongbyeongsangnyeon",
+"fellow sufferers' sympathy",
+"la compasión mutua"
+],
+[
+"동상이몽",
+"dongsangimong",
+"same bed, different dreams",
+"objetivos distintos"
+],
+[
+"두문불출",
+"dumunbulchul",
+"staying at home",
+"el encierro voluntario"
+],
+[
+"등용문",
+"deungyongmun",
+"gateway to success",
+"la puerta al éxito"
+],
+[
+"노골적",
+"nogoljeok",
+"blatant",
+"descarado"
+],
+[
+"녹초",
+"nokcho",
+"exhaustion",
+"el agotamiento"
+],
+[
+"농락",
+"nongnak",
+"toying with",
+"la burla"
+],
+[
+"눌변",
+"nulbyeon",
+"inarticulateness",
+"la torpeza al hablar"
+],
+[
+"늑장",
+"neukjang",
+"dawdling",
+"la tardanza"
+],
+[
+"다반사",
+"dabansa",
+"common occurrence",
+"lo habitual"
+],
+[
+"단골손님",
+"dangolsonnim",
+"regular customer",
+"el cliente habitual"
+],
+[
+"덧없다",
+"deoseopda",
+"to be fleeting",
+"ser efímero"
+],
+[
+"도외시",
+"dooesi",
+"disregard",
+"la indiferencia"
+],
+[
+"돈독하다",
+"dondokada",
+"to be close-knit",
+"ser estrecho"
+],
+[
+"두루뭉술하다",
+"durumungsulhada",
+"to be vague",
+"ser vago"
+],
+[
+"뒤안길",
+"dwiangil",
+"backstreet / obscurity",
+"el olvido"
+],
+[
+"들추다",
+"deulchuda",
+"to rummage / dig up",
+"hurgar"
+],
+[
+"따분하다",
+"ttabunhada",
+"to be boring",
+"ser aburrido"
+],
+[
+"뚱딴지같다",
+"ttungttanjigatda",
+"to be absurd",
+"ser absurdo"
+],
+[
+"마이동풍",
+"maidongpung",
+"turning a deaf ear",
+"hacer oídos sordos"
+],
+[
+"막상막하",
+"maksangmaka",
+"neck and neck",
+"la igualdad"
+],
+[
+"망연자실",
+"mangyeonjasil",
+"being stunned",
+"la estupefacción"
+],
+[
+"명불허전",
+"myeongbulheojeon",
+"well-deserved reputation",
+"la fama merecida"
+],
+[
+"명실상부",
+"myeongsilsangbu",
+"living up to one's name",
+"digno de su nombre"
+],
+[
+"목불인견",
+"mokburingyeon",
+"unbearable sight",
+"un espectáculo insoportable"
+],
+[
+"무용지물",
+"muyongjimul",
+"useless thing",
+"la cosa inútil"
+],
+[
+"문전성시",
+"munjeonseongsi",
+"crowded house",
+"la gran afluencia"
+],
+[
+"미사여구",
+"misayeogu",
+"flowery words",
+"las palabras floridas"
+],
+[
+"박장대소",
+"bakjangdaeso",
+"bursting into laughter",
+"la carcajada"
+],
+[
+"반신반의",
+"bansinbanui",
+"half in doubt",
+"la duda"
+],
+[
+"백골난망",
+"baekgollanmang",
+"eternal gratitude",
+"la gratitud eterna"
+],
+[
+"백중지세",
+"baekjungjise",
+"evenly matched",
+"la paridad"
+],
+[
+"부화뇌동",
+"buhwanoedong",
+"blindly following others",
+"seguir ciegamente"
+],
+[
+"비일비재",
+"biilbijae",
+"being common",
+"lo frecuente"
+],
+[
+"마지못하다",
+"majimotada",
+"to be reluctant",
+"hacer a regañadientes"
+],
+[
+"문외한",
+"munoehan",
+"layman",
+"el profano"
+],
+[
+"미련하다",
+"miryeonhada",
+"to be foolish",
+"ser necio"
+],
+[
+"밑천",
+"mitcheon",
+"capital / means",
+"el capital"
+],
+[
+"방불하다",
+"bangbulhada",
+"to be reminiscent",
+"asemejarse"
+],
+[
+"번번이",
+"beonbeoni",
+"every time",
+"cada vez"
+],
+[
+"변변하다",
+"byeonbyeonhada",
+"to be decent",
+"ser decente"
+],
+[
+"비아냥",
+"bianyang",
+"sarcasm",
+"el sarcasmo"
+],
+[
+"뿌듯하다",
+"ppudeutada",
+"to feel proud",
+"sentirse orgulloso"
 ]
 ]
 },
