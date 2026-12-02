@@ -3,10 +3,22 @@
 "words": {
 "국립국어원 초급": [
 [
+"가늘다",
+"ganeulda",
+"to be thin",
+"ser delgado"
+],
+[
 "가득",
 "gadeuk",
 "fully",
 "lleno"
+],
+[
+"가리키다",
+"garikida",
+"to point at",
+"señalar"
 ],
 [
 "가슴",
@@ -15,16 +27,34 @@
 "el pecho"
 ],
 [
+"가요",
+"gayo",
+"popular song",
+"la canción popular"
+],
+[
 "가운데",
 "gaunde",
 "middle",
 "el medio"
 ],
 [
+"가위",
+"gawi",
+"scissors",
+"las tijeras"
+],
+[
 "가장",
 "gajang",
 "most",
 "el más"
+],
+[
+"가져가다",
+"gajyeogada",
+"to take away",
+"llevarse"
 ],
 [
 "각각",
@@ -39,10 +69,22 @@
 "el tentempié"
 ],
 [
+"갈비",
+"galbi",
+"ribs",
+"las costillas"
+],
+[
 "갈비탕",
 "galbitang",
 "short rib soup",
 "la sopa de costillas"
+],
+[
+"갈아입다",
+"galaipda",
+"to change clothes",
+"cambiarse de ropa"
 ],
 [
 "감",
@@ -51,16 +93,22 @@
 "el caqui"
 ],
 [
+"감기약",
+"gamgiyak",
+"cold medicine",
+"la medicina para el resfriado"
+],
+[
 "감다",
 "gamda",
 "to close (eyes) / wash (hair)",
 "cerrar (los ojos) / lavar (el pelo)"
 ],
 [
-"값",
-"gaps",
-"price",
-"el precio"
+"감사",
+"gamsa",
+"thanks",
+"el agradecimiento"
 ],
 [
 "강하다",
@@ -69,16 +117,22 @@
 "ser fuerte"
 ],
 [
+"갖다",
+"gatda",
+"to have",
+"tener"
+],
+[
 "갚다",
 "gapda",
 "to pay back",
 "devolver"
 ],
 [
-"거리",
-"geori",
-"street",
-"la calle"
+"거절",
+"geojeol",
+"refusal",
+"el rechazo"
 ],
 [
 "건너가다",
@@ -87,16 +141,34 @@
 "cruzar"
 ],
 [
+"건너편",
+"geonneopyeon",
+"opposite side",
+"el lado opuesto"
+],
+[
 "걸다",
 "geolda",
 "to hang / call",
 "colgar / llamar"
 ],
 [
+"걸어가다",
+"geoleogada",
+"to walk (there)",
+"ir andando"
+],
+[
 "걸어오다",
 "geoleooda",
 "to walk (here)",
 "venir andando"
+],
+[
+"걸음",
+"geoleum",
+"step",
+"el paso"
 ],
 [
 "검정",
@@ -111,6 +183,12 @@
 "el exterior"
 ],
 [
+"결심",
+"gyeolsim",
+"determination",
+"la determinación"
+],
+[
 "결정",
 "gyeoljeong",
 "decision",
@@ -123,10 +201,22 @@
 "la boda"
 ],
 [
+"경치",
+"gyeongchi",
+"scenery",
+"el paisaje"
+],
+[
 "계시다",
 "gyesida",
 "to be (honorific)",
 "estar (honorífico)"
+],
+[
+"고개",
+"gogae",
+"neck / head (nod)",
+"el cuello / la cabeza"
 ],
 [
 "고등학교",
@@ -135,10 +225,16 @@
 "el instituto"
 ],
 [
-"고모",
-"gomo",
-"paternal aunt",
-"la tía paterna"
+"고등학생",
+"godeunghaksaeng",
+"high school student",
+"el estudiante de instituto"
+],
+[
+"고속버스",
+"gosokbeoseu",
+"express bus",
+"el autobús exprés"
 ],
 [
 "고치다",
@@ -147,16 +243,16 @@
 "arreglar"
 ],
 [
-"고향",
-"gohyang",
-"hometown",
-"el pueblo natal"
+"고프다",
+"gopeuda",
+"to be hungry",
+"tener hambre"
 ],
 [
-"공부",
-"gongbu",
-"study",
-"el estudio"
+"공장",
+"gongjang",
+"factory",
+"la fábrica"
 ],
 [
 "공짜",
@@ -165,10 +261,22 @@
 "lo gratis"
 ],
 [
+"공휴일",
+"gonghyuil",
+"public holiday",
+"el día festivo"
+],
+[
 "과거",
 "gwageo",
 "past",
 "el pasado"
+],
+[
+"관광지",
+"gwangwangji",
+"tourist spot",
+"el lugar turístico"
 ],
 [
 "관심",
@@ -177,10 +285,10 @@
 "el interés"
 ],
 [
-"괜찮다",
-"gwaenchanhda",
-"to be okay",
-"estar bien"
+"교사",
+"gyosa",
+"teacher",
+"el docente"
 ],
 [
 "교통비",
@@ -189,10 +297,10 @@
 "el gasto de transporte"
 ],
 [
-"구십",
-"gusip",
-"ninety",
-"noventa"
+"구경",
+"gugyeong",
+"sightseeing",
+"la visita"
 ],
 [
 "국내",
@@ -201,10 +309,22 @@
 "el interior del país"
 ],
 [
+"국적",
+"gukjeok",
+"nationality",
+"la nacionalidad"
+],
+[
 "굵다",
 "gulgda",
 "to be thick",
 "ser grueso"
+],
+[
+"귀걸이",
+"gwigeoli",
+"earrings",
+"los pendientes"
 ],
 [
 "귀여워하다",
@@ -213,16 +333,16 @@
 "encariñarse"
 ],
 [
-"그곳",
-"geugot",
-"that place",
-"ese lugar"
+"귀찮다",
+"gwichanhda",
+"to be bothersome",
+"ser molesto"
 ],
 [
-"그냥",
-"geunyang",
-"just",
-"simplemente"
+"그대로",
+"geudaero",
+"as it is",
+"tal cual"
 ],
 [
 "그동안",
@@ -231,22 +351,10 @@
 "mientras tanto"
 ],
 [
-"그래",
-"geurae",
-"yes / so",
-"sí / así"
-],
-[
-"그럼",
-"geureom",
-"then / of course",
-"entonces / claro"
-],
-[
-"그렇지만",
-"geureotjiman",
-"but",
-"pero"
+"그립다",
+"geuripda",
+"to miss",
+"echar de menos"
 ],
 [
 "그만",
@@ -255,22 +363,22 @@
 "basta"
 ],
 [
-"그분",
-"geubun",
-"that person (honorific)",
-"esa persona (honorífico)"
+"그만두다",
+"geumanduda",
+"to quit",
+"dejar"
 ],
 [
-"그쪽",
-"geujjok",
-"that way",
-"por ahí"
+"그저께",
+"geujeokke",
+"the day before yesterday",
+"anteayer"
 ],
 [
-"극장",
-"geukjang",
-"theater",
-"el cine"
+"그치다",
+"geuchida",
+"to stop",
+"cesar"
 ],
 [
 "글쎄",
@@ -279,10 +387,10 @@
 "pues..."
 ],
 [
-"글씨",
-"geulssi",
-"handwriting",
-"la letra"
+"글쎄요",
+"geulsseyo",
+"well... (polite)",
+"pues..."
 ],
 [
 "금방",
@@ -291,10 +399,22 @@
 "enseguida"
 ],
 [
+"금지",
+"geumji",
+"prohibition",
+"la prohibición"
+],
+[
 "기간",
 "gigan",
 "period",
 "el periodo"
+],
+[
+"기르다",
+"gireuda",
+"to raise",
+"criar"
 ],
 [
 "기뻐하다",
@@ -303,10 +423,22 @@
 "alegrarse"
 ],
 [
+"기쁨",
+"gippeum",
+"joy",
+"la alegría"
+],
+[
 "기억",
 "gieok",
 "memory",
 "el recuerdo"
+],
+[
+"기억나다",
+"gieoknada",
+"to remember",
+"acordarse"
 ],
 [
 "기자",
@@ -315,10 +447,22 @@
 "el periodista"
 ],
 [
+"기차역",
+"gichayeok",
+"train station",
+"la estación de tren"
+],
+[
 "기차표",
 "gichapyo",
 "train ticket",
 "el billete de tren"
+],
+[
+"긴장",
+"ginjang",
+"tension",
+"la tensión"
 ],
 [
 "길이",
@@ -327,10 +471,22 @@
 "la longitud"
 ],
 [
+"김치찌개",
+"gimchijjigae",
+"kimchi stew",
+"el guiso de kimchi"
+],
+[
 "깊다",
 "gipda",
 "to be deep",
 "ser profundo"
+],
+[
+"까만색",
+"kkamansaek",
+"black color",
+"el color negro"
 ],
 [
 "까맣다",
@@ -339,10 +495,22 @@
 "ser negro"
 ],
 [
+"깎다",
+"kkakkda",
+"to peel / cut / discount",
+"pelar / cortar / rebajar"
+],
+[
 "깜짝",
 "kkamjjak",
 "with a start",
 "de golpe"
+],
+[
+"깨끗이",
+"kkaekkeuti",
+"cleanly",
+"limpiamente"
 ],
 [
 "껌",
@@ -351,16 +519,34 @@
 "el chicle"
 ],
 [
+"꽃다발",
+"kkotdabal",
+"bouquet",
+"el ramo de flores"
+],
+[
 "꽃병",
 "kkotbyeong",
 "vase",
 "el florero"
 ],
 [
+"꽃집",
+"kkotjip",
+"flower shop",
+"la floristería"
+],
+[
 "꾸다",
 "kkuda",
 "to dream",
 "soñar"
+],
+[
+"끊다",
+"kkeunhda",
+"to cut / quit",
+"cortar / dejar"
 ],
 [
 "끓다",
@@ -375,10 +561,22 @@
 "dividir / compartir"
 ],
 [
+"나다",
+"nada",
+"to occur / come out",
+"ocurrir / salir"
+],
+[
 "나머지",
 "nameoji",
 "the rest",
 "el resto"
+],
+[
+"나중",
+"najung",
+"later",
+"después"
 ],
 [
 "나타나다",
@@ -387,10 +585,22 @@
 "aparecer"
 ],
 [
+"나흘",
+"naheul",
+"four days",
+"cuatro días"
+],
+[
 "날씬하다",
 "nalssinhada",
 "to be slim",
 "ser delgado"
+],
+[
+"날짜",
+"naljja",
+"date",
+"la fecha"
 ],
 [
 "남",
@@ -399,10 +609,22 @@
 "los demás"
 ],
 [
+"남기다",
+"namgida",
+"to leave behind",
+"dejar"
+],
+[
 "남녀",
 "namnyeo",
 "men and women",
 "hombres y mujeres"
+],
+[
+"남다",
+"namda",
+"to remain",
+"quedar"
 ],
 [
 "남대문",
@@ -411,22 +633,40 @@
 "Namdaemun"
 ],
 [
+"남동생",
+"namdongsaeng",
+"younger brother",
+"el hermano menor"
+],
+[
 "남산",
 "namsan",
 "Namsan",
 "Namsan"
 ],
 [
-"남쪽",
-"namjjok",
-"south",
-"el sur"
+"남성",
+"namseong",
+"male",
+"el varón"
 ],
 [
-"낮",
-"nat",
-"daytime",
-"el día"
+"남학생",
+"namhaksaeng",
+"male student",
+"el estudiante varón"
+],
+[
+"낮잠",
+"natjam",
+"nap",
+"la siesta"
+],
+[
+"내과",
+"naegwa",
+"internal medicine",
+"la medicina interna"
 ],
 [
 "내다",
@@ -435,16 +675,34 @@
 "pagar / sacar"
 ],
 [
+"내려오다",
+"naeryeooda",
+"to come down",
+"bajar"
+],
+[
 "냄비",
 "naembi",
 "pot",
 "la olla"
 ],
 [
+"냄새",
+"naemsae",
+"smell",
+"el olor"
+],
+[
 "너희",
 "neohui",
 "you (plural)",
 "vosotros"
+],
+[
+"넘다",
+"neomda",
+"to exceed / cross",
+"superar / cruzar"
 ],
 [
 "넥타이",
@@ -459,10 +717,22 @@
 "ser amarillo"
 ],
 [
+"노트",
+"noteu",
+"notebook",
+"el cuaderno"
+],
+[
 "녹색",
 "noksaek",
 "green",
 "el verde"
+],
+[
+"녹차",
+"nokcha",
+"green tea",
+"el té verde"
 ],
 [
 "놀이",
@@ -471,10 +741,22 @@
 "el juego"
 ],
 [
+"농구",
+"nonggu",
+"basketball",
+"el baloncesto"
+],
+[
 "농담",
 "nongdam",
 "joke",
 "la broma"
+],
+[
+"높이",
+"nopi",
+"height",
+"la altura"
 ],
 [
 "눈물",
@@ -483,16 +765,34 @@
 "las lágrimas"
 ],
 [
+"느낌",
+"neukkim",
+"feeling",
+"la sensación"
+],
+[
 "늘",
 "neul",
 "always",
 "siempre"
 ],
 [
+"늙다",
+"neulgda",
+"to grow old",
+"envejecer"
+],
+[
 "다녀오다",
 "danyeooda",
 "to go and come back",
 "ir y volver"
+],
+[
+"다니다",
+"danida",
+"to attend / go regularly",
+"asistir / ir con regularidad"
 ],
 [
 "다른",
@@ -507,10 +807,22 @@
 "la variedad"
 ],
 [
+"다음날",
+"daeumnal",
+"next day",
+"el día siguiente"
+],
+[
 "다하다",
 "dahada",
 "to exhaust / do fully",
 "agotar / hacer del todo"
+],
+[
+"단순",
+"dansun",
+"simplicity",
+"la simplicidad"
 ],
 [
 "단추",
@@ -519,16 +831,34 @@
 "el botón"
 ],
 [
+"단풍",
+"danpung",
+"autumn leaves",
+"las hojas de otoño"
+],
+[
 "달력",
 "dalryeok",
 "calendar",
 "el calendario"
 ],
 [
+"달리기",
+"dalrigi",
+"running",
+"la carrera"
+],
+[
 "닮다",
 "dalmda",
 "to resemble",
 "parecerse"
+],
+[
+"담배",
+"dambae",
+"cigarette",
+"el cigarrillo"
 ],
 [
 "답장",
@@ -549,10 +879,22 @@
 "la universidad"
 ],
 [
+"대화",
+"daehwa",
+"conversation",
+"la conversación"
+],
+[
 "대회",
 "daehoe",
 "competition",
 "el concurso"
+],
+[
+"댁",
+"daek",
+"home (honorific)",
+"el hogar (honorífico)"
 ],
 [
 "더욱",
@@ -561,10 +903,22 @@
 "aún más"
 ],
 [
+"덕분",
+"deokbun",
+"thanks to",
+"gracias a"
+],
+[
 "데려가다",
 "deryeogada",
 "to take (a person)",
 "llevar (a alguien)"
+],
+[
+"데려오다",
+"deryeooda",
+"to bring (a person)",
+"traer (a alguien)"
 ],
 [
 "데이트",
@@ -573,10 +927,22 @@
 "la cita"
 ],
 [
+"도움",
+"doum",
+"help",
+"la ayuda"
+],
+[
 "독서",
 "dokseo",
 "reading",
 "la lectura"
+],
+[
+"돈가스",
+"dongaseu",
+"pork cutlet",
+"el chuletón empanado"
 ],
 [
 "돌다",
@@ -585,10 +951,22 @@
 "girar"
 ],
 [
+"돌리다",
+"dolrida",
+"to turn (something)",
+"girar (algo)"
+],
+[
 "돕다",
 "dopda",
 "to help",
 "ayudar"
+],
+[
+"동네",
+"dongne",
+"neighborhood",
+"el barrio"
 ],
 [
 "동대문",
@@ -597,10 +975,22 @@
 "Dongdaemun"
 ],
 [
+"동물원",
+"dongmulwon",
+"zoo",
+"el zoo"
+],
+[
 "동시",
 "dongsi",
 "simultaneity",
 "la simultaneidad"
+],
+[
+"동안",
+"dongan",
+"during",
+"durante"
 ],
 [
 "동전",
@@ -609,10 +999,28 @@
 "la moneda"
 ],
 [
+"동쪽",
+"dongjjok",
+"east",
+"el este"
+],
+[
 "되다",
 "doeda",
 "to become",
 "volverse"
+],
+[
+"된장",
+"doenjang",
+"soybean paste",
+"la pasta de soja"
+],
+[
+"두껍다",
+"dukkeopda",
+"to be thick",
+"ser grueso"
 ],
 [
 "두다",
@@ -621,10 +1029,10 @@
 "poner / dejar"
 ],
 [
-"둘째",
-"duljjae",
-"second",
-"el segundo"
+"뒤쪽",
+"dwijjok",
+"back side",
+"la parte trasera"
 ],
 [
 "드라마",
@@ -633,10 +1041,22 @@
 "el drama"
 ],
 [
+"드리다",
+"deurida",
+"to give (honorific)",
+"dar (honorífico)"
+],
+[
 "들르다",
 "deulreuda",
 "to drop by",
 "pasar por"
+],
+[
+"등",
+"deung",
+"back",
+"la espalda"
 ],
 [
 "디자인",
@@ -645,10 +1065,22 @@
 "el diseño"
 ],
 [
+"따로",
+"ttaro",
+"separately",
+"por separado"
+],
+[
 "땀",
 "ttam",
 "sweat",
 "el sudor"
+],
+[
+"때",
+"ttae",
+"time / when",
+"el tiempo / cuando"
 ],
 [
 "떠나다",
@@ -657,10 +1089,22 @@
 "irse"
 ],
 [
+"떠들다",
+"tteodeulda",
+"to make noise",
+"hacer ruido"
+],
+[
 "떡국",
 "tteokguk",
 "rice cake soup",
 "la sopa de pasteles de arroz"
+],
+[
+"떡볶이",
+"tteokbokki",
+"spicy rice cakes",
+"el tteokbokki"
 ],
 [
 "또는",
@@ -669,10 +1113,22 @@
 "o"
 ],
 [
+"똑같다",
+"ttokgatda",
+"to be the same",
+"ser igual"
+],
+[
 "똑같이",
 "ttokgati",
 "equally",
 "por igual"
+],
+[
+"똑바로",
+"ttokbaro",
+"straight",
+"derecho"
 ],
 [
 "뚱뚱하다",
@@ -681,16 +1137,22 @@
 "ser gordo"
 ],
 [
-"뜻",
-"tteut",
-"meaning",
-"el significado"
+"뛰어가다",
+"ttwieogada",
+"to run (there)",
+"ir corriendo"
 ],
 [
-"러시아",
-"reosia",
-"Russia",
-"Rusia"
+"라디오",
+"radio",
+"radio",
+"la radio"
+],
+[
+"레스토랑",
+"reseutorang",
+"restaurant",
+"el restaurante"
 ],
 [
 "마르다",
@@ -699,16 +1161,28 @@
 "estar delgado / secarse"
 ],
 [
+"마을",
+"maeul",
+"village",
+"el pueblo"
+],
+[
 "마중",
 "majung",
 "going to meet",
 "la recogida"
 ],
 [
-"마흔",
-"maheun",
-"forty",
-"cuarenta"
+"마치다",
+"machida",
+"to finish",
+"terminar"
+],
+[
+"막걸리",
+"makgeolri",
+"makgeolli",
+"el makgeolli"
 ],
 [
 "막히다",
@@ -717,8 +1191,20 @@
 "atascarse"
 ],
 [
+"만두",
+"mandu",
+"dumpling",
+"la empanadilla"
+],
+[
 "만약",
 "manyak",
+"if",
+"si"
+],
+[
+"만일",
+"manil",
 "if",
 "si"
 ],
@@ -729,16 +1215,16 @@
 "tocar"
 ],
 [
-"많이",
-"manhi",
-"a lot",
-"mucho"
+"만화",
+"manhwa",
+"comic",
+"el cómic"
 ],
 [
-"말레이시아",
-"malreisia",
-"Malaysia",
-"Malasia"
+"말씀",
+"malsseum",
+"words (honorific)",
+"las palabras (honorífico)"
 ],
 [
 "매년",
@@ -747,10 +1233,22 @@
 "cada año"
 ],
 [
+"매다",
+"maeda",
+"to tie",
+"atar"
+],
+[
 "매달",
 "maedal",
 "every month",
 "cada mes"
+],
+[
+"매우",
+"maeu",
+"very",
+"muy"
 ],
 [
 "매표소",
@@ -759,10 +1257,22 @@
 "la taquilla"
 ],
 [
+"머리카락",
+"meorikarak",
+"hair",
+"el cabello"
+],
+[
 "멀리",
 "meolri",
 "far away",
 "lejos"
+],
+[
+"멋",
+"meot",
+"style",
+"el estilo"
 ],
 [
 "메다",
@@ -771,10 +1281,22 @@
 "llevar al hombro"
 ],
 [
+"메모",
+"memo",
+"memo",
+"la nota"
+],
+[
 "메시지",
 "mesiji",
 "message",
 "el mensaje"
+],
+[
+"메일",
+"meil",
+"email",
+"el correo"
 ],
 [
 "며칠",
@@ -783,10 +1305,22 @@
 "unos días"
 ],
 [
+"모기",
+"mogi",
+"mosquito",
+"el mosquito"
+],
+[
 "모레",
 "more",
 "day after tomorrow",
 "pasado mañana"
+],
+[
+"모습",
+"moseup",
+"appearance",
+"el aspecto"
 ],
 [
 "모시다",
@@ -795,10 +1329,22 @@
 "acompañar / servir"
 ],
 [
+"모양",
+"moyang",
+"shape",
+"la forma"
+],
+[
 "모이다",
 "moida",
 "to gather",
 "reunirse"
+],
+[
+"모자라다",
+"mojarada",
+"to be insufficient",
+"faltar"
 ],
 [
 "목걸이",
@@ -807,16 +1353,34 @@
 "el collar"
 ],
 [
+"목소리",
+"moksori",
+"voice",
+"la voz"
+],
+[
 "목욕",
 "mokyok",
 "bath",
 "el baño"
 ],
 [
+"목욕탕",
+"mokyoktang",
+"public bath",
+"el baño público"
+],
+[
 "목적",
 "mokjeok",
 "purpose",
 "el propósito"
+],
+[
+"못생기다",
+"motsaenggida",
+"to be ugly",
+"ser feo"
 ],
 [
 "못하다",
@@ -831,16 +1395,34 @@
 "el rábano"
 ],
 [
+"무게",
+"muge",
+"weight",
+"el peso"
+],
+[
 "무궁화",
 "mugunghwa",
 "rose of Sharon",
 "la rosa de Sarón"
 ],
 [
+"무릎",
+"mureup",
+"knee",
+"la rodilla"
+],
+[
 "무척",
 "mucheok",
 "very",
 "muchísimo"
+],
+[
+"물론",
+"mulron",
+"of course",
+"por supuesto"
 ],
 [
 "물어보다",
@@ -853,6 +1435,12 @@
 "mikkeureojida",
 "to slip",
 "resbalar"
+],
+[
+"미래",
+"mirae",
+"future",
+"el futuro"
 ],
 [
 "미리",
@@ -873,10 +1461,16 @@
 "la harina"
 ],
 [
-"밑",
-"mit",
-"bottom",
-"la parte de abajo"
+"밀다",
+"milda",
+"to push",
+"empujar"
+],
+[
+"바깥",
+"bakkat",
+"outside",
+"el exterior"
 ],
 [
 "바깥쪽",
@@ -885,10 +1479,22 @@
 "el lado exterior"
 ],
 [
+"바뀌다",
+"bakkwida",
+"to be changed",
+"cambiar"
+],
+[
 "바닥",
 "badak",
 "floor",
 "el suelo"
+],
+[
+"바닷가",
+"badatga",
+"seaside",
+"la costa"
 ],
 [
 "바라보다",
@@ -897,10 +1503,22 @@
 "contemplar"
 ],
 [
+"바로",
+"baro",
+"right away",
+"enseguida"
+],
+[
 "바르다",
 "bareuda",
 "to apply / be correct",
 "aplicar / ser correcto"
+],
+[
+"바이올린",
+"baiolrin",
+"violin",
+"el violín"
 ],
 [
 "박수",
@@ -915,10 +1533,22 @@
 "alegrarse de ver"
 ],
 [
+"반바지",
+"banbaji",
+"shorts",
+"los pantalones cortos"
+],
+[
 "받아쓰다",
 "batasseuda",
 "to write from dictation",
 "escribir al dictado"
+],
+[
+"발가락",
+"balgarak",
+"toe",
+"el dedo del pie"
 ],
 [
 "발바닥",
@@ -927,10 +1557,22 @@
 "la planta del pie"
 ],
 [
+"밝다",
+"balgda",
+"to be bright",
+"ser brillante"
+],
+[
 "방문",
 "bangmun",
 "visit",
 "la visita"
+],
+[
+"방송국",
+"bangsongguk",
+"broadcasting station",
+"la emisora"
 ],
 [
 "방향",
@@ -939,10 +1581,16 @@
 "la dirección"
 ],
 [
-"백만",
-"baekman",
-"one million",
-"un millón"
+"배드민턴",
+"baedeuminteon",
+"badminton",
+"el bádminton"
+],
+[
+"뱀",
+"baem",
+"snake",
+"la serpiente"
 ],
 [
 "버릇",
@@ -957,10 +1605,16 @@
 "el conjunto / el castigo"
 ],
 [
-"베트남",
-"beteunam",
-"Vietnam",
-"Vietnam"
+"벌다",
+"beolda",
+"to earn",
+"ganar"
+],
+[
+"벽",
+"byeok",
+"wall",
+"la pared"
 ],
 [
 "변호사",
@@ -969,10 +1623,22 @@
 "el abogado"
 ],
 [
+"병문안",
+"byeongmunan",
+"hospital visit",
+"la visita al enfermo"
+],
+[
 "보이다",
 "boida",
 "to be seen / show",
 "verse / mostrar"
+],
+[
+"볶음밥",
+"bokkeumbap",
+"fried rice",
+"el arroz frito"
 ],
 [
 "볼펜",
@@ -981,10 +1647,22 @@
 "el bolígrafo"
 ],
 [
+"뵙다",
+"boepda",
+"to meet (honorific)",
+"ver (honorífico)"
+],
+[
 "부드럽다",
 "budeureopda",
 "to be soft",
 "ser suave"
+],
+[
+"부럽다",
+"bureopda",
+"to be envious",
+"envidiar"
 ],
 [
 "부부",
@@ -993,10 +1671,16 @@
 "el matrimonio"
 ],
 [
-"부산",
-"busan",
-"Busan",
-"Busan"
+"부분",
+"bubun",
+"part",
+"la parte"
+],
+[
+"부인",
+"buin",
+"wife / Mrs.",
+"la esposa / la señora"
 ],
 [
 "부장",
@@ -1005,10 +1689,16 @@
 "el jefe de departamento"
 ],
 [
-"북쪽",
-"bukjjok",
-"north",
-"el norte"
+"부족",
+"bujok",
+"shortage",
+"la escasez"
+],
+[
+"분식",
+"bunsik",
+"snack food",
+"la comida rápida coreana"
 ],
 [
 "분위기",
@@ -1017,10 +1707,22 @@
 "el ambiente"
 ],
 [
+"불다",
+"bulda",
+"to blow",
+"soplar"
+],
+[
 "불쌍하다",
 "bulssanghada",
 "to be pitiful",
 "dar pena"
+],
+[
+"불안",
+"bulan",
+"anxiety",
+"la ansiedad"
 ],
 [
 "불편",
@@ -1029,10 +1731,22 @@
 "la incomodidad"
 ],
 [
+"붉다",
+"bulgda",
+"to be red",
+"ser rojo"
+],
+[
 "붙다",
 "butda",
 "to stick / pass (exam)",
 "pegarse / aprobar"
+],
+[
+"블라우스",
+"beulrauseu",
+"blouse",
+"la blusa"
 ],
 [
 "비교",
@@ -1041,10 +1755,22 @@
 "la comparación"
 ],
 [
+"비다",
+"bida",
+"to be empty",
+"estar vacío"
+],
+[
 "비디오",
 "bidio",
 "video",
 "el vídeo"
+],
+[
+"빌딩",
+"bilding",
+"building",
+"el edificio"
 ],
 [
 "빨갛다",
@@ -1053,10 +1779,22 @@
 "ser rojo"
 ],
 [
+"빵집",
+"ppangjip",
+"bakery",
+"la panadería"
+],
+[
 "빼다",
 "ppaeda",
 "to remove / subtract",
 "quitar / restar"
+],
+[
+"뽑다",
+"ppopda",
+"to pull out / select",
+"sacar / elegir"
 ],
 [
 "사계절",
@@ -1065,10 +1803,16 @@
 "las cuatro estaciones"
 ],
 [
-"사십",
-"sasip",
-"forty",
-"cuarenta"
+"사무실",
+"samusil",
+"office",
+"la oficina"
+],
+[
+"사업",
+"saeop",
+"business",
+"el negocio"
 ],
 [
 "사용",
@@ -1077,10 +1821,10 @@
 "el uso"
 ],
 [
-"사이다",
-"saida",
-"lemon-lime soda",
-"la gaseosa"
+"사흘",
+"saheul",
+"three days",
+"tres días"
 ],
 [
 "삼거리",
@@ -1089,16 +1833,10 @@
 "el cruce en T"
 ],
 [
-"삼십",
-"samsip",
-"thirty",
-"treinta"
-],
-[
-"삼촌",
-"samchon",
-"uncle",
-"el tío"
+"삼계탕",
+"samgyetang",
+"ginseng chicken soup",
+"el samgyetang"
 ],
 [
 "상추",
@@ -1107,10 +1845,22 @@
 "la lechuga"
 ],
 [
+"새로",
+"saero",
+"newly",
+"de nuevo"
+],
+[
 "새롭다",
 "saeropda",
 "to be new",
 "ser nuevo"
+],
+[
+"새벽",
+"saebyeok",
+"dawn",
+"el amanecer"
 ],
 [
 "새해",
@@ -1119,10 +1869,10 @@
 "el año nuevo"
 ],
 [
-"생각",
-"saenggak",
-"thought",
-"el pensamiento"
+"생각나다",
+"saenggaknada",
+"to come to mind",
+"venir a la mente"
 ],
 [
 "생기다",
@@ -1131,10 +1881,16 @@
 "surgir / ocurrir"
 ],
 [
-"서너",
-"seoneo",
-"three or four",
-"tres o cuatro"
+"생신",
+"saengsin",
+"birthday (honorific)",
+"el cumpleaños (honorífico)"
+],
+[
+"서랍",
+"seorap",
+"drawer",
+"el cajón"
 ],
 [
 "서로",
@@ -1143,16 +1899,28 @@
 "mutuamente"
 ],
 [
-"서쪽",
-"seojjok",
-"west",
-"el oeste"
+"서양",
+"seoyang",
+"the West",
+"Occidente"
+],
+[
+"선선하다",
+"seonseonhada",
+"to be cool",
+"ser fresco"
 ],
 [
 "선수",
 "seonsu",
 "athlete",
 "el deportista"
+],
+[
+"선택",
+"seontaek",
+"choice",
+"la elección"
 ],
 [
 "선풍기",
@@ -1173,6 +1941,12 @@
 "sentirse apenado"
 ],
 [
+"성",
+"seong",
+"family name",
+"el apellido"
+],
+[
 "성함",
 "seongham",
 "name (honorific)",
@@ -1185,10 +1959,22 @@
 "la reverencia de Año Nuevo"
 ],
 [
+"세상",
+"sesang",
+"world",
+"el mundo"
+],
+[
 "세우다",
 "seuda",
 "to stand up / build",
 "levantar / construir"
+],
+[
+"세탁",
+"setak",
+"laundry",
+"el lavado"
 ],
 [
 "세탁소",
@@ -1197,16 +1983,10 @@
 "la lavandería"
 ],
 [
-"센티미터",
-"sentimiteo",
-"centimeter",
-"el centímetro"
-],
-[
-"소리",
-"sori",
-"sound",
-"el sonido"
+"센터",
+"senteo",
+"center",
+"el centro"
 ],
 [
 "소중하다",
@@ -1215,10 +1995,22 @@
 "ser precioso"
 ],
 [
+"소파",
+"sopa",
+"sofa",
+"el sofá"
+],
+[
 "소포",
 "sopo",
 "parcel",
 "el paquete"
+],
+[
+"소풍",
+"sopung",
+"picnic",
+"la excursión"
 ],
 [
 "소화제",
@@ -1233,10 +2025,22 @@
 "la velocidad"
 ],
 [
+"속옷",
+"sokot",
+"underwear",
+"la ropa interior"
+],
+[
 "손가락",
 "songarak",
 "finger",
 "el dedo"
+],
+[
+"손녀",
+"sonnyeo",
+"granddaughter",
+"la nieta"
 ],
 [
 "손바닥",
@@ -1245,10 +2049,22 @@
 "la palma"
 ],
 [
+"손수건",
+"sonsugeon",
+"handkerchief",
+"el pañuelo"
+],
+[
 "송편",
 "songpyeon",
 "songpyeon",
 "el songpyeon"
+],
+[
+"수고",
+"sugo",
+"effort / trouble",
+"el esfuerzo"
 ],
 [
 "수영복",
@@ -1257,10 +2073,22 @@
 "el traje de baño"
 ],
 [
+"수영장",
+"suyeongjang",
+"swimming pool",
+"la piscina"
+],
+[
 "수저",
 "sujeo",
 "spoon and chopsticks",
 "los cubiertos"
+],
+[
+"수첩",
+"sucheop",
+"pocket notebook",
+"la libreta"
 ],
 [
 "순두부찌개",
@@ -1269,22 +2097,28 @@
 "el guiso de tofu blando"
 ],
 [
+"순서",
+"sunseo",
+"order",
+"el orden"
+],
+[
 "술집",
 "suljip",
 "bar",
 "el bar"
 ],
 [
-"슈퍼마켓",
-"syupeomaket",
-"supermarket",
-"el supermercado"
+"숫자",
+"sutja",
+"number",
+"el número"
 ],
 [
-"스물",
-"seumul",
-"twenty",
-"veinte"
+"스스로",
+"seuseuro",
+"by oneself",
+"por sí mismo"
 ],
 [
 "스웨터",
@@ -1293,10 +2127,22 @@
 "el suéter"
 ],
 [
+"스카프",
+"seukapeu",
+"scarf",
+"el pañuelo"
+],
+[
 "스케이트",
 "seukeiteu",
 "skating",
 "el patinaje"
+],
+[
+"스키",
+"seuki",
+"ski",
+"el esquí"
 ],
 [
 "스키장",
@@ -1305,10 +2151,22 @@
 "la estación de esquí"
 ],
 [
+"스타",
+"seuta",
+"star",
+"la estrella"
+],
+[
 "스파게티",
 "seupageti",
 "spaghetti",
 "los espaguetis"
+],
+[
+"스포츠",
+"seupocheu",
+"sports",
+"el deporte"
 ],
 [
 "슬퍼하다",
@@ -1317,10 +2175,22 @@
 "apenarse"
 ],
 [
+"슬픔",
+"seulpeum",
+"sadness",
+"la tristeza"
+],
+[
 "시내",
 "sinae",
 "downtown",
 "el centro de la ciudad"
+],
+[
+"시다",
+"sida",
+"to be sour",
+"ser ácido"
 ],
 [
 "시어머니",
@@ -1329,10 +2199,10 @@
 "la suegra"
 ],
 [
-"시작",
-"sijak",
-"beginning",
-"el comienzo"
+"시키다",
+"sikida",
+"to order / make do",
+"pedir / mandar"
 ],
 [
 "식구",
@@ -1341,10 +2211,22 @@
 "el miembro de la familia"
 ],
 [
+"식다",
+"sikda",
+"to cool down",
+"enfriarse"
+],
+[
 "식빵",
 "sikppang",
 "sliced bread",
 "el pan de molde"
+],
+[
+"식탁",
+"siktak",
+"dining table",
+"la mesa de comedor"
 ],
 [
 "식품",
@@ -1353,10 +2235,22 @@
 "el alimento"
 ],
 [
+"신랑",
+"sinrang",
+"bridegroom",
+"el novio"
+],
+[
 "신분증",
 "sinbunjeung",
 "ID card",
 "el documento de identidad"
+],
+[
+"신선하다",
+"sinseonhada",
+"to be fresh",
+"ser fresco"
 ],
 [
 "신청",
@@ -1365,10 +2259,22 @@
 "la solicitud"
 ],
 [
+"신호",
+"sinho",
+"signal",
+"la señal"
+],
+[
 "신혼여행",
 "sinhonyeohaeng",
 "honeymoon",
 "la luna de miel"
+],
+[
+"싣다",
+"sitda",
+"to load",
+"cargar"
 ],
 [
 "실례",
@@ -1377,10 +2283,16 @@
 "la descortesía / disculpe"
 ],
 [
-"싫다",
-"silhda",
-"to be disliked",
-"no gustar"
+"실수",
+"silsu",
+"mistake",
+"el error"
+],
+[
+"심다",
+"simda",
+"to plant",
+"plantar"
 ],
 [
 "심하다",
@@ -1389,16 +2301,16 @@
 "ser grave"
 ],
 [
-"십이월",
-"sipiwol",
-"December",
-"diciembre"
-],
-[
 "싸우다",
 "ssauda",
 "to fight",
 "pelear"
+],
+[
+"쌀",
+"ssal",
+"rice (uncooked)",
+"el arroz"
 ],
 [
 "쌀쌀하다",
@@ -1407,16 +2319,28 @@
 "ser fresquito"
 ],
 [
+"쌓다",
+"ssatda",
+"to pile up",
+"apilar"
+],
+[
 "쓰레기통",
 "sseuregitong",
 "trash can",
 "el cubo de basura"
 ],
 [
-"아까",
-"akka",
-"a while ago",
-"hace un rato"
+"씹다",
+"ssipda",
+"to chew",
+"masticar"
+],
+[
+"아나운서",
+"anaunseo",
+"announcer",
+"el presentador"
 ],
 [
 "아래쪽",
@@ -1431,16 +2355,22 @@
 "cualquiera"
 ],
 [
+"아무것",
+"amugeot",
+"anything",
+"cualquier cosa"
+],
+[
 "아무리",
 "amuri",
 "no matter how",
 "por más que"
 ],
 [
-"아주머니",
-"ajumeoni",
-"middle-aged woman",
-"la señora"
+"아버님",
+"abeonim",
+"father (honorific)",
+"el padre (honorífico)"
 ],
 [
 "안내문",
@@ -1449,10 +2379,10 @@
 "el aviso"
 ],
 [
-"안녕히",
-"annyeonghi",
-"in peace",
-"en paz"
+"안다",
+"anda",
+"to hug",
+"abrazar"
 ],
 [
 "안되다",
@@ -1461,10 +2391,22 @@
 "no funcionar / dar pena"
 ],
 [
+"안쪽",
+"anjjok",
+"inner side",
+"el lado interior"
+],
+[
 "알맞다",
 "almatda",
 "to be suitable",
 "ser adecuado"
+],
+[
+"앞쪽",
+"apjjok",
+"front side",
+"la parte delantera"
 ],
 [
 "애인",
@@ -1473,10 +2415,22 @@
 "el novio / la novia"
 ],
 [
+"앨범",
+"aelbeom",
+"album",
+"el álbum"
+],
+[
 "약간",
 "yakgan",
 "slightly",
 "un poco"
+],
+[
+"약사",
+"yaksa",
+"pharmacist",
+"el farmacéutico"
 ],
 [
 "약하다",
@@ -1485,10 +2439,22 @@
 "ser débil"
 ],
 [
+"얇다",
+"yalbda",
+"to be thin",
+"ser fino"
+],
+[
 "양식집",
 "yangsikjip",
 "Western restaurant",
 "el restaurante occidental"
+],
+[
+"양치질",
+"yangchijil",
+"tooth brushing",
+"el cepillado de dientes"
 ],
 [
 "얘기",
@@ -1503,6 +2469,12 @@
 "el hombro"
 ],
 [
+"어둡다",
+"eodupda",
+"to be dark",
+"ser oscuro"
+],
+[
 "어떠하다",
 "eotteohada",
 "to be how",
@@ -1515,16 +2487,22 @@
 "el niño pequeño"
 ],
 [
-"어서",
-"eoseo",
-"quickly / welcome",
-"rápido / bienvenido"
+"어머님",
+"eomeonim",
+"mother (honorific)",
+"la madre (honorífico)"
 ],
 [
-"억",
-"eok",
-"hundred million",
-"cien millones"
+"어젯밤",
+"eojetbam",
+"last night",
+"anoche"
+],
+[
+"언제나",
+"eonjena",
+"always",
+"siempre"
 ],
 [
 "얻다",
@@ -1533,10 +2511,22 @@
 "conseguir"
 ],
 [
+"얼다",
+"eolda",
+"to freeze",
+"congelarse"
+],
+[
 "얼마나",
 "eolmana",
 "how much",
 "cuánto"
+],
+[
+"얼음",
+"eoleum",
+"ice",
+"el hielo"
 ],
 [
 "엉덩이",
@@ -1545,10 +2535,10 @@
 "el trasero"
 ],
 [
-"여동생",
-"yeodongsaeng",
-"younger sister",
-"la hermana menor"
+"여기저기",
+"yeogijeogi",
+"here and there",
+"aquí y allá"
 ],
 [
 "여러",
@@ -1557,10 +2547,22 @@
 "varios"
 ],
 [
+"여러분",
+"yeoreobun",
+"everyone",
+"todos"
+],
+[
 "여성",
 "yeoseong",
 "female",
 "la mujer"
+],
+[
+"여쭙다",
+"yeojjupda",
+"to ask (honorific)",
+"preguntar (honorífico)"
 ],
 [
 "여학생",
@@ -1569,10 +2571,22 @@
 "la estudiante"
 ],
 [
+"여행사",
+"yeohaengsa",
+"travel agency",
+"la agencia de viajes"
+],
+[
 "여행지",
 "yeohaengji",
 "travel destination",
 "el destino de viaje"
+],
+[
+"역시",
+"yeoksi",
+"as expected / also",
+"como era de esperar / también"
 ],
 [
 "연결",
@@ -1581,10 +2595,22 @@
 "la conexión"
 ],
 [
+"연극",
+"yeongeuk",
+"play",
+"la obra de teatro"
+],
+[
 "연락",
 "yeonrak",
 "contact",
 "el contacto"
+],
+[
+"연락처",
+"yeonrakcheo",
+"contact information",
+"los datos de contacto"
 ],
 [
 "연말",
@@ -1593,10 +2619,22 @@
 "el fin de año"
 ],
 [
+"연세",
+"yeonse",
+"age (honorific)",
+"la edad (honorífico)"
+],
+[
 "연습",
 "yeonseup",
 "practice",
 "la práctica"
+],
+[
+"연예인",
+"yeonyein",
+"entertainer",
+"el artista"
 ],
 [
 "연휴",
@@ -1605,10 +2643,22 @@
 "los días festivos seguidos"
 ],
 [
+"열심히",
+"yeolsimhi",
+"diligently",
+"con empeño"
+],
+[
 "열차",
 "yeolcha",
 "train",
 "el tren"
+],
+[
+"열흘",
+"yeolheul",
+"ten days",
+"diez días"
 ],
 [
 "엽서",
@@ -1623,6 +2673,12 @@
 "el actor de cine"
 ],
 [
+"옆집",
+"yeopjip",
+"next door",
+"la casa de al lado"
+],
+[
 "예매",
 "yemae",
 "advance booking",
@@ -1635,10 +2691,22 @@
 "antiguo"
 ],
 [
+"옛날",
+"yetnal",
+"olden days",
+"los viejos tiempos"
+],
+[
 "오래간만",
 "oraeganman",
 "long time",
 "mucho tiempo"
+],
+[
+"오래되다",
+"oraedoeda",
+"to be old (long)",
+"ser antiguo"
 ],
 [
 "오랜만",
@@ -1647,10 +2715,22 @@
 "después de mucho tiempo"
 ],
 [
+"오랫동안",
+"oraetdongan",
+"for a long time",
+"durante mucho tiempo"
+],
+[
 "오렌지",
 "orenji",
 "orange",
 "la naranja"
+],
+[
+"오르다",
+"oreuda",
+"to rise / climb",
+"subir"
 ],
 [
 "오른손",
@@ -1659,10 +2739,10 @@
 "la mano derecha"
 ],
 [
-"오월",
-"owol",
-"May",
-"mayo"
+"온도",
+"ondo",
+"temperature",
+"la temperatura"
 ],
 [
 "올라오다",
@@ -1671,10 +2751,22 @@
 "subir"
 ],
 [
+"올림",
+"olrim",
+"from (in letters)",
+"atentamente"
+],
+[
 "올림픽",
 "olrimpik",
 "Olympics",
 "los Juegos Olímpicos"
+],
+[
+"옳다",
+"olhda",
+"to be right",
+"ser correcto"
 ],
 [
 "옷걸이",
@@ -1683,10 +2775,28 @@
 "la percha"
 ],
 [
+"옷장",
+"otjang",
+"wardrobe",
+"el armario"
+],
+[
+"와이셔츠",
+"waisyeocheu",
+"dress shirt",
+"la camisa de vestir"
+],
+[
 "완전히",
 "wanjeonhi",
 "completely",
 "completamente"
+],
+[
+"왕",
+"wang",
+"king",
+"el rey"
 ],
 [
 "외국어",
@@ -1695,28 +2805,40 @@
 "el idioma extranjero"
 ],
 [
+"외출",
+"oechul",
+"going out",
+"la salida"
+],
+[
 "왼손",
 "oenson",
 "left hand",
 "la mano izquierda"
 ],
 [
-"요일",
-"yoil",
-"day of the week",
-"el día de la semana"
+"요금",
+"yogeum",
+"fee",
+"la tarifa"
 ],
 [
-"우리",
-"uri",
-"we / our",
-"nosotros / nuestro"
+"우동",
+"udong",
+"udon",
+"el udon"
 ],
 [
 "우선",
 "useon",
 "first of all",
 "en primer lugar"
+],
+[
+"우표",
+"upyo",
+"stamp",
+"el sello"
 ],
 [
 "운동복",
@@ -1731,10 +2853,16 @@
 "la conducción"
 ],
 [
-"울산",
-"ulsan",
-"Ulsan",
-"Ulsan"
+"운전사",
+"unjeonsa",
+"driver",
+"el conductor"
+],
+[
+"울음",
+"uleum",
+"crying",
+"el llanto"
 ],
 [
 "움직이다",
@@ -1743,10 +2871,22 @@
 "moverse"
 ],
 [
+"웃음",
+"uteum",
+"laughter",
+"la risa"
+],
+[
 "원피스",
 "wonpiseu",
 "dress",
 "el vestido"
+],
+[
+"위쪽",
+"wijjok",
+"upper side",
+"la parte de arriba"
 ],
 [
 "위치",
@@ -1755,16 +2895,28 @@
 "la ubicación"
 ],
 [
-"유월",
-"yuwol",
-"June",
-"junio"
+"유명",
+"yumyeong",
+"fame",
+"la fama"
+],
+[
+"유치원",
+"yuchiwon",
+"kindergarten",
+"el jardín de infancia"
 ],
 [
 "유학생",
 "yuhaksaeng",
 "international student",
 "el estudiante extranjero"
+],
+[
+"유행",
+"yuhaeng",
+"trend",
+"la moda"
 ],
 [
 "육교",
@@ -1779,10 +2931,22 @@
 "el yutnori"
 ],
 [
+"음료",
+"eumryo",
+"beverage",
+"la bebida"
+],
+[
 "음료수",
 "eumryosu",
 "soft drink",
 "el refresco"
+],
+[
+"음식점",
+"eumsikjeom",
+"restaurant",
+"el restaurante"
 ],
 [
 "음악가",
@@ -1797,22 +2961,28 @@
 "ganar"
 ],
 [
+"이날",
+"inal",
+"this day",
+"este día"
+],
+[
 "이따가",
 "ittaga",
 "later",
 "luego"
 ],
 [
-"이렇다",
-"ireotda",
-"to be like this",
-"ser así"
+"이때",
+"ittae",
+"this time",
+"este momento"
 ],
 [
-"이모",
-"imo",
-"maternal aunt",
-"la tía materna"
+"이마",
+"ima",
+"forehead",
+"la frente"
 ],
 [
 "이사",
@@ -1821,22 +2991,22 @@
 "la mudanza"
 ],
 [
-"이십",
-"isip",
-"twenty",
-"veinte"
+"이삿짐",
+"isatjim",
+"moving goods",
+"las cosas de la mudanza"
 ],
 [
-"이월",
-"iwol",
-"February",
-"febrero"
+"이용",
+"iyong",
+"use",
+"el uso"
 ],
 [
-"이쪽",
-"ijjok",
-"this way",
-"por aquí"
+"이전",
+"ijeon",
+"before",
+"antes"
 ],
 [
 "이후",
@@ -1845,28 +3015,34 @@
 "después"
 ],
 [
+"익다",
+"ikda",
+"to ripen / be cooked",
+"madurar / cocerse"
+],
+[
 "인기",
 "ingi",
 "popularity",
 "la popularidad"
 ],
 [
-"인분",
-"inbun",
-"portion",
-"la ración"
+"인삼",
+"insam",
+"ginseng",
+"el ginseng"
 ],
 [
-"인천",
-"incheon",
-"Incheon",
-"Incheon"
+"인형",
+"inhyeong",
+"doll",
+"la muñeca"
 ],
 [
-"일부",
-"ilbu",
-"part",
-"una parte"
+"일식",
+"ilsik",
+"Japanese food",
+"la comida japonesa"
 ],
 [
 "일식집",
@@ -1875,16 +3051,10 @@
 "el restaurante japonés"
 ],
 [
-"일월",
-"ilwol",
-"January",
-"enero"
-],
-[
-"일찍",
-"iljjik",
-"early",
-"temprano"
+"일어서다",
+"ileoseoda",
+"to stand up",
+"ponerse de pie"
 ],
 [
 "잃다",
@@ -1893,10 +3063,22 @@
 "perder"
 ],
 [
+"입술",
+"ipsul",
+"lips",
+"los labios"
+],
+[
 "입장권",
 "ipjanggwon",
 "admission ticket",
 "la entrada"
+],
+[
+"잊어버리다",
+"iteobeorida",
+"to forget",
+"olvidar"
 ],
 [
 "잎",
@@ -1905,10 +3087,22 @@
 "la hoja"
 ],
 [
+"자기소개",
+"jagisogae",
+"self-introduction",
+"la presentación personal"
+],
+[
 "자꾸",
 "jakku",
 "repeatedly",
 "una y otra vez"
+],
+[
+"자동판매기",
+"jadongpanmaegi",
+"vending machine",
+"la máquina expendedora"
 ],
 [
 "자랑",
@@ -1923,16 +3117,34 @@
 "en detalle"
 ],
 [
+"자식",
+"jasik",
+"child (offspring)",
+"el hijo"
+],
+[
 "자신",
 "jasin",
 "oneself",
 "uno mismo"
 ],
 [
+"자연",
+"jayeon",
+"nature",
+"la naturaleza"
+],
+[
 "자장면",
 "jajangmyeon",
 "black bean noodles",
 "los fideos con salsa de soja negra"
+],
+[
+"자판기",
+"japangi",
+"vending machine",
+"la máquina expendedora"
 ],
 [
 "잔치",
@@ -1947,10 +3159,22 @@
 "salir bien"
 ],
 [
+"잘못",
+"jalmot",
+"mistake",
+"el error"
+],
+[
 "잘못되다",
 "jalmotdoeda",
 "to go wrong",
 "salir mal"
+],
+[
+"잘못하다",
+"jalmothada",
+"to do wrong",
+"equivocarse"
 ],
 [
 "잘생기다",
@@ -1959,10 +3183,16 @@
 "ser guapo"
 ],
 [
-"잠",
-"jam",
-"sleep",
-"el sueño"
+"잘하다",
+"jalhada",
+"to be good at",
+"hacer bien"
+],
+[
+"잠시",
+"jamsi",
+"for a moment",
+"un momento"
 ],
 [
 "잠자다",
@@ -1971,10 +3201,22 @@
 "dormir"
 ],
 [
+"잡수시다",
+"japsusida",
+"to eat (honorific)",
+"comer (honorífico)"
+],
+[
 "잡지",
 "japji",
 "magazine",
 "la revista"
+],
+[
+"잡채",
+"japchae",
+"japchae",
+"el japchae"
 ],
 [
 "장난감",
@@ -1983,16 +3225,28 @@
 "el juguete"
 ],
 [
+"장마",
+"jangma",
+"rainy season",
+"la temporada de lluvias"
+],
+[
 "장미",
 "jangmi",
 "rose",
 "la rosa"
 ],
 [
-"재미",
-"jaemi",
-"fun",
-"la diversión"
+"장소",
+"jangso",
+"place",
+"el lugar"
+],
+[
+"재미없다",
+"jaemieopsda",
+"to be boring",
+"ser aburrido"
 ],
 [
 "재채기",
@@ -2001,10 +3255,22 @@
 "el estornudo"
 ],
 [
+"저거",
+"jeogeo",
+"that thing over there",
+"aquello"
+],
+[
 "저곳",
 "jeogot",
 "that place over there",
 "aquel lugar"
+],
+[
+"저금",
+"jeogeum",
+"savings",
+"el ahorro"
 ],
 [
 "저런",
@@ -2013,16 +3279,28 @@
 "tal"
 ],
 [
+"저렇다",
+"jeoreotda",
+"to be like that",
+"ser así"
+],
+[
 "저번",
 "jeobeon",
 "last time",
 "la última vez"
 ],
 [
-"저쪽",
-"jeojjok",
-"over there",
-"por allá"
+"저희",
+"jeohui",
+"we (humble)",
+"nosotros (humilde)"
+],
+[
+"전부",
+"jeonbu",
+"all",
+"todo"
 ],
 [
 "전철",
@@ -2031,10 +3309,22 @@
 "el metro"
 ],
 [
+"전체",
+"jeonche",
+"whole",
+"el conjunto"
+],
+[
 "전하다",
 "jeonhada",
 "to convey",
 "transmitir"
+],
+[
+"전화기",
+"jeonhwagi",
+"telephone",
+"el teléfono"
 ],
 [
 "젊다",
@@ -2043,10 +3333,22 @@
 "ser joven"
 ],
 [
+"점수",
+"jeomsu",
+"score",
+"la puntuación"
+],
+[
 "점심시간",
 "jeomsimsigan",
 "lunch time",
 "la hora del almuerzo"
+],
+[
+"접다",
+"jeopda",
+"to fold",
+"doblar"
 ],
 [
 "정거장",
@@ -2055,10 +3357,22 @@
 "la parada"
 ],
 [
+"정도",
+"jeongdo",
+"degree / about",
+"el grado / aproximadamente"
+],
+[
 "정리",
 "jeongri",
 "arrangement",
 "el orden"
+],
+[
+"정문",
+"jeongmun",
+"main gate",
+"la puerta principal"
 ],
 [
 "정확",
@@ -2067,10 +3381,22 @@
 "la exactitud"
 ],
 [
-"제주도",
-"jejudo",
-"Jeju Island",
-"la isla de Jeju"
+"젖다",
+"jeotda",
+"to get wet",
+"mojarse"
+],
+[
+"제목",
+"jemok",
+"title",
+"el título"
+],
+[
+"조금씩",
+"jogeumssik",
+"little by little",
+"poco a poco"
 ],
 [
 "조심",
@@ -2079,10 +3405,22 @@
 "el cuidado"
 ],
 [
+"조용히",
+"joyonghi",
+"quietly",
+"en silencio"
+],
+[
 "조카",
 "joka",
 "nephew / niece",
 "el sobrino"
+],
+[
+"졸다",
+"jolda",
+"to doze",
+"dormitar"
 ],
 [
 "좀",
@@ -2091,10 +3429,22 @@
 "un poco"
 ],
 [
+"종류",
+"jongryu",
+"kind",
+"el tipo"
+],
+[
 "종업원",
 "jongeopwon",
 "employee",
 "el empleado"
+],
+[
+"종이",
+"jongi",
+"paper",
+"el papel"
 ],
 [
 "죄송하다",
@@ -2103,10 +3453,22 @@
 "sentirlo mucho"
 ],
 [
+"주로",
+"juro",
+"mainly",
+"principalmente"
+],
+[
 "주머니",
 "jumeoni",
 "pocket",
 "el bolsillo"
+],
+[
+"주무시다",
+"jumusida",
+"to sleep (honorific)",
+"dormir (honorífico)"
 ],
 [
 "주변",
@@ -2115,10 +3477,22 @@
 "los alrededores"
 ],
 [
+"주부",
+"jubu",
+"housewife",
+"el ama de casa"
+],
+[
 "주위",
 "juwi",
 "around",
 "el entorno"
+],
+[
+"주일",
+"juil",
+"week",
+"la semana"
 ],
 [
 "주차",
@@ -2127,10 +3501,10 @@
 "el estacionamiento"
 ],
 [
-"줄",
-"jul",
-"line / rope",
-"la fila / la cuerda"
+"줄이다",
+"julida",
+"to reduce",
+"reducir"
 ],
 [
 "줍다",
@@ -2139,10 +3513,22 @@
 "recoger"
 ],
 [
+"중간",
+"junggan",
+"middle",
+"el medio"
+],
+[
 "중국집",
 "junggukjip",
 "Chinese restaurant",
 "el restaurante chino"
+],
+[
+"중심",
+"jungsim",
+"center",
+"el centro"
 ],
 [
 "중앙",
@@ -2151,10 +3537,22 @@
 "el centro"
 ],
 [
+"중요",
+"jungyo",
+"importance",
+"la importancia"
+],
+[
 "중학교",
 "junghakgyo",
 "middle school",
 "la escuela secundaria"
+],
+[
+"중학생",
+"junghaksaeng",
+"middle school student",
+"el estudiante de secundaria"
 ],
 [
 "즐거워하다",
@@ -2163,10 +3561,22 @@
 "disfrutar"
 ],
 [
+"즐겁다",
+"jeulgeopda",
+"to be pleasant",
+"ser agradable"
+],
+[
 "지나다",
 "jinada",
 "to pass",
 "pasar"
+],
+[
+"지난달",
+"jinandal",
+"last month",
+"el mes pasado"
 ],
 [
 "지난번",
@@ -2175,10 +3585,22 @@
 "la vez pasada"
 ],
 [
+"지난해",
+"jinanhae",
+"last year",
+"el año pasado"
+],
+[
 "지내다",
 "jinaeda",
 "to spend time",
 "pasar el tiempo"
+],
+[
+"지방",
+"jibang",
+"province",
+"la provincia"
 ],
 [
 "지우개",
@@ -2187,10 +3609,22 @@
 "la goma de borrar"
 ],
 [
+"지우다",
+"jiuda",
+"to erase",
+"borrar"
+],
+[
 "지하",
 "jiha",
 "underground",
 "el subsuelo"
+],
+[
+"지하도",
+"jihado",
+"underpass",
+"el paso subterráneo"
 ],
 [
 "지하철역",
@@ -2199,10 +3633,22 @@
 "la estación de metro"
 ],
 [
+"직접",
+"jikjeop",
+"directly",
+"directamente"
+],
+[
 "진짜",
 "jinjja",
 "real",
 "de verdad"
+],
+[
+"진하다",
+"jinhada",
+"to be strong / dark",
+"ser intenso"
 ],
 [
 "집들이",
@@ -2211,10 +3657,22 @@
 "la fiesta de inauguración"
 ],
 [
+"집안일",
+"jipanil",
+"housework",
+"las tareas domésticas"
+],
+[
 "짓다",
 "jitda",
 "to build / make",
 "construir"
+],
+[
+"짜증",
+"jjajeung",
+"annoyance",
+"el fastidio"
 ],
 [
 "짝",
@@ -2223,10 +3681,22 @@
 "la pareja"
 ],
 [
+"짬뽕",
+"jjamppong",
+"jjamppong",
+"el jjamppong"
+],
+[
 "찌다",
 "jjida",
 "to steam / gain weight",
 "cocer al vapor / engordar"
+],
+[
+"차다",
+"chada",
+"to be cold / kick / wear",
+"estar frío / patear / llevar"
 ],
 [
 "차례",
@@ -2235,10 +3705,22 @@
 "el turno"
 ],
 [
+"찬물",
+"chanmul",
+"cold water",
+"el agua fría"
+],
+[
 "참",
 "cham",
 "truly",
 "de verdad"
+],
+[
+"참외",
+"chamoe",
+"Korean melon",
+"el melón coreano"
 ],
 [
 "찾아가다",
@@ -2247,10 +3729,22 @@
 "visitar"
 ],
 [
+"찾아보다",
+"chataboda",
+"to look up",
+"buscar"
+],
+[
 "찾아오다",
 "chataoda",
 "to come visit",
 "venir a ver"
+],
+[
+"채소",
+"chaeso",
+"vegetable",
+"la verdura"
 ],
 [
 "책장",
@@ -2265,10 +3759,16 @@
 "primero"
 ],
 [
-"첫째",
-"cheotjjae",
-"first",
-"el primero"
+"첫날",
+"cheotnal",
+"first day",
+"el primer día"
+],
+[
+"청년",
+"cheongnyeon",
+"young adult",
+"el joven"
 ],
 [
 "청바지",
@@ -2277,10 +3777,22 @@
 "los vaqueros"
 ],
 [
+"체육관",
+"cheyukgwan",
+"gym",
+"el gimnasio"
+],
+[
 "쳐다보다",
 "chyeodaboda",
 "to look at",
 "mirar"
+],
+[
+"초대장",
+"chodaejang",
+"invitation",
+"la invitación"
 ],
 [
 "초등학교",
@@ -2289,10 +3801,22 @@
 "la escuela primaria"
 ],
 [
+"초등학생",
+"chodeunghaksaeng",
+"elementary student",
+"el estudiante de primaria"
+],
+[
 "최고",
 "choego",
 "the best",
 "lo mejor"
+],
+[
+"최근",
+"choegeun",
+"recently",
+"recientemente"
 ],
 [
 "추다",
@@ -2307,10 +3831,22 @@
 "el fútbol"
 ],
 [
+"축구공",
+"chukgugong",
+"soccer ball",
+"el balón de fútbol"
+],
+[
 "축하",
 "chukha",
 "congratulations",
 "la felicitación"
+],
+[
+"출입",
+"chulip",
+"entry and exit",
+"la entrada y salida"
 ],
 [
 "출입국",
@@ -2319,16 +3855,34 @@
 "la inmigración"
 ],
 [
+"출퇴근",
+"chultoegeun",
+"commuting",
+"el desplazamiento al trabajo"
+],
+[
 "춤",
 "chum",
 "dance",
 "el baile"
 ],
 [
+"춤추다",
+"chumchuda",
+"to dance",
+"bailar"
+],
+[
 "취소",
 "chwiso",
 "cancellation",
 "la cancelación"
+],
+[
+"치과",
+"chigwa",
+"dentist",
+"el dentista"
 ],
 [
 "치약",
@@ -2343,10 +3897,10 @@
 "ser cercano"
 ],
 [
-"칠월",
-"chilwol",
-"July",
-"julio"
+"카레",
+"kare",
+"curry",
+"el curry"
 ],
 [
 "칼",
@@ -2355,16 +3909,22 @@
 "el cuchillo"
 ],
 [
-"캐나다",
-"kaenada",
-"Canada",
-"Canadá"
+"칼국수",
+"kalguksu",
+"knife-cut noodles",
+"los fideos kalguksu"
 ],
 [
-"켤레",
-"kyeolre",
-"pair (shoes)",
-"el par"
+"커피숍",
+"keopisyop",
+"coffee shop",
+"la cafetería"
+],
+[
+"코끼리",
+"kokkiri",
+"elephant",
+"el elefante"
 ],
 [
 "콘서트",
@@ -2373,16 +3933,28 @@
 "el concierto"
 ],
 [
+"콧물",
+"kotmul",
+"runny nose",
+"los mocos"
+],
+[
 "콩",
 "kong",
 "bean",
 "el frijol"
 ],
 [
-"크리스마스",
-"keuriseumaseu",
-"Christmas",
-"la Navidad"
+"크기",
+"keugi",
+"size",
+"el tamaño"
+],
+[
+"큰소리",
+"keunsori",
+"loud voice",
+"la voz alta"
 ],
 [
 "키우다",
@@ -2391,10 +3963,10 @@
 "criar"
 ],
 [
-"킬로미터",
-"kilromiteo",
-"kilometer",
-"el kilómetro"
+"탁구",
+"takgu",
+"table tennis",
+"el tenis de mesa"
 ],
 [
 "탕수육",
@@ -2409,10 +3981,22 @@
 "el taekwondo"
 ],
 [
+"태극기",
+"taegeukgi",
+"Korean flag",
+"la bandera de Corea"
+],
+[
 "택배",
 "taekbae",
 "parcel delivery",
 "el servicio de mensajería"
+],
+[
+"터미널",
+"teomineol",
+"terminal",
+"la terminal"
 ],
 [
 "테니스",
@@ -2421,10 +4005,22 @@
 "el tenis"
 ],
 [
+"테니스장",
+"teniseujang",
+"tennis court",
+"la pista de tenis"
+],
+[
 "테이블",
 "teibeul",
 "table",
 "la mesa"
+],
+[
+"통장",
+"tongjang",
+"bankbook",
+"la libreta bancaria"
 ],
 [
 "튀김",
@@ -2433,16 +4029,28 @@
 "la fritura"
 ],
 [
+"트럭",
+"teureok",
+"truck",
+"el camión"
+],
+[
 "특별히",
 "teukbyeolhi",
 "especially",
 "especialmente"
 ],
 [
-"틀리다",
-"teulrida",
-"to be wrong",
-"equivocarse"
+"틀다",
+"teulda",
+"to turn on",
+"poner"
+],
+[
+"티셔츠",
+"tisyeocheu",
+"T-shirt",
+"la camiseta"
 ],
 [
 "팀",
@@ -2451,21 +4059,33 @@
 "el equipo"
 ],
 [
+"파랗다",
+"paratda",
+"to be blue",
+"ser azul"
+],
+[
 "팔리다",
 "palrida",
 "to be sold",
 "venderse"
 ],
 [
-"팔월",
-"palwol",
-"August",
-"agosto"
+"펴다",
+"pyeoda",
+"to spread / open",
+"extender"
 ],
 [
 "편리",
 "pyeonri",
 "convenience",
+"la comodidad"
+],
+[
+"편안",
+"pyeonan",
+"comfort",
 "la comodidad"
 ],
 [
@@ -2475,10 +4095,22 @@
 "estar indispuesto (honorífico)"
 ],
 [
+"평소",
+"pyeongso",
+"usual times",
+"lo habitual"
+],
+[
 "평일",
 "pyeongil",
 "weekday",
 "el día laborable"
+],
+[
+"푸르다",
+"pureuda",
+"to be blue / green",
+"ser verde / azul"
 ],
 [
 "푹",
@@ -2487,10 +4119,22 @@
 "profundamente"
 ],
 [
+"풀다",
+"pulda",
+"to untie / solve",
+"desatar / resolver"
+],
+[
 "풍경",
 "punggyeong",
 "scenery",
 "el paisaje"
+],
+[
+"프라이팬",
+"peuraipaen",
+"frying pan",
+"la sartén"
 ],
 [
 "프로그램",
@@ -2499,10 +4143,16 @@
 "el programa"
 ],
 [
-"피곤",
-"pigon",
-"fatigue",
-"el cansancio"
+"피",
+"pi",
+"blood",
+"la sangre"
+],
+[
+"피다",
+"pida",
+"to bloom",
+"florecer"
 ],
 [
 "피우다",
@@ -2511,10 +4161,22 @@
 "fumar"
 ],
 [
+"필요",
+"pilyo",
+"need",
+"la necesidad"
+],
+[
 "필통",
 "piltong",
 "pencil case",
 "el estuche"
+],
+[
+"하늘색",
+"haneulsaek",
+"sky blue",
+"el azul cielo"
 ],
 [
 "하숙비",
@@ -2527,6 +4189,12 @@
 "hayatda",
 "to be white",
 "ser blanco"
+],
+[
+"학년",
+"haknyeon",
+"school year",
+"el curso"
 ],
 [
 "학생증",
@@ -2547,10 +4215,10 @@
 "el hangul"
 ],
 [
-"한번",
-"hanbeon",
-"once",
-"una vez"
+"한복",
+"hanbok",
+"hanbok",
+"el hanbok"
 ],
 [
 "한식",
@@ -2559,10 +4227,22 @@
 "la comida coreana"
 ],
 [
+"한식집",
+"hansikjip",
+"Korean restaurant",
+"el restaurante coreano"
+],
+[
 "한옥",
 "hanok",
 "hanok",
 "el hanok"
+],
+[
+"한잔",
+"hanjan",
+"a drink",
+"una copa"
 ],
 [
 "한턱",
@@ -2571,10 +4251,22 @@
 "la invitación"
 ],
 [
+"항공",
+"hanggong",
+"aviation",
+"la aviación"
+],
+[
 "항공권",
 "hanggonggwon",
 "air ticket",
 "el billete de avión"
+],
+[
+"해",
+"hae",
+"sun / year",
+"el sol / el año"
 ],
 [
 "해마다",
@@ -2583,10 +4275,22 @@
 "cada año"
 ],
 [
+"해외",
+"haeoe",
+"overseas",
+"el extranjero"
+],
+[
 "해외여행",
 "haeoeyeohaeng",
 "overseas travel",
 "el viaje al extranjero"
+],
+[
+"햇빛",
+"haetbit",
+"sunlight",
+"la luz del sol"
 ],
 [
 "행동",
@@ -2595,10 +4299,22 @@
 "el comportamiento"
 ],
 [
+"행복",
+"haengbok",
+"happiness",
+"la felicidad"
+],
+[
 "행사",
 "haengsa",
 "event",
 "el evento"
+],
+[
+"허리",
+"heori",
+"waist",
+"la cintura"
 ],
 [
 "헬스클럽",
@@ -2607,10 +4323,22 @@
 "el gimnasio"
 ],
 [
+"혀",
+"hyeo",
+"tongue",
+"la lengua"
+],
+[
 "현재",
 "hyeonjae",
 "present",
 "el presente"
+],
+[
+"혹시",
+"hoksi",
+"by any chance",
+"por casualidad"
 ],
 [
 "홍차",
@@ -2619,10 +4347,22 @@
 "el té negro"
 ],
 [
+"화가",
+"hwaga",
+"painter",
+"el pintor"
+],
+[
 "화내다",
 "hwanaeda",
 "to get angry",
 "enfadarse"
+],
+[
+"화장품",
+"hwajangpum",
+"cosmetics",
+"los cosméticos"
 ],
 [
 "환영",
@@ -2631,10 +4371,28 @@
 "la bienvenida"
 ],
 [
+"환전",
+"hwanjeon",
+"currency exchange",
+"el cambio de divisas"
+],
+[
 "회",
 "hoe",
 "raw fish / meeting",
 "el pescado crudo / la reunión"
+],
+[
+"회원",
+"hoewon",
+"member",
+"el miembro"
+],
+[
+"훌륭하다",
+"hulryunghada",
+"to be excellent",
+"ser excelente"
 ],
 [
 "훨씬",
@@ -2643,10 +4401,22 @@
 "mucho más"
 ],
 [
+"휴게실",
+"hyugesil",
+"lounge",
+"la sala de descanso"
+],
+[
 "휴지통",
 "hyujitong",
 "wastebasket",
 "la papelera"
+],
+[
+"흐르다",
+"heureuda",
+"to flow",
+"fluir"
 ],
 [
 "흔들다",
@@ -2655,16 +4425,22 @@
 "sacudir"
 ],
 [
+"흘리다",
+"heulrida",
+"to spill",
+"derramar"
+],
+[
 "흰색",
 "huinsaek",
 "white",
 "el blanco"
 ],
 [
-"힘들다",
-"himdeulda",
-"to be hard",
-"ser difícil"
+"힘",
+"him",
+"strength",
+"la fuerza"
 ]
 ]
 },
