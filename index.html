@@ -29,6 +29,17 @@ input,select{width:100%;border:1px solid var(--line);background:var(--surface);c
 .av{width:42px;height:42px;border-radius:50%;background:var(--lav);display:grid;place-items:center;font-size:18px}
 .gcard{display:block;width:100%;text-align:left;border:0;border-radius:22px;padding:18px;margin-bottom:12px;font:inherit;color:var(--ink);cursor:pointer}
 .htabs{display:flex;gap:8px;margin:6px 0 14px}.htab{flex:1;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:11px;font:inherit;font-weight:700;cursor:pointer}.htab.on{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.gcard[data-g=story]{background:var(--sage)}.gcard[data-g=survive]{background:var(--yellow)}.gcard[data-g=flip]{background:var(--lav)}.gcard[data-g=bingo]{background:var(--yellow)}.gcard[data-g=jamo]{background:var(--sage)}.gcard[data-g=badges]{background:var(--surface);border:1px solid var(--line)}
+.wrow{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:14px;margin-bottom:8px;background:var(--surface)}.wrow b{font-size:18px}.wrow span{color:var(--sub);font-size:14px;margin-left:auto;text-align:right}
+.stzone{margin:0 0 18px}.stzone.lock{opacity:.55}.stzone h3{margin:0 0 8px;font-size:16px}.stg{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.stn{aspect-ratio:1;border-radius:50%;border:2px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-weight:800;font-size:17px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1}.stn small{font-size:9px;color:#e0a300;letter-spacing:-1px}.stn.done{background:var(--yellow)}.stn.lock{cursor:default}
+.stars{font-size:34px;color:#e0a300;margin:6px 0}
+.fgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}.fc{min-height:84px;border-radius:16px;border:1px solid var(--line);background:var(--lav);color:var(--ink);font:inherit;font-size:16px;font-weight:700;cursor:pointer;padding:6px;word-break:keep-all}.fc.up{background:var(--yellow)}.fc.ok{background:var(--sage);opacity:.7;cursor:default}
+.bgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}.bc{min-height:64px;border-radius:14px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:15px;font-weight:700;cursor:pointer;padding:4px;word-break:keep-all}.bc.ok{background:var(--sage)}.bc.bad{background:#f6c9c9}
+.jans{min-height:64px;margin:10px 0;border:2px dashed var(--line);border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:800;letter-spacing:4px}.jans.okk{border-color:#3a9d5d;background:var(--sage)}.jans.badd{border-color:#d94b4b}
+.jt{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:12px}.jtile{width:56px;height:56px;padding:0;font-size:24px;font-weight:800}
+.bdgs{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.bdg{border:1px solid var(--line);border-radius:16px;padding:12px;background:var(--surface);opacity:.55;text-align:center}.bdg.on{opacity:1;background:var(--yellow)}.bdg i{font-style:normal;font-size:30px;display:block}.bdg small{display:block;color:var(--sub);font-size:12px}
+.btoast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--ink);color:var(--surface);padding:12px 18px;border-radius:999px;font-weight:700;z-index:99;box-shadow:0 6px 20px #0003}
 .gcard b{font-size:18px;display:block}.gcard span{color:var(--sub);font-size:14px}
 .gcard[data-g=match],.gcard[data-g=listen]{background:var(--yellow)}.gcard[data-g=fill],.gcard[data-g=review]{background:var(--sage)}.gcard[data-g=situation]{background:var(--lav)}.gcard[data-g=order]{background:var(--lav)}
 .gcard[data-g=duel]{background:var(--surface);border:1px solid var(--line)}
@@ -143,10 +154,16 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
       <button class="btn alt" id="go-vocab">내 단어장</button>
       </div>
       <div class="hpane" id="pane-game" style="display:none"><p class="sub">재미있게 겨루며 단어를 익혀요</p>
+      <button class="gcard" data-g="story"><b>🗺️ 스토리 모드</b><span>마을을 하나씩 열며 낱말을 모험처럼 익혀요</span></button>
+      <button class="gcard" data-g="survive"><b>⏱️ 단어 서바이벌</b><span>시간 안에 목숨 3개로 몇 개나 맞출까요?</span></button>
+      <button class="gcard" data-g="flip"><b>🃏 카드 뒤집기</b><span>같은 뜻의 카드 두 장을 기억해서 찾아요</span></button>
+      <button class="gcard" data-g="bingo"><b>🎯 빙고</b><span>뜻에 맞는 낱말을 눌러 3줄을 만들어요</span></button>
+      <button class="gcard" data-g="jamo" data-k="1"><b>ㄱ 한글 자모 퍼즐</b><span>자음과 모음을 조합해 낱말을 완성해요</span></button>
       <button class="gcard" data-g="rain"><b>낱말 떨어지기</b><span>떨어지는 낱말의 뜻을 직접 입력해요</span></button>
       <button class="gcard" data-g="match"><b>단어 짝 맞추기</b><span>같은 뜻의 단어를 연결해요</span></button>
       <button class="gcard" data-g="listen"><b>듣기 퀴즈</b><span>소리를 듣고 알맞은 단어를 골라요</span></button>
       <button class="gcard" data-g="duel"><b>대결 퀴즈</b><span>봇과 연습하거나, 친구와 실시간으로 겨뤄요</span></button>
+      <button class="gcard" data-g="badges"><b>🏅 내 배지</b><span id="bdgsub">모은 배지를 확인해요</span></button>
       </div>
       <button class="btn alt" id="go-chat">친구와 메시지 (번역 대화)</button>
     </main>
@@ -199,7 +216,7 @@ function addXp(n){
   if(!n)return;const t=dayStr();
   if(PROG.day!==t){PROG.day=t;PROG.dayXp=0}
   if(PROG.last!==t){PROG.streak=PROG.last===dayStr(-1)?PROG.streak+1:1;PROG.last=t}
-  PROG.xp+=n;PROG.dayXp+=n;saveProg();if(cloud())pushXp(n);
+  PROG.xp+=n;PROG.dayXp+=n;saveProg();if(cloud())pushXp(n);try{checkBadges()}catch(e){}
 }
 function srsMark(w,m,ok){
   let it=SRS.find(x=>x.w===w);
@@ -250,6 +267,7 @@ function renderStats(){
   const dx=PROG.day===dayStr()?PROG.dayXp:0,due=srsDue().length;
   st.innerHTML=`<div class="stats"><span>🔥 ${alive}일 연속</span><span>⭐ Lv.${Math.floor(PROG.xp/100)+1} · ${PROG.xp} XP</span></div><div class="goal"><small>오늘의 목표 ${Math.min(dx,GOAL)}/${GOAL} XP${dx>=GOAL?" ✓":""}</small><div class="bar"><i style="width:${Math.min(100,dx/GOAL*100)}%"></i></div></div>`;
   document.querySelectorAll(".gcard[data-k]").forEach(c=>c.style.display=isKo()?"":"none");
+  const bs=$("#bdgsub");if(bs)bs.textContent=Object.keys(bdgGet()).length+" / "+BADGES.length+"개 모았어요";
   const r=document.querySelector('.gcard[data-g=review] span');if(r)r.textContent=due?`지금 복습할 단어 ${due}개`:"복습할 단어가 아직 없어요";
 }
 const guestNote=()=>GUEST?'<p class="gnote">체험 중이에요. 가입하면 대화·친구 대결을 쓸 수 있고, 단어장과 학습 기록도 계정에 저장돼요.</p>':"";
@@ -396,20 +414,227 @@ async function start(user){
 
 /* ---------- 홈 / 게임 ---------- */
 const area=$("#area");
-const TITLES={match:"단어 짝 맞추기",fill:"빈칸 채우기",order:"문장 순서 배열",duel:"대결 퀴즈",listen:"듣기 퀴즈",review:"오늘의 복습",situation:"상황 대화",grammar:"문법 학습",reading:"읽기 연습",dialog:"대화 듣기",mock:"모의고사",rain:"낱말 떨어지기"};
+const TITLES={match:"단어 짝 맞추기",fill:"빈칸 채우기",order:"문장 순서 배열",duel:"대결 퀴즈",listen:"듣기 퀴즈",review:"오늘의 복습",situation:"상황 대화",grammar:"문법 학습",reading:"읽기 연습",dialog:"대화 듣기",mock:"모의고사",rain:"낱말 떨어지기",story:"스토리 모드",survive:"단어 서바이벌",flip:"카드 뒤집기",bingo:"빙고",jamo:"한글 자모 퍼즐",badges:"내 배지"};
 document.querySelectorAll(".htab").forEach(t=>t.onclick=()=>{try{localStorage.setItem("htab",t.dataset.t)}catch(e){}document.querySelectorAll(".htab").forEach(x=>x.classList.toggle("on",x===t));["study","game"].forEach(k=>{$("#pane-"+k).style.display=k===t.dataset.t?"":"none"})});
 try{const ht=localStorage.getItem("htab");if(ht==="game")document.querySelector('.htab[data-t=game]').click()}catch(e){}
 document.querySelectorAll(".gcard[data-g]").forEach(b=>b.onclick=()=>openGame(b.dataset.g));
-$("#gback").onclick=()=>{leaveDuel();clearInterval(window.MOCKT);cancelAnimationFrame(window.RAINF);try{speechSynthesis.cancel()}catch(e){}show("s-home")};
+$("#gback").onclick=()=>{leaveDuel();clearInterval(window.MOCKT);clearInterval(window.SVT);cancelAnimationFrame(window.RAINF);try{speechSynthesis.cancel()}catch(e){}show("s-home")};
 $("#go-chat").onclick=async()=>{await loadFriends();friendsScreen()};
 $("#pback").onclick=()=>show("s-home");
 async function openGame(g){
   leaveDuel();$("#game-title").textContent=TITLES[g]+" · "+lvName();area.innerHTML="";show("s-game");
   if(isKo()&&!WORDS[LV]&&!(await loadLevelData(LV))){area.innerHTML='<p class="empty">학습 데이터를 불러오지 못했어요.<br>인터넷 연결을 확인하고 다시 시도해 주세요.</p>';return}
-  clearInterval(window.MOCKT);cancelAnimationFrame(window.RAINF);
-  if(g!=="duel"&&g!=="mock"&&g!=="rain"){await loadHearts();if(HP.hearts<=0)return noHearts()}
-  ({match:gMatch,fill:gFill,order:gOrder,duel:gDuel,listen:gListen,review:gReview,situation:gSituation,grammar:gGrammar,reading:gReading,dialog:gDialog,mock:gMock,rain:gRain})[g]();
+  clearInterval(window.MOCKT);clearInterval(window.SVT);cancelAnimationFrame(window.RAINF);
+  if(!["duel","mock","rain","story","survive","flip","bingo","jamo","badges"].includes(g)){await loadHearts();if(HP.hearts<=0)return noHearts()}
+  ({match:gMatch,fill:gFill,order:gOrder,duel:gDuel,listen:gListen,review:gReview,situation:gSituation,grammar:gGrammar,reading:gReading,dialog:gDialog,mock:gMock,rain:gRain,story:gStory,survive:gSurvive,flip:gFlip,bingo:gBingo,jamo:gJamo,badges:gBadges})[g]();
 }
+/* ---------- 배지 · 새 게임 (스토리 / 서바이벌 / 카드 뒤집기 / 빙고 / 한글 자모) ---------- */
+const BADGES=[["first","🌱","첫 걸음","게임을 처음 끝냈어요"],["xp100","⭐","100 XP","XP 100 달성"],["xp500","🌟","500 XP","XP 500 달성"],["xp1000","🏆","1,000 XP","XP 1,000 달성"],["st3","🔥","3일 연속","3일 연속 학습"],["st7","🔥","7일 연속","7일 연속 학습"],["st30","🔥","30일 연속","30일 연속 학습"],["sv20","⏱️","서바이벌 20","서바이벌에서 20개 정답"],["jm10","ㄱ","자모 박사","자모 퍼즐 10개 완성"],["fl","🃏","기억력 왕","카드 뒤집기를 실수 없이 완료"],["bg","🎯","빙고!","빙고 3줄 달성"],["sa1","🗺️","첫 마을","스토리 첫 마을 완주"],["sa3","🏰","모험가","스토리 3개 마을 완주"]];
+function bdgGet(){try{return JSON.parse(localStorage.getItem(ukey("bdg"))||"{}")}catch(e){return{}}}
+function bToast(m){const d=el('<div class="btoast">'+txt(m)+'</div>');document.body.appendChild(d);setTimeout(()=>d.remove(),2800)}
+function award(id){
+  if(!me)return;const b=bdgGet();if(b[id])return;b[id]=1;
+  try{localStorage.setItem(ukey("bdg"),JSON.stringify(b))}catch(e){}
+  const d=BADGES.find(x=>x[0]===id);if(d){bToast("🏅 새 배지: "+d[2]);try{SFX.up()}catch(e){}}
+}
+function checkBadges(){
+  if(!me)return;
+  if(PROG.xp>=100)award("xp100");if(PROG.xp>=500)award("xp500");if(PROG.xp>=1000)award("xp1000");
+  if(PROG.streak>=3)award("st3");if(PROG.streak>=7)award("st7");if(PROG.streak>=30)award("st30");
+}
+function gBadges(){
+  const b=bdgGet();
+  area.innerHTML='<p class="sub">'+Object.keys(b).length+' / '+BADGES.length+' 개 모았어요</p><div class="bdgs">'+BADGES.map(x=>'<div class="bdg'+(b[x[0]]?" on":"")+'"><i>'+(b[x[0]]?x[1]:"🔒")+'</i><b>'+txt(x[2])+'</b><small>'+txt(x[3])+'</small></div>').join("")+'</div>';
+}
+const NOPREP='<p class="empty">이 수준의 낱말은 아직 준비 중이에요.<br>다른 게임을 먼저 해 보세요.</p>';
+const tIdx=()=>me.native_lang==="ko"?0:1;
+const romOf=w=>isKo()&&ROMAN[w]?'<p class="sub">'+txt(ROMAN[w])+'</p>':"";
+const bestGet=k=>{try{return+(localStorage.getItem(ukey(k))||0)}catch(e){return 0}};
+const bestSet=(k,v)=>{try{localStorage.setItem(ukey(k),String(v))}catch(e){}};
+function endCard(title,sub,again,extra){
+  area.innerHTML='<div class="result"><h2>'+title+'</h2><p class="sub">'+sub+'</p>'+(extra||"")+'<button class="btn" id="again">다시 하기</button><button class="btn alt" id="home">홈으로</button></div>';
+  $("#again").onclick=again;$("#home").onclick=()=>show("s-home");award("first");
+}
+function wrongOpts(W,cur,n,k){return shuffle(W.filter(x=>x!==cur&&x[n]!==cur[n])).slice(0,k)}
+
+/* 1) 스토리 모드 */
+const AREAS=["새싹 마을","시냇물 마을","달빛 마을","바람 언덕","별빛 항구","구름 성","꽃구름 숲","용의 산","오로라 호수","하늘 궁전"];
+const stKey=()=>ukey("story_"+LV);
+function stLoad(){try{return JSON.parse(localStorage.getItem(stKey())||"[]")}catch(e){return[]}}
+function stSave(a){try{localStorage.setItem(stKey(),JSON.stringify(a))}catch(e){}}
+function gStory(){
+  const W=WORDS[LV],S=W?Math.min(60,Math.floor(W.length/6)):0;
+  if(S<1){area.innerHTML=NOPREP;return}
+  const st=stLoad(),cl=i=>(st[i]||0)>0;
+  let h='<p class="sub">마을을 하나씩 열면서 낱말을 익혀요</p>';
+  for(let a=0;a*10<S;a++){
+    const f=a*10,to=Math.min(S,f+10),open=f===0||cl(f-1);
+    h+='<div class="stzone'+(open?"":" lock")+'"><h3>'+AREAS[a%AREAS.length]+(a>=AREAS.length?" "+(Math.floor(a/AREAS.length)+1):"")+'</h3><div class="stg">';
+    for(let i=f;i<to;i++){const o=i===0||cl(i-1),s=st[i]||0;h+='<button class="stn'+(o?"":" lock")+(s?" done":"")+'" data-i="'+i+'"'+(o?"":" disabled")+'>'+(o?i+1:"🔒")+'<small>'+(o?"★".repeat(s)+"☆".repeat(3-s):"")+'</small></button>'}
+    h+='</div></div>';
+  }
+  area.innerHTML=h;area.querySelectorAll(".stn").forEach(b=>b.onclick=()=>stStage(+b.dataset.i));
+}
+function stStage(i){
+  const W=WORDS[LV],t=tIdx(),n=1-t,ws=W.slice(i*6,i*6+6);
+  area.innerHTML='<h2 class="q">'+(i+1)+'단계 · 먼저 익혀요</h2><div id="lst"></div><button class="btn" id="stgo">시작!</button><button class="btn alt" id="stmp">지도로</button>';
+  ws.forEach(w=>{const r=el('<div class="wrow"><button class="link spk">🔊</button><b>'+txt(w[t])+'</b><span>'+txt(w[n])+(isKo()&&ROMAN[w[t]]?' · '+txt(ROMAN[w[t]]):"")+'</span></div>');r.querySelector(".spk").onclick=()=>speak(w[t],TL());$("#lst").appendChild(r)});
+  $("#stgo").onclick=()=>stQuiz(i,ws);$("#stmp").onclick=gStory;
+}
+function stQuiz(i,ws){
+  const W=WORDS[LV],t=tIdx(),n=1-t,qs=shuffle(ws);let k=0,score=0;
+  (function q(){
+    if(k===qs.length)return stEnd(i,score,qs.length);
+    const cur=qs[k],dir=k%2,ask=dir?n:t,ans=dir?t:n;
+    area.innerHTML='<div class="bar"><i style="width:'+k/qs.length*100+'%"></i></div><p class="sub">'+(i+1)+'단계 · '+(k+1)+'/'+qs.length+'</p><h2 class="q">'+txt(cur[ask])+'</h2>'+(dir?"":romOf(cur[t])+'<button class="link" id="spk">🔊 듣기</button>')+'<div id="o"></div>';
+    if($("#spk")){$("#spk").onclick=()=>speak(cur[t],TL());speak(cur[t],TL())}
+    shuffle([cur,...wrongOpts(W,cur,ans===t?t:n,3)]).forEach(o=>{
+      const b=el('<button class="tile wide">'+txt(o[ans])+'</button>');
+      b.onclick=()=>{
+        const all=[...document.querySelectorAll("#o .tile")];all.forEach(x=>x.disabled=true);
+        const ok=o===cur;if(ok){score++;SFX.ok()}else SFX.bad();srsMark(cur[t],cur[n],ok);
+        b.classList.add(ok?"ok":"bad");if(!ok)all.find(x=>x.textContent===cur[ans]).classList.add("ok");
+        setTimeout(()=>{k++;q()},ok?500:1100);
+      };$("#o").appendChild(b);
+    });
+  })();
+}
+function stEnd(i,score,tot){
+  const stars=score>=tot?3:score>=tot-1?2:score>=tot-2?1:0,st=stLoad(),first=!(st[i]>0);
+  if(stars>0){st[i]=Math.max(st[i]||0,stars);stSave(st)}
+  addXp(score*4+(stars>0&&first?10:0));
+  const W=WORDS[LV],S=Math.min(60,Math.floor(W.length/6));
+  let cleared=0;for(let a=0;a*10<S;a++){let all=true;for(let j=a*10;j<Math.min(S,a*10+10);j++)if(!(st[j]>0))all=false;if(all)cleared++}
+  if(cleared>=1)award("sa1");if(cleared>=3)award("sa3");
+  area.innerHTML='<div class="result"><h2>'+(stars?"단계 클리어!":"아깝다!")+'</h2><p class="stars">'+"★".repeat(stars)+"☆".repeat(3-stars)+'</p><p class="sub">'+tot+'문제 중 '+score+'개 정답'+(stars?"":" · 별 1개를 받으려면 "+(tot-2)+"개가 필요해요")+'</p>'+(stars&&i+1<S?'<button class="btn" id="nx">다음 단계</button>':"")+'<button class="btn'+(stars&&i+1<S?" alt":"")+'" id="rt">다시 도전</button><button class="btn alt" id="stmp">지도로</button></div>';
+  if($("#nx"))$("#nx").onclick=()=>stStage(i+1);$("#rt").onclick=()=>stStage(i);$("#stmp").onclick=gStory;award("first");
+}
+
+/* 2) 단어 서바이벌 */
+function gSurvive(){
+  const W=WORDS[LV];if(!W||W.length<8){area.innerHTML=NOPREP;return}
+  const t=tIdx(),n=1-t,order=shuffle(W);let k=0,score=0,lives=3;const best=bestGet("sv_"+LV);
+  function q(){
+    clearInterval(window.SVT);if(k>=order.length)k=0;
+    const cur=order[k++],limit=Math.max(3,8-Math.floor(score/5)),total=limit*1000;let left=total;
+    area.innerHTML='<div class="stats"><span>'+"❤️".repeat(lives)+"🖤".repeat(3-lives)+'</span><span>점수 '+score+'</span><span>최고 '+best+'</span></div><div class="bar"><i id="svb" style="width:100%"></i></div><h2 class="q">'+txt(cur[t])+'</h2>'+romOf(cur[t])+'<button class="link" id="spk">🔊 듣기</button><div id="o"></div>';
+    $("#spk").onclick=()=>speak(cur[t],TL());
+    let over=false;
+    const answer=(o,b)=>{
+      if(over)return;over=true;clearInterval(window.SVT);
+      const all=[...document.querySelectorAll("#o .tile")];all.forEach(x=>x.disabled=true);
+      const ok=o===cur;
+      if(ok){score++;SFX.ok()}else{lives--;o?SFX.bad():SFX.miss();srsMark(cur[t],cur[n],false);const c=all.find(x=>x.textContent===cur[n]);if(c)c.classList.add("ok")}
+      if(b)b.classList.add(ok?"ok":"bad");
+      setTimeout(()=>lives<=0?end():q(),ok?350:900);
+    };
+    shuffle([cur,...wrongOpts(W,cur,n,3)]).forEach(o=>{const b=el('<button class="tile wide">'+txt(o[n])+'</button>');b.onclick=()=>answer(o,b);$("#o").appendChild(b)});
+    window.SVT=setInterval(()=>{left-=100;const bar=$("#svb");if(!bar){clearInterval(window.SVT);return}bar.style.width=Math.max(0,left/total*100)+"%";if(left<=0)answer(null,null)},100);
+  }
+  function end(){
+    const nb=score>best;if(nb)bestSet("sv_"+LV,score);if(score>=20)award("sv20");addXp(Math.min(score*3,150));
+    endCard("게임 오버","정답 "+score+"개"+(nb?" · 🎉 최고 기록!":" · 최고 "+best+"개")+" (+"+Math.min(score*3,150)+" XP)",gSurvive);
+  }
+  q();
+}
+
+/* 3) 카드 뒤집기 */
+function gFlip(){
+  const W=WORDS[LV];if(!W||W.length<6){area.innerHTML=NOPREP;return}
+  const t=tIdx(),n=1-t,set=drawN(W,"fl"+LV,6);
+  const cards=shuffle(set.flatMap((w,i)=>[{i,txt:w[t],side:"t"},{i,txt:w[n],side:"n"}]));
+  let open=[],moves=0,found=0,lock=false;
+  area.innerHTML='<p class="sub">같은 뜻의 카드 두 장을 찾아요</p><div class="fgrid" id="fg"></div><p class="sub" id="stat">시도 0번</p>';
+  cards.forEach(c=>{
+    const b=el('<button class="fc"><span>?</span></button>');c.b=b;
+    b.onclick=()=>{
+      if(lock||b.classList.contains("up")||b.classList.contains("ok"))return;
+      b.classList.add("up");b.firstChild.textContent=c.txt;if(c.side==="t")speak(c.txt,TL());open.push(c);
+      if(open.length===2){
+        lock=true;moves++;$("#stat").textContent="시도 "+moves+"번";const[a,d]=open;
+        if(a.i===d.i&&a.side!==d.side){SFX.ok();setTimeout(()=>{[a,d].forEach(x=>{x.b.classList.remove("up");x.b.classList.add("ok")});srsMark(set[a.i][t],set[a.i][n],true);found++;open=[];lock=false;if(found===6)done()},350)}
+        else{SFX.bad();setTimeout(()=>{[a,d].forEach(x=>{x.b.classList.remove("up");x.b.firstChild.textContent="?"});open=[];lock=false},800)}
+      }
+    };$("#fg").appendChild(b);
+  });
+  function done(){
+    const miss=moves-6,xp=miss===0?35:miss<=3?25:15;addXp(xp);if(miss===0)award("fl");
+    const bk="fl_"+LV,bb=bestGet(bk),nb=!bb||moves<bb;if(nb)bestSet(bk,moves);
+    setTimeout(()=>endCard("완료!","시도 "+moves+"번 · 실수 "+miss+"번"+(nb?" · 🎉 최고 기록!":"")+" (+"+xp+" XP)",gFlip),400);
+  }
+}
+
+/* 4) 빙고 */
+function gBingo(){
+  const W=WORDS[LV];if(!W||W.length<16){area.innerHTML=NOPREP;return}
+  const t=tIdx(),n=1-t,set=drawN(W,"bg"+LV,16),calls=shuffle(set);
+  const marked=Array(16).fill(false),LINES=[];
+  for(let r=0;r<4;r++)LINES.push([0,1,2,3].map(c=>r*4+c));for(let c=0;c<4;c++)LINES.push([0,1,2,3].map(r=>r*4+c));LINES.push([0,5,10,15],[3,6,9,12]);
+  let k=0,miss=0,lines=new Set();const MAXM=4;
+  area.innerHTML='<div class="stats"><span id="bl">빙고 0줄</span><span id="bm">❤️❤️❤️❤️</span></div><h2 class="q" id="bq"></h2><div class="bgrid" id="bg"></div><p class="sub">뜻에 맞는 낱말을 눌러요 · 3줄이면 승리!</p>';
+  const cells=set.map((w,i)=>{const b=el('<button class="bc">'+txt(w[t])+'</button>');b.onclick=()=>tap(i,b);$("#bg").appendChild(b);return b});
+  const call=()=>{$("#bq").textContent=calls[k]?calls[k][n]:""};call();
+  function tap(i,b){
+    if(marked[i]||!calls[k])return;
+    if(set[i]===calls[k]){
+      marked[i]=true;b.classList.add("ok");b.disabled=true;speak(set[i][t],TL());srsMark(set[i][t],set[i][n],true);addXp(3);
+      let nl=0;LINES.forEach((L,li)=>{if(!lines.has(li)&&L.every(x=>marked[x])){lines.add(li);nl++}});
+      $("#bl").textContent="빙고 "+lines.size+"줄";
+      if(nl){SFX.combo();addXp(10*nl)}else SFX.ok();
+      k++;if(lines.size>=3||k>=16)return end(true);call();
+    }else{
+      miss++;SFX.bad();b.classList.add("bad");setTimeout(()=>b.classList.remove("bad"),400);srsMark(calls[k][t],calls[k][n],false);
+      $("#bm").textContent="❤️".repeat(MAXM-miss)+"🖤".repeat(miss);if(miss>=MAXM)end(false);
+    }
+  }
+  function end(){
+    const win=lines.size>=3;if(win){award("bg");addXp(15)}
+    endCard(win?"빙고 승리!":"게임 종료",win?"빙고 "+lines.size+"줄 달성!":"빙고 "+lines.size+"줄 · 다음엔 3줄에 도전해요",gBingo);
+  }
+}
+
+/* 5) 한글 자모 퍼즐 (한국어 학습자 전용) */
+const JL=["ㄱ","ㄲ","ㄴ","ㄷ","ㄸ","ㄹ","ㅁ","ㅂ","ㅃ","ㅅ","ㅆ","ㅇ","ㅈ","ㅉ","ㅊ","ㅋ","ㅌ","ㅍ","ㅎ"],JV=["ㅏ","ㅐ","ㅑ","ㅒ","ㅓ","ㅔ","ㅕ","ㅖ","ㅗ","ㅘ","ㅙ","ㅚ","ㅛ","ㅜ","ㅝ","ㅞ","ㅟ","ㅠ","ㅡ","ㅢ","ㅣ"],JT=["","ㄱ","ㄲ","ㄳ","ㄴ","ㄵ","ㄶ","ㄷ","ㄹ","ㄺ","ㄻ","ㄼ","ㄽ","ㄾ","ㄿ","ㅀ","ㅁ","ㅂ","ㅄ","ㅅ","ㅆ","ㅇ","ㅈ","ㅊ","ㅋ","ㅌ","ㅍ","ㅎ"];
+const isV=j=>JV.includes(j);
+function jDec(s){const o=[];for(const ch of s){const c=ch.charCodeAt(0)-44032;if(c<0||c>11171)return null;o.push(JL[Math.floor(c/588)],JV[Math.floor(c%588/28)]);const T=JT[c%28];if(T)o.push(T)}return o}
+function jComp(a){
+  let out="",cur=null;
+  const flush=()=>{if(!cur)return;if(cur.l!=null&&cur.v!=null)out+=String.fromCharCode(44032+JL.indexOf(cur.l)*588+JV.indexOf(cur.v)*28+(cur.t?JT.indexOf(cur.t):0));else out+=(cur.l||"")+(cur.v||"");cur=null};
+  a.forEach((j,x)=>{
+    if(isV(j)){if(cur&&cur.l!=null&&cur.v==null)cur.v=j;else{flush();cur={v:j};flush()}}
+    else if(!cur)cur={l:j};
+    else if(cur.v==null){flush();cur={l:j}}
+    else if(cur.t==null&&JT.includes(j)&&!(a[x+1]&&isV(a[x+1])))cur.t=j;
+    else{flush();cur={l:j}}
+  });flush();return out;
+}
+function gJamo(){
+  const W=WORDS[LV];if(!W||!isKo()){area.innerHTML=NOPREP;return}
+  const pool=W.filter(w=>{const s=w[1];return /^[가-힣]{2,4}$/.test(s)&&(()=>{const d=jDec(s);return d&&jComp(d)===s&&d.length<=9})()});
+  if(pool.length<5){area.innerHTML=NOPREP;return}
+  const qs=drawN(pool,"jm"+LV,5);let k=0,score=0;
+  (function q(){
+    if(k===qs.length){addXp(score*2);return endCard("완료!",qs.length+"개 중 "+score+"개 완성",gJamo)}
+    const [mean,word]=qs[k],need=jDec(word),decoy=EASY()?[]:shuffle([...JL,...JV]).slice(0,2);
+    const tiles=shuffle([...need,...decoy].map((j,i)=>({j,i})));let pick=[];
+    area.innerHTML='<div class="bar"><i style="width:'+k/qs.length*100+'%"></i></div><p class="sub">'+(k+1)+'/'+qs.length+' · 자음과 모음을 순서대로 눌러 낱말을 만들어요</p><h2 class="q">'+txt(mean)+'</h2><button class="link" id="spk">🔊 듣기</button><div class="jans" id="ja">&nbsp;</div><div class="jt" id="jt"></div><button class="btn alt" id="jdel">지우기</button><div class="fb" id="fb"></div>';
+    $("#spk").onclick=()=>speak(word,TL());
+    const upd=()=>{$("#ja").textContent=pick.length?jComp(pick.map(x=>x.j)):" "};
+    tiles.forEach(tl=>{const b=el('<button class="tile jtile">'+tl.j+'</button>');tl.b=b;
+      b.onclick=()=>{if(b.disabled||pick.length>=need.length)return;b.disabled=true;pick.push(tl);upd();
+        if(pick.length===need.length){
+          const ok=jComp(pick.map(x=>x.j))===word;
+          document.querySelectorAll("#jt .tile").forEach(x=>x.disabled=true);$("#jdel").disabled=true;
+          if(ok){score++;SFX.ok();speak(word,TL());const c=bestGet("jmc")+1;bestSet("jmc",c);if(c>=10)award("jm10");$("#ja").classList.add("okk")}else{SFX.bad();$("#ja").classList.add("badd")}
+          srsMark(word,mean,ok);
+          $("#fb").innerHTML=(ok?"정답이에요! ":"아쉬워요. 정답: ")+txt(word)+(ROMAN[word]?" ("+txt(ROMAN[word])+")":"");
+          const nx=el('<button class="btn">'+(k+1===qs.length?"결과 보기":"다음")+'</button>');nx.onclick=()=>{k++;q()};$("#fb").after(nx);
+        }};
+      $("#jt").appendChild(b)});
+    $("#jdel").onclick=()=>{const l=pick.pop();if(l){l.b.disabled=false;upd()}};
+  })();
+}
+
 function guard(tbl){
   if((tbl||FILL)[LV])return false;
   area.innerHTML='<p class="empty">이 수준의 문제는 아직 준비 중이에요.<br>다른 게임을 먼저 해 보세요.</p>';return true;
