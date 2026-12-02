@@ -1,0 +1,542 @@
+{
+"level": "T5",
+"words": {
+"사회 현상": [
+[
+"추세",
+"chuse",
+"trend",
+"la tendencia"
+],
+[
+"양상",
+"yangsang",
+"aspect / pattern",
+"el aspecto"
+],
+[
+"실태",
+"siltae",
+"actual state",
+"la situación real"
+],
+[
+"실정",
+"siljeong",
+"actual situation",
+"la realidad"
+],
+[
+"현황",
+"hyeonhwang",
+"current status",
+"la situación actual"
+],
+[
+"전망",
+"jeonmang",
+"outlook",
+"la perspectiva"
+],
+[
+"과제",
+"gwaje",
+"challenge",
+"el reto"
+],
+[
+"쟁점",
+"jaengjeom",
+"point of dispute",
+"el punto de controversia"
+],
+[
+"이해관계",
+"ihaegwangye",
+"interests",
+"los intereses"
+],
+[
+"입장",
+"ipjang",
+"position",
+"la postura"
+],
+[
+"견해",
+"gyeonhae",
+"view",
+"el punto de vista"
+],
+[
+"주도",
+"judo",
+"taking the lead",
+"el liderazgo"
+],
+[
+"연대",
+"yeondae",
+"solidarity",
+"la solidaridad"
+],
+[
+"참여",
+"chamyeo",
+"participation",
+"la participación"
+],
+[
+"기여",
+"giyeo",
+"contribution",
+"la contribución"
+],
+[
+"역할",
+"yeokhal",
+"role",
+"el papel"
+],
+[
+"위상",
+"wisang",
+"standing",
+"la posición"
+],
+[
+"위기",
+"wigi",
+"crisis",
+"la crisis"
+],
+[
+"위협",
+"wihyeop",
+"threat",
+"la amenaza"
+],
+[
+"부작용",
+"bujakyong",
+"adverse effect",
+"el efecto adverso"
+]
+],
+"경제와 산업 2": [
+[
+"경기 회복",
+"gyeonggi hoebok",
+"economic recovery",
+"la recuperación económica"
+],
+[
+"물가 상승",
+"mulga sangseung",
+"price rise",
+"el aumento de precios"
+],
+[
+"소비 심리",
+"sobi simri",
+"consumer sentiment",
+"la confianza del consumidor"
+],
+[
+"구매력",
+"gumaeryeok",
+"purchasing power",
+"el poder adquisitivo"
+],
+[
+"저성장",
+"jeoseongjang",
+"low growth",
+"el bajo crecimiento"
+],
+[
+"창업",
+"changeop",
+"starting a business",
+"la creación de empresas"
+],
+[
+"벤처",
+"bencheo",
+"venture",
+"el emprendimiento"
+],
+[
+"수익",
+"suik",
+"profit",
+"el beneficio"
+],
+[
+"적자",
+"jeokja",
+"deficit",
+"el déficit"
+],
+[
+"규제",
+"gyuje",
+"regulation",
+"la regulación"
+],
+[
+"완화",
+"wanhwa",
+"easing",
+"la relajación"
+],
+[
+"보조금",
+"bojogeum",
+"subsidy",
+"la subvención"
+],
+[
+"지원금",
+"jiwongeum",
+"support funds",
+"la ayuda económica"
+],
+[
+"세제",
+"seje",
+"tax system",
+"el sistema tributario"
+],
+[
+"납세",
+"napse",
+"tax payment",
+"el pago de impuestos"
+]
+],
+"과학·정보": [
+[
+"첨단 기술",
+"cheomdan gisul",
+"advanced technology",
+"la tecnología avanzada"
+],
+[
+"혁신적",
+"hyeoksinjeok",
+"innovative",
+"innovador"
+],
+[
+"상용화",
+"sangyonghwa",
+"commercialization",
+"la comercialización"
+],
+[
+"보급",
+"bogeup",
+"spread / distribution",
+"la difusión"
+],
+[
+"정보 격차",
+"jeongbo gyeokcha",
+"digital divide",
+"la brecha digital"
+],
+[
+"빅데이터",
+"bikdeiteo",
+"big data",
+"el big data"
+],
+[
+"알고리즘",
+"algorijeum",
+"algorithm",
+"el algoritmo"
+],
+[
+"가상 현실",
+"gasang hyeonsil",
+"virtual reality",
+"la realidad virtual"
+],
+[
+"무인",
+"muin",
+"unmanned",
+"no tripulado"
+],
+[
+"사물 인터넷",
+"samul inteonet",
+"Internet of Things",
+"el internet de las cosas"
+],
+[
+"저작권",
+"jeojakgwon",
+"copyright",
+"los derechos de autor"
+],
+[
+"사생활",
+"sasaenghwal",
+"privacy",
+"la vida privada"
+],
+[
+"감시",
+"gamsi",
+"surveillance",
+"la vigilancia"
+]
+],
+"사고와 표현": [
+[
+"측면",
+"cheukmyeon",
+"aspect",
+"el aspecto"
+],
+[
+"근본",
+"geunbon",
+"root / basis",
+"la raíz"
+],
+[
+"본격적",
+"bongyeokjeok",
+"full-scale",
+"a gran escala"
+],
+[
+"전반적",
+"jeonbanjeok",
+"overall",
+"general"
+],
+[
+"부분적",
+"bubunjeok",
+"partial",
+"parcial"
+],
+[
+"비교적",
+"bigyojeok",
+"relatively",
+"relativamente"
+],
+[
+"절대적",
+"jeoldaejeok",
+"absolute",
+"absoluto"
+],
+[
+"필수적",
+"pilsujeok",
+"essential",
+"esencial"
+],
+[
+"지속적",
+"jisokjeok",
+"continuous",
+"continuo"
+],
+[
+"점진적",
+"jeomjinjeok",
+"gradual",
+"gradual"
+]
+],
+"동사 9": [
+[
+"대두되다",
+"daedudoeda",
+"to emerge",
+"surgir"
+],
+[
+"부각되다",
+"bugakdoeda",
+"to stand out",
+"destacarse"
+],
+[
+"확산되다",
+"hwaksandoeda",
+"to spread",
+"extenderse"
+],
+[
+"정착되다",
+"jeongchakdoeda",
+"to settle",
+"consolidarse"
+],
+[
+"퍼지다",
+"peojida",
+"to spread",
+"propagarse"
+],
+[
+"번지다",
+"beonjida",
+"to spread",
+"extenderse"
+],
+[
+"이어지다",
+"ieojida",
+"to continue / be linked",
+"continuar"
+],
+[
+"맞서다",
+"matseoda",
+"to confront",
+"enfrentarse"
+],
+[
+"맞추다",
+"matchuda",
+"to adjust / match",
+"ajustar"
+],
+[
+"따르다",
+"ttareuda",
+"to follow",
+"seguir"
+],
+[
+"어기다",
+"eogida",
+"to violate",
+"infringir"
+],
+[
+"위반하다",
+"wibanhada",
+"to violate",
+"infringir"
+],
+[
+"극복되다",
+"geukbokdoeda",
+"to be overcome",
+"ser superado"
+],
+[
+"뒷받침하다",
+"dwitbatchimhada",
+"to support",
+"respaldar"
+],
+[
+"앞세우다",
+"apseuda",
+"to put first",
+"anteponer"
+],
+[
+"외면하다",
+"oemyeonhada",
+"to turn away",
+"ignorar"
+],
+[
+"소홀히 하다",
+"soholhi hada",
+"to neglect",
+"descuidar"
+]
+],
+"형용사와 부사 9": [
+[
+"뚜렷이",
+"tturyeoti",
+"clearly",
+"claramente"
+],
+[
+"엄연하다",
+"eomyeonhada",
+"to be undeniable",
+"ser innegable"
+],
+[
+"막중하다",
+"makjunghada",
+"to be heavy (responsibility)",
+"ser enorme"
+],
+[
+"무분별하다",
+"mubunbyeolhada",
+"to be indiscriminate",
+"ser indiscriminado"
+],
+[
+"무책임하다",
+"muchaekimhada",
+"to be irresponsible",
+"ser irresponsable"
+],
+[
+"부당하다",
+"budanghada",
+"to be unjust",
+"ser injusto"
+],
+[
+"불합리하다",
+"bulhaprihada",
+"to be irrational",
+"ser irracional"
+],
+[
+"편향되다",
+"pyeonhyangdoeda",
+"to be biased",
+"estar sesgado"
+],
+[
+"한결같다",
+"hangyeolgatda",
+"to be constant",
+"ser constante"
+],
+[
+"꾸준하다",
+"kkujunhada",
+"to be steady",
+"ser constante"
+],
+[
+"유독",
+"yudok",
+"especially",
+"especialmente"
+],
+[
+"다름없다",
+"dareumeopsda",
+"to be no different",
+"no ser diferente"
+]
+]
+},
+"fill": [],
+"order": [],
+"situation": []
+}

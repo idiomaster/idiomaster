@@ -1,0 +1,566 @@
+{
+"level": "T4",
+"words": {
+"사회와 시사": [
+[
+"세력",
+"seryeok",
+"force / power",
+"la fuerza"
+],
+[
+"단체",
+"danche",
+"group / organization",
+"la organización"
+],
+[
+"기관",
+"gigwan",
+"institution",
+"la institución"
+],
+[
+"당국",
+"dangguk",
+"authorities",
+"las autoridades"
+],
+[
+"지방 자치",
+"jibang jachi",
+"local autonomy",
+"la autonomía local"
+],
+[
+"공무원",
+"gongmuwon",
+"civil servant",
+"el funcionario"
+],
+[
+"행정",
+"haengjeong",
+"administration",
+"la administración"
+],
+[
+"복지 제도",
+"bokji jedo",
+"welfare system",
+"el sistema de bienestar"
+],
+[
+"세대 차이",
+"sedae chai",
+"generation gap",
+"la brecha generacional"
+],
+[
+"핵가족",
+"haekgajok",
+"nuclear family",
+"la familia nuclear"
+],
+[
+"맞벌이",
+"matbeoli",
+"dual-income",
+"los dos ingresos"
+],
+[
+"육아",
+"yuka",
+"childcare",
+"la crianza"
+],
+[
+"양육",
+"yangyuk",
+"upbringing",
+"la crianza de los hijos"
+],
+[
+"노후",
+"nohu",
+"old age",
+"la vejez"
+],
+[
+"은퇴",
+"euntoe",
+"retirement",
+"la jubilación"
+],
+[
+"실직",
+"siljik",
+"job loss",
+"la pérdida de empleo"
+],
+[
+"소득 격차",
+"sodeuk gyeokcha",
+"income gap",
+"la brecha de ingresos"
+],
+[
+"빈부",
+"binbu",
+"rich and poor",
+"la riqueza y la pobreza"
+],
+[
+"이민",
+"imin",
+"immigration",
+"la inmigración"
+],
+[
+"외국인 근로자",
+"oegukin geunroja",
+"foreign worker",
+"el trabajador extranjero"
+],
+[
+"다문화 가정",
+"damunhwa gajeong",
+"multicultural family",
+"la familia multicultural"
+]
+],
+"경제와 소비": [
+[
+"물건값",
+"mulgeongaps",
+"price of goods",
+"el precio de los productos"
+],
+[
+"과소비",
+"gwasobi",
+"overspending",
+"el consumo excesivo"
+],
+[
+"충동구매",
+"chungdonggumae",
+"impulse buying",
+"la compra por impulso"
+],
+[
+"절약",
+"jeolyak",
+"saving",
+"el ahorro"
+],
+[
+"낭비",
+"nangbi",
+"waste",
+"el desperdicio"
+],
+[
+"할부",
+"halbu",
+"installment",
+"el pago a plazos"
+],
+[
+"현금",
+"hyeongeum",
+"cash",
+"el efectivo"
+],
+[
+"카드 결제",
+"kadeu gyeolje",
+"card payment",
+"el pago con tarjeta"
+],
+[
+"온라인 쇼핑",
+"onrain syoping",
+"online shopping",
+"las compras en línea"
+],
+[
+"배송",
+"baesong",
+"delivery",
+"el envío"
+],
+[
+"반품",
+"banpum",
+"return (of goods)",
+"la devolución"
+],
+[
+"환불",
+"hwanbul",
+"refund",
+"el reembolso"
+],
+[
+"품질",
+"pumjil",
+"quality",
+"la calidad"
+],
+[
+"상품",
+"sangpum",
+"product",
+"la mercancía"
+],
+[
+"브랜드",
+"beuraendeu",
+"brand",
+"la marca"
+],
+[
+"광고",
+"gwanggo",
+"advertisement",
+"la publicidad"
+],
+[
+"홍보",
+"hongbo",
+"promotion",
+"la promoción"
+],
+[
+"마케팅",
+"maketing",
+"marketing",
+"el marketing"
+]
+],
+"과학과 기술": [
+[
+"첨단",
+"cheomdan",
+"cutting-edge",
+"la vanguardia"
+],
+[
+"로봇",
+"robot",
+"robot",
+"el robot"
+],
+[
+"인터넷",
+"inteonet",
+"Internet",
+"el internet"
+],
+[
+"스마트폰",
+"seumateupon",
+"smartphone",
+"el teléfono inteligente"
+],
+[
+"앱",
+"aep",
+"app",
+"la aplicación"
+],
+[
+"플랫폼",
+"peulraetpom",
+"platform",
+"la plataforma"
+],
+[
+"데이터",
+"deiteo",
+"data",
+"los datos"
+],
+[
+"기계",
+"gigye",
+"machine",
+"la máquina"
+],
+[
+"장치",
+"jangchi",
+"device",
+"el dispositivo"
+],
+[
+"설비",
+"seolbi",
+"equipment",
+"el equipo"
+],
+[
+"공정",
+"gongjeong",
+"process",
+"el proceso"
+],
+[
+"원리",
+"wonri",
+"principle",
+"el principio"
+],
+[
+"방식",
+"bangsik",
+"method",
+"el método"
+],
+[
+"수단",
+"sudan",
+"means",
+"el medio"
+],
+[
+"과제",
+"gwaje",
+"task / assignment",
+"la tarea"
+]
+],
+"환경과 자연": [
+[
+"자연환경",
+"jayeonhwangyeong",
+"natural environment",
+"el medio natural"
+],
+[
+"기후 변화",
+"gihu byeonhwa",
+"climate change",
+"el cambio climático"
+],
+[
+"대기",
+"daegi",
+"atmosphere",
+"la atmósfera"
+],
+[
+"미세먼지",
+"misemeonji",
+"fine dust",
+"el polvo fino"
+],
+[
+"수질",
+"sujil",
+"water quality",
+"la calidad del agua"
+],
+[
+"폐기물",
+"pyegimul",
+"waste",
+"los residuos"
+],
+[
+"일회용품",
+"ilhoeyongpum",
+"disposable goods",
+"los artículos desechables"
+],
+[
+"친환경",
+"chinhwangyeong",
+"eco-friendly",
+"ecológico"
+],
+[
+"보호",
+"boho",
+"protection",
+"la protección"
+],
+[
+"멸종 위기",
+"myeoljong wigi",
+"endangered",
+"en peligro de extinción"
+],
+[
+"산림",
+"sanrim",
+"forest",
+"el bosque"
+],
+[
+"사막화",
+"samakhwa",
+"desertification",
+"la desertificación"
+],
+[
+"가뭄",
+"gamum",
+"drought",
+"la sequía"
+]
+],
+"동사 8": [
+[
+"고려하다",
+"goryeohada",
+"to consider",
+"considerar"
+],
+[
+"검토하다",
+"geomtohada",
+"to review",
+"examinar"
+],
+[
+"조사하다",
+"josahada",
+"to investigate",
+"investigar"
+],
+[
+"예측하다",
+"yecheukhada",
+"to predict",
+"predecir"
+],
+[
+"판단하다",
+"pandanhada",
+"to judge",
+"juzgar"
+],
+[
+"설정하다",
+"seoljeonghada",
+"to set",
+"establecer"
+],
+[
+"조정하다",
+"jojeonghada",
+"to adjust",
+"ajustar"
+],
+[
+"보완하다",
+"bowanhada",
+"to supplement",
+"complementar"
+],
+[
+"확대하다",
+"hwakdaehada",
+"to expand",
+"ampliar"
+],
+[
+"축소하다",
+"chuksohada",
+"to reduce",
+"reducir"
+],
+[
+"달성하다",
+"dalseonghada",
+"to achieve",
+"alcanzar"
+],
+[
+"실현하다",
+"silhyeonhada",
+"to realize",
+"realizar"
+],
+[
+"시도하다",
+"sidohada",
+"to attempt",
+"intentar"
+],
+[
+"극대화하다",
+"geukdaehwahada",
+"to maximize",
+"maximizar"
+]
+],
+"형용사와 표현 8": [
+[
+"확실하다",
+"hwaksilhada",
+"to be certain",
+"ser seguro"
+],
+[
+"불확실하다",
+"bulhwaksilhada",
+"to be uncertain",
+"ser incierto"
+],
+[
+"일정하다",
+"iljeonghada",
+"to be constant",
+"ser constante"
+],
+[
+"복합적이다",
+"bokhapjeokida",
+"to be complex",
+"ser complejo"
+],
+[
+"기본적이다",
+"gibonjeokida",
+"to be basic",
+"ser básico"
+],
+[
+"이상적이다",
+"isangjeokida",
+"to be ideal",
+"ser ideal"
+],
+[
+"현실적이다",
+"hyeonsiljeokida",
+"to be realistic",
+"ser realista"
+],
+[
+"객관적이다",
+"gaekgwanjeokida",
+"to be objective",
+"ser objetivo"
+],
+[
+"주관적이다",
+"jugwanjeokida",
+"to be subjective",
+"ser subjetivo"
+],
+[
+"일반적이다",
+"ilbanjeokida",
+"to be general",
+"ser general"
+]
+]
+},
+"fill": [],
+"order": [],
+"situation": []
+}

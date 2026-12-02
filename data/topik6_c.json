@@ -1,0 +1,488 @@
+{
+"level": "T6",
+"words": {
+"학술과 사회": [
+[
+"담론",
+"damron",
+"discourse",
+"el discurso"
+],
+[
+"패러다임",
+"paereodaim",
+"paradigm",
+"el paradigma"
+],
+[
+"관례",
+"gwanrye",
+"convention",
+"la costumbre"
+],
+[
+"규범",
+"gyubeom",
+"norm",
+"la norma"
+],
+[
+"현실",
+"hyeonsil",
+"reality",
+"la realidad"
+],
+[
+"괴리",
+"goeri",
+"gap / discrepancy",
+"la discrepancia"
+],
+[
+"균형",
+"gyunhyeong",
+"balance",
+"el equilibrio"
+],
+[
+"조화",
+"johwa",
+"harmony",
+"la armonía"
+],
+[
+"대립",
+"daerip",
+"opposition",
+"la oposición"
+],
+[
+"충돌",
+"chungdol",
+"collision / clash",
+"el choque"
+],
+[
+"상충",
+"sangchung",
+"conflict",
+"la contradicción"
+],
+[
+"공감",
+"gonggam",
+"empathy",
+"la empatía"
+],
+[
+"소통",
+"sotong",
+"communication",
+"la comunicación"
+],
+[
+"연대감",
+"yeondaegam",
+"sense of solidarity",
+"el sentimiento de solidaridad"
+],
+[
+"정당성",
+"jeongdangseong",
+"legitimacy",
+"la legitimidad"
+],
+[
+"합리성",
+"hapriseong",
+"rationality",
+"la racionalidad"
+],
+[
+"효율성",
+"hyoyulseong",
+"efficiency",
+"la eficiencia"
+],
+[
+"지속 가능성",
+"jisok ganeungseong",
+"sustainability",
+"la sostenibilidad"
+]
+],
+"경제와 제도": [
+[
+"시장 경제",
+"sijang gyeongje",
+"market economy",
+"la economía de mercado"
+],
+[
+"자유 무역",
+"jayu muyeok",
+"free trade",
+"el libre comercio"
+],
+[
+"보호 무역",
+"boho muyeok",
+"protectionism",
+"el proteccionismo"
+],
+[
+"재정",
+"jaejeong",
+"public finance",
+"las finanzas públicas"
+],
+[
+"조세",
+"jose",
+"taxation",
+"la tributación"
+],
+[
+"복지 국가",
+"bokji gukga",
+"welfare state",
+"el Estado de bienestar"
+],
+[
+"사회 안전망",
+"sahoe anjeonmang",
+"social safety net",
+"la red de seguridad social"
+],
+[
+"소득 재분배",
+"sodeuk jaebunbae",
+"income redistribution",
+"la redistribución de la renta"
+],
+[
+"노동 시장",
+"nodong sijang",
+"labor market",
+"el mercado laboral"
+],
+[
+"인적 자원",
+"injeok jawon",
+"human resources",
+"los recursos humanos"
+]
+],
+"과학과 윤리": [
+[
+"생명 윤리",
+"saengmyeong yunri",
+"bioethics",
+"la bioética"
+],
+[
+"복제",
+"bokje",
+"cloning",
+"la clonación"
+],
+[
+"유전자 변형",
+"yujeonja byeonhyeong",
+"genetic modification",
+"la modificación genética"
+],
+[
+"안락사",
+"anraksa",
+"euthanasia",
+"la eutanasia"
+],
+[
+"존엄성",
+"joneomseong",
+"dignity",
+"la dignidad"
+],
+[
+"배제",
+"baeje",
+"exclusion",
+"la exclusión"
+],
+[
+"약자",
+"yakja",
+"the weak",
+"los débiles"
+],
+[
+"소수자",
+"sosuja",
+"minority",
+"la minoría"
+]
+],
+"문학과 언어": [
+[
+"문체",
+"munche",
+"style",
+"el estilo"
+],
+[
+"묘사",
+"myosa",
+"description",
+"la descripción"
+],
+[
+"서술",
+"seosul",
+"narration",
+"la narración"
+],
+[
+"화자",
+"hwaja",
+"speaker / narrator",
+"el narrador"
+],
+[
+"어조",
+"eojo",
+"tone",
+"el tono"
+],
+[
+"함축",
+"hamchuk",
+"implication",
+"la implicación"
+],
+[
+"여운",
+"yeoun",
+"lingering effect",
+"el resquicio"
+],
+[
+"묘미",
+"myomi",
+"charm",
+"el encanto"
+],
+[
+"관용구",
+"gwanyonggu",
+"idiom",
+"la expresión idiomática"
+],
+[
+"속담",
+"sokdam",
+"proverb",
+"el refrán"
+],
+[
+"한자어",
+"hanjaeo",
+"Sino-Korean word",
+"la palabra sinocoreana"
+],
+[
+"외래어",
+"oeraeeo",
+"loanword",
+"el préstamo lingüístico"
+]
+],
+"동사 10": [
+[
+"꼬집다",
+"kkojipda",
+"to pinch / point out",
+"criticar con precisión"
+],
+[
+"규탄하다",
+"gyutanhada",
+"to denounce",
+"condenar"
+],
+[
+"옹호하다",
+"onghohada",
+"to defend",
+"defender"
+],
+[
+"반박하다",
+"banbakhada",
+"to refute",
+"refutar"
+],
+[
+"수긍하다",
+"sugeunghada",
+"to concede",
+"asentir"
+],
+[
+"납득하다",
+"napdeukhada",
+"to be convinced",
+"convencerse"
+],
+[
+"역설하다",
+"yeokseolhada",
+"to stress",
+"recalcar"
+],
+[
+"도외시하다",
+"dooesihada",
+"to disregard",
+"desatender"
+],
+[
+"아우르다",
+"aureuda",
+"to encompass",
+"abarcar"
+],
+[
+"꿰뚫다",
+"kkwettulhda",
+"to penetrate",
+"penetrar"
+],
+[
+"일깨우다",
+"ilkkaeuda",
+"to awaken",
+"despertar"
+],
+[
+"북돋우다",
+"bukdotuda",
+"to encourage",
+"fomentar"
+],
+[
+"가로막다",
+"garomakda",
+"to obstruct",
+"obstruir"
+],
+[
+"맞닥뜨리다",
+"matdaktteurida",
+"to come across",
+"toparse con"
+]
+],
+"형용사와 부사 10": [
+[
+"가당치 않다",
+"gadangchi anhda",
+"to be preposterous",
+"ser descabellado"
+],
+[
+"무색하다",
+"musaekhada",
+"to be put to shame",
+"quedar en nada"
+],
+[
+"엉성하다",
+"eongseonghada",
+"to be flimsy",
+"ser endeble"
+],
+[
+"막연하다",
+"makyeonhada",
+"to be vague",
+"ser vago"
+],
+[
+"생소하다",
+"saengsohada",
+"to be unfamiliar",
+"ser desconocido"
+],
+[
+"이례적이다",
+"iryejeokida",
+"to be unusual",
+"ser inusual"
+],
+[
+"첨예하다",
+"cheomyehada",
+"to be sharp / acute",
+"ser agudo"
+],
+[
+"치열하다",
+"chiyeolhada",
+"to be fierce",
+"ser feroz"
+],
+[
+"참담하다",
+"chamdamhada",
+"to be dismal",
+"ser desolador"
+],
+[
+"애매하다",
+"aemaehada",
+"to be ambiguous",
+"ser ambiguo"
+],
+[
+"섣불리",
+"seotbulri",
+"rashly",
+"a la ligera"
+],
+[
+"다분히",
+"dabunhi",
+"largely",
+"en gran parte"
+],
+[
+"자칫",
+"jachit",
+"by mistake",
+"por poco"
+],
+[
+"오죽",
+"ojuk",
+"how much more",
+"cuánto más"
+],
+[
+"애초에",
+"aechoe",
+"originally",
+"en un principio"
+],
+[
+"결코",
+"gyeolko",
+"never",
+"jamás"
+]
+]
+},
+"fill": [],
+"order": [],
+"situation": []
+}

@@ -1,0 +1,662 @@
+{
+"level": "T3",
+"words": {
+"직장과 업무": [
+[
+"출근길",
+"chulgeungil",
+"commute to work",
+"el camino al trabajo"
+],
+[
+"회식",
+"hoesik",
+"company dinner",
+"la cena de empresa"
+],
+[
+"기획",
+"gihoek",
+"planning",
+"la planificación"
+],
+[
+"보고서",
+"bogoseo",
+"report",
+"el informe"
+],
+[
+"기한",
+"gihan",
+"deadline",
+"el plazo"
+],
+[
+"마감",
+"magam",
+"deadline",
+"el cierre"
+],
+[
+"일정",
+"iljeong",
+"schedule",
+"el calendario"
+],
+[
+"회의록",
+"hoeuirok",
+"meeting minutes",
+"el acta"
+],
+[
+"거래처",
+"georaecheo",
+"client company",
+"el cliente comercial"
+],
+[
+"계약서",
+"gyeyakseo",
+"contract document",
+"el contrato escrito"
+],
+[
+"견적",
+"gyeonjeok",
+"estimate",
+"el presupuesto estimado"
+],
+[
+"신입 사원",
+"sinip sawon",
+"new employee",
+"el nuevo empleado"
+],
+[
+"퇴사",
+"toesa",
+"resignation",
+"la renuncia"
+],
+[
+"이직",
+"ijik",
+"changing jobs",
+"el cambio de empleo"
+],
+[
+"정규직",
+"jeonggyujik",
+"regular employee",
+"el empleado fijo"
+],
+[
+"아르바이트",
+"areubaiteu",
+"part-time job",
+"el trabajo a tiempo parcial"
+],
+[
+"수당",
+"sudang",
+"allowance",
+"el complemento salarial"
+],
+[
+"복지",
+"bokji",
+"welfare",
+"el bienestar"
+],
+[
+"근무",
+"geunmu",
+"work duty",
+"el trabajo"
+],
+[
+"교대",
+"gyodae",
+"shift change",
+"el cambio de turno"
+]
+],
+"학교와 공부": [
+[
+"입시",
+"ipsi",
+"entrance exam",
+"el examen de ingreso"
+],
+[
+"대학교",
+"daehakgyo",
+"university",
+"la universidad"
+],
+[
+"대학원",
+"daehakwon",
+"graduate school",
+"el posgrado"
+],
+[
+"신입생",
+"sinipsaeng",
+"freshman",
+"el estudiante de primer año"
+],
+[
+"졸업생",
+"joleopsaeng",
+"graduate",
+"el graduado"
+],
+[
+"기숙사",
+"gisuksa",
+"dormitory",
+"el dormitorio estudiantil"
+],
+[
+"동아리",
+"dongari",
+"club",
+"el club estudiantil"
+],
+[
+"출석",
+"chulseok",
+"attendance",
+"la asistencia"
+],
+[
+"결석",
+"gyeolseok",
+"absence",
+"la ausencia"
+],
+[
+"지각",
+"jigak",
+"lateness",
+"el retraso"
+],
+[
+"복습",
+"bokseup",
+"review",
+"el repaso"
+],
+[
+"예습",
+"yeseup",
+"preview",
+"la preparación previa"
+],
+[
+"암기",
+"amgi",
+"memorization",
+"la memorización"
+],
+[
+"요약",
+"yoyak",
+"summary",
+"el resumen"
+],
+[
+"참고",
+"chamgo",
+"reference",
+"la referencia"
+],
+[
+"질문",
+"jilmun",
+"question",
+"la pregunta"
+],
+[
+"답",
+"dap",
+"answer",
+"la respuesta"
+],
+[
+"정답",
+"jeongdap",
+"correct answer",
+"la respuesta correcta"
+],
+[
+"오답",
+"odap",
+"wrong answer",
+"la respuesta incorrecta"
+]
+],
+"건강과 생활": [
+[
+"식습관",
+"sikseupgwan",
+"eating habits",
+"los hábitos alimenticios"
+],
+[
+"다이어트",
+"daieoteu",
+"diet",
+"la dieta"
+],
+[
+"체중",
+"chejung",
+"body weight",
+"el peso corporal"
+],
+[
+"근육",
+"geunyuk",
+"muscle",
+"el músculo"
+],
+[
+"관절",
+"gwanjeol",
+"joint",
+"la articulación"
+],
+[
+"피부",
+"pibu",
+"skin",
+"la piel"
+],
+[
+"눈병",
+"nunbyeong",
+"eye disease",
+"la enfermedad ocular"
+],
+[
+"알레르기",
+"alrereugi",
+"allergy",
+"la alergia"
+],
+[
+"소화",
+"sohwa",
+"digestion",
+"la digestión"
+],
+[
+"불면증",
+"bulmyeonjeung",
+"insomnia",
+"el insomnio"
+],
+[
+"통증",
+"tongjeung",
+"pain",
+"el dolor"
+],
+[
+"응급실",
+"eunggeupsil",
+"emergency room",
+"la sala de urgencias"
+],
+[
+"진료",
+"jinryo",
+"medical treatment",
+"la consulta médica"
+],
+[
+"입원",
+"ipwon",
+"hospitalization",
+"la hospitalización"
+],
+[
+"퇴원",
+"toewon",
+"discharge",
+"el alta hospitalaria"
+],
+[
+"회복",
+"hoebok",
+"recovery",
+"la recuperación"
+],
+[
+"부작용",
+"bujakyong",
+"side effect",
+"el efecto secundario"
+]
+],
+"사회와 뉴스": [
+[
+"범죄",
+"beomjoe",
+"crime",
+"el delito"
+],
+[
+"경찰",
+"gyeongchal",
+"police",
+"la policía"
+],
+[
+"소방관",
+"sobanggwan",
+"firefighter",
+"el bombero"
+],
+[
+"신고",
+"singo",
+"report (to authorities)",
+"la denuncia"
+],
+[
+"피해",
+"pihae",
+"damage",
+"el daño"
+],
+[
+"가해자",
+"gahaeja",
+"perpetrator",
+"el agresor"
+],
+[
+"피해자",
+"pihaeja",
+"victim",
+"la víctima"
+],
+[
+"목격자",
+"mokgyeokja",
+"witness",
+"el testigo"
+],
+[
+"안전",
+"anjeon",
+"safety",
+"la seguridad"
+],
+[
+"위험",
+"wiheom",
+"danger",
+"el peligro"
+],
+[
+"화재",
+"hwajae",
+"fire",
+"el incendio"
+],
+[
+"교통사고",
+"gyotongsago",
+"traffic accident",
+"el accidente de tráfico"
+],
+[
+"재난",
+"jaenan",
+"disaster",
+"el desastre"
+],
+[
+"구조",
+"gujo",
+"rescue",
+"el rescate"
+],
+[
+"복구",
+"bokgu",
+"restoration",
+"la restauración"
+]
+],
+"생활 표현 동사": [
+[
+"알아보다",
+"alaboda",
+"to find out",
+"averiguar"
+],
+[
+"알아듣다",
+"aladeutda",
+"to understand (by hearing)",
+"entender"
+],
+[
+"따라하다",
+"ttarahada",
+"to follow / imitate",
+"imitar"
+],
+[
+"받아들이다",
+"batadeulida",
+"to accept",
+"aceptar"
+],
+[
+"돌아보다",
+"dolaboda",
+"to look back",
+"mirar atrás"
+],
+[
+"살펴보다",
+"salpyeoboda",
+"to examine",
+"examinar"
+],
+[
+"둘러보다",
+"dulreoboda",
+"to look around",
+"echar un vistazo"
+],
+[
+"지켜보다",
+"jikyeoboda",
+"to watch over",
+"observar"
+],
+[
+"넘어지다",
+"neomeojida",
+"to fall down",
+"caerse"
+],
+[
+"쓰러지다",
+"sseureojida",
+"to collapse",
+"desplomarse"
+],
+[
+"부딪히다",
+"budithida",
+"to bump into",
+"chocar"
+],
+[
+"놀라다",
+"nolrada",
+"to be surprised",
+"sorprenderse"
+],
+[
+"당황하다",
+"danghwanghada",
+"to be flustered",
+"desconcertarse"
+],
+[
+"실수하다",
+"silsuhada",
+"to make a mistake",
+"equivocarse"
+],
+[
+"반성하다",
+"banseonghada",
+"to reflect on",
+"reflexionar"
+],
+[
+"용서하다",
+"yongseohada",
+"to forgive",
+"perdonar"
+],
+[
+"화해하다",
+"hwahaehada",
+"to reconcile",
+"reconciliarse"
+],
+[
+"다투다",
+"datuda",
+"to quarrel",
+"discutir"
+],
+[
+"헤어지다",
+"heeojida",
+"to break up / part",
+"separarse"
+],
+[
+"사귀다",
+"sagwida",
+"to date / make friends",
+"salir con / hacer amigos"
+]
+],
+"형용사와 상태": [
+[
+"조심스럽다",
+"josimseureopda",
+"to be careful",
+"ser cuidadoso"
+],
+[
+"자랑스럽다",
+"jarangseureopda",
+"to be proud",
+"sentirse orgulloso"
+],
+[
+"고맙다",
+"gomapda",
+"to be thankful",
+"ser agradecido"
+],
+[
+"미안하다",
+"mianhada",
+"to be sorry",
+"sentirlo"
+],
+[
+"안타깝다",
+"antakkapda",
+"to be regrettable",
+"ser lamentable"
+],
+[
+"답답하다",
+"dapdaphada",
+"to be frustrated / stuffy",
+"sentirse agobiado"
+],
+[
+"지루하다",
+"jiruhada",
+"to be boring",
+"ser aburrido"
+],
+[
+"흥미롭다",
+"heungmiropda",
+"to be interesting",
+"ser interesante"
+],
+[
+"신기하다",
+"singihada",
+"to be amazing",
+"ser asombroso"
+],
+[
+"이상하다",
+"isanghada",
+"to be strange",
+"ser extraño"
+],
+[
+"자세하다",
+"jasehada",
+"to be detailed",
+"ser detallado"
+],
+[
+"어렵지 않다",
+"eoryeopji anhda",
+"to be not difficult",
+"no ser difícil"
+],
+[
+"독특하다",
+"dokteukhada",
+"to be unique",
+"ser único"
+],
+[
+"화려하다",
+"hwaryeohada",
+"to be splendid",
+"ser vistoso"
+],
+[
+"소박하다",
+"sobakhada",
+"to be simple / modest",
+"ser sencillo"
+],
+[
+"튼튼하다",
+"teunteunhada",
+"to be sturdy",
+"ser robusto"
+]
+]
+},
+"fill": [],
+"order": [],
+"situation": []
+}
