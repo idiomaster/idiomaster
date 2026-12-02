@@ -39,10 +39,28 @@
 "el ancho / horizontal"
 ],
 [
+"가로등",
+"garodeung",
+"street light",
+"la farola"
+],
+[
 "가르다",
 "gareuda",
 "to divide / split",
 "dividir"
+],
+[
+"가만있다",
+"gamanitda",
+"to stay still",
+"quedarse quieto"
+],
+[
+"가스레인지",
+"gaseureinji",
+"gas stove",
+"la cocina de gas"
 ],
 [
 "가입",
@@ -57,16 +75,40 @@
 "el afiliado"
 ],
 [
+"가전제품",
+"gajeonjepum",
+"home appliance",
+"el electrodoméstico"
+],
+[
+"가정주부",
+"gajeongjubu",
+"housewife",
+"el ama de casa"
+],
+[
 "가져다주다",
 "gajyeodajuda",
 "to bring to",
 "llevar a"
 ],
 [
+"가톨릭",
+"gatolrik",
+"Catholic",
+"el catolicismo"
+],
+[
 "각오",
 "gako",
 "resolution",
 "la determinación"
+],
+[
+"각자",
+"gakja",
+"each person",
+"cada uno"
 ],
 [
 "간",
@@ -99,6 +141,18 @@
 "indirecto"
 ],
 [
+"간지럽다",
+"ganjireopda",
+"to be ticklish",
+"dar cosquillas"
+],
+[
+"간편하다",
+"ganpyeonhada",
+"to be convenient",
+"ser práctico"
+],
+[
 "간혹",
 "ganhok",
 "occasionally",
@@ -109,6 +163,12 @@
 "galrajida",
 "to split",
 "dividirse"
+],
+[
+"갈수록",
+"galsurok",
+"more and more",
+"cada vez más"
 ],
 [
 "갈증",
@@ -135,6 +195,12 @@
 "conmovedor"
 ],
 [
+"감상문",
+"gamsangmun",
+"impression essay",
+"el comentario"
+],
+[
 "감싸다",
 "gamssada",
 "to wrap / cover",
@@ -151,6 +217,18 @@
 "gamhi",
 "dare",
 "osar"
+],
+[
+"갑작스럽다",
+"gapjakseureopda",
+"to be sudden",
+"ser repentino"
+],
+[
+"강사",
+"gangsa",
+"lecturer",
+"el instructor"
 ],
 [
 "강수량",
@@ -195,6 +273,18 @@
 "equipar"
 ],
 [
+"개구리",
+"gaeguri",
+"frog",
+"la rana"
+],
+[
+"개나리",
+"gaenari",
+"forsythia",
+"la forsitia"
+],
+[
 "개다",
 "gaeda",
 "to clear up",
@@ -237,6 +327,12 @@
 "objetivo"
 ],
 [
+"거꾸로",
+"geokkuro",
+"upside down",
+"al revés"
+],
+[
 "거대",
 "geodae",
 "enormity",
@@ -265,6 +361,30 @@
 "geojit",
 "lie",
 "la mentira"
+],
+[
+"걱정스럽다",
+"geokjeongseureopda",
+"to be worrisome",
+"ser preocupante"
+],
+[
+"건널목",
+"geonneolmok",
+"crossing",
+"el cruce"
+],
+[
+"건네주다",
+"geonnejuda",
+"to hand over",
+"pasar"
+],
+[
+"건드리다",
+"geondeurida",
+"to touch",
+"tocar"
 ],
 [
 "건설",
@@ -321,10 +441,28 @@
 "la publicación"
 ],
 [
+"게시판",
+"gesipan",
+"bulletin board",
+"el tablón"
+],
+[
+"겨울철",
+"gyeoulcheol",
+"winter season",
+"el invierno"
+],
+[
 "격려",
 "gyeokryeo",
 "encouragement",
 "el ánimo"
+],
+[
+"견학",
+"gyeonhak",
+"field trip",
+"la visita de estudio"
 ],
 [
 "결론",
@@ -351,6 +489,12 @@
 "la combinación"
 ],
 [
+"결혼식장",
+"gyeolhonsikjang",
+"wedding hall",
+"el salón de bodas"
+],
+[
 "겸손",
 "gyeomson",
 "humility",
@@ -373,6 +517,24 @@
 "gyeonggo",
 "warning",
 "la advertencia"
+],
+[
+"경기장",
+"gyeonggijang",
+"stadium",
+"el estadio"
+],
+[
+"경복궁",
+"gyeongbokgung",
+"Gyeongbokgung",
+"Gyeongbokgung"
+],
+[
+"경비실",
+"gyeongbisil",
+"guard room",
+"la garita de seguridad"
 ],
 [
 "경영",
@@ -429,6 +591,12 @@
 "la calculadora"
 ],
 [
+"계산대",
+"gyesandae",
+"checkout counter",
+"la caja"
+],
+[
 "계약금",
 "gyeyakgeum",
 "down payment",
@@ -441,10 +609,22 @@
 "la clase social"
 ],
 [
+"고급스럽다",
+"gogeupseureopda",
+"to be luxurious",
+"ser lujoso"
+],
+[
 "고독",
 "godok",
 "loneliness",
 "la soledad"
+],
+[
+"고등어",
+"godeungeo",
+"mackerel",
+"la caballa"
 ],
 [
 "고려",
@@ -453,10 +633,22 @@
 "la consideración"
 ],
 [
+"고마워하다",
+"gomawohada",
+"to be thankful",
+"agradecer"
+],
+[
 "고백",
 "gobaek",
 "confession",
 "la confesión"
+],
+[
+"고소하다",
+"gosohada",
+"to be nutty / savory",
+"ser sabroso"
 ],
 [
 "고속",
@@ -477,6 +669,12 @@
 "propio"
 ],
 [
+"고장",
+"gojang",
+"breakdown",
+"la avería"
+],
+[
 "고전",
 "gojeon",
 "classic",
@@ -489,10 +687,22 @@
 "la fijación"
 ],
 [
+"고춧가루",
+"gochutgaru",
+"chili powder",
+"el chile en polvo"
+],
+[
 "고층",
 "gocheung",
 "high floor",
 "el piso alto"
+],
+[
+"고통스럽다",
+"gotongseureopda",
+"to be painful",
+"ser doloroso"
 ],
 [
 "곡식",
@@ -513,16 +723,40 @@
 "ser recto"
 ],
 [
+"곧바로",
+"gotbaro",
+"immediately",
+"inmediatamente"
+],
+[
+"곧이어",
+"gotieo",
+"right after",
+"enseguida"
+],
+[
 "곧잘",
 "gotjal",
 "often",
 "con frecuencia"
 ],
 [
+"곧장",
+"gotjang",
+"straight",
+"directamente"
+],
+[
 "골고루",
 "golgoru",
 "evenly",
 "por igual"
+],
+[
+"골목길",
+"golmokgil",
+"alley road",
+"la callejuela"
 ],
 [
 "공간",
@@ -541,6 +775,12 @@
 "gonggyeok",
 "attack",
 "el ataque"
+],
+[
+"공과금",
+"gonggwageum",
+"utility bills",
+"las facturas de servicios"
 ],
 [
 "공동",
@@ -591,6 +831,12 @@
 "lo común"
 ],
 [
+"공통점",
+"gongtongjeom",
+"common point",
+"el punto en común"
+],
+[
 "공해",
 "gonghae",
 "pollution",
@@ -633,16 +879,58 @@
 "el jefe de sección / la exageración"
 ],
 [
+"과학자",
+"gwahakja",
+"scientist",
+"el científico"
+],
+[
+"과학적",
+"gwahakjeok",
+"scientific",
+"científico"
+],
+[
+"관계없다",
+"gwangyeeopsda",
+"to be irrelevant",
+"no tener relación"
+],
+[
+"관계없이",
+"gwangyeeopsi",
+"regardless",
+"sin importar"
+],
+[
+"관계있다",
+"gwangyeitda",
+"to be related",
+"estar relacionado"
+],
+[
 "관계자",
 "gwangyeja",
 "person concerned",
 "la persona involucrada"
 ],
 [
+"관람객",
+"gwanramgaek",
+"visitor",
+"el visitante"
+],
+[
 "관련",
 "gwanryeon",
 "relation",
 "la relación"
+],
+[
+"관심사",
+"gwansimsa",
+"interest",
+"el interés"
 ],
 [
 "관찰",
@@ -657,10 +945,28 @@
 "la escena"
 ],
 [
+"괴로움",
+"goeroum",
+"suffering",
+"el sufrimiento"
+],
+[
+"괴로워하다",
+"goerowohada",
+"to suffer",
+"sufrir"
+],
+[
 "괴롭히다",
 "goerophida",
 "to bother",
 "molestar"
+],
+[
+"굉장하다",
+"goengjanghada",
+"to be tremendous",
+"ser enorme"
 ],
 [
 "교류",
@@ -693,6 +999,18 @@
 "el gasto en educación"
 ],
 [
+"교육자",
+"gyoyukja",
+"educator",
+"el educador"
+],
+[
+"교장",
+"gyojang",
+"principal",
+"el director de escuela"
+],
+[
 "교재",
 "gyojae",
 "teaching material",
@@ -711,6 +1029,12 @@
 "el medio de transporte"
 ],
 [
+"교통편",
+"gyotongpyeon",
+"transportation",
+"el transporte"
+],
+[
 "구경거리",
 "gugyeonggeori",
 "spectacle",
@@ -727,6 +1051,12 @@
 "gubyeol",
 "distinction",
 "la distinción"
+],
+[
+"구부리다",
+"guburida",
+"to bend",
+"doblar"
 ],
 [
 "구분",
@@ -759,6 +1089,12 @@
 "la restricción"
 ],
 [
+"구수하다",
+"gusuhada",
+"to be savory",
+"ser sabroso"
+],
+[
 "구입",
 "guip",
 "purchase",
@@ -771,10 +1107,28 @@
 "concreto"
 ],
 [
+"국경일",
+"gukgyeongil",
+"national holiday",
+"la fiesta nacional"
+],
+[
+"국내선",
+"guknaeseon",
+"domestic flight",
+"el vuelo nacional"
+],
+[
 "국립",
 "gukrip",
 "national",
 "nacional"
+],
+[
+"국제결혼",
+"gukjegyeolhon",
+"international marriage",
+"el matrimonio internacional"
 ],
 [
 "국제선",
@@ -787,6 +1141,12 @@
 "gukjehwa",
 "internationalization",
 "la internacionalización"
+],
+[
+"국화",
+"gukhwa",
+"chrysanthemum",
+"el crisantemo"
 ],
 [
 "군대",
@@ -855,10 +1215,28 @@
 "la escala"
 ],
 [
+"규칙적",
+"gyuchikjeok",
+"regular",
+"regular"
+],
+[
+"그나마",
+"geunama",
+"at least",
+"al menos"
+],
+[
 "그늘",
 "geuneul",
 "shade",
 "la sombra"
+],
+[
+"그다지",
+"geudaji",
+"not very",
+"no demasiado"
 ],
 [
 "그래도",
@@ -873,10 +1251,70 @@
 "el gráfico"
 ],
 [
+"그럭저럭",
+"geureokjeoreok",
+"somehow",
+"más o menos"
+],
+[
+"그런대로",
+"geureondaero",
+"passably",
+"pasable"
+],
+[
+"그렇지",
+"geureotji",
+"right",
+"cierto"
+],
+[
+"그리움",
+"geurium",
+"longing",
+"la añoranza"
+],
+[
+"그림자",
+"geurimja",
+"shadow",
+"la sombra"
+],
+[
+"그림책",
+"geurimchaek",
+"picture book",
+"el libro ilustrado"
+],
+[
+"그만큼",
+"geumankeum",
+"that much",
+"tanto"
+],
+[
 "그만하다",
 "geumanhada",
 "to stop",
 "parar"
+],
+[
+"그야말로",
+"geuyamalro",
+"truly",
+"realmente"
+],
+[
+"그제야",
+"geujeya",
+"only then",
+"solo entonces"
+],
+[
+"그토록",
+"geutorok",
+"so much",
+"tanto"
 ],
 [
 "극복",
@@ -939,10 +1377,52 @@
 "el aparato / la organización"
 ],
 [
+"기념일",
+"ginyeomil",
+"anniversary",
+"el aniversario"
+],
+[
+"기념품",
+"ginyeompum",
+"souvenir",
+"el recuerdo"
+],
+[
+"기독교",
+"gidokgyo",
+"Christianity",
+"el cristianismo"
+],
+[
+"기말시험",
+"gimalsiheom",
+"final exam",
+"el examen final"
+],
+[
 "기반",
 "giban",
 "foundation",
 "la base"
+],
+[
+"기본적",
+"gibonjeok",
+"basic",
+"básico"
+],
+[
+"기술자",
+"gisulja",
+"engineer / technician",
+"el técnico"
+],
+[
+"기억력",
+"gieokryeok",
+"memory (ability)",
+"la memoria"
 ],
 [
 "기업가",
@@ -963,16 +1443,40 @@
 "inclinar"
 ],
 [
+"기적",
+"gijeok",
+"miracle",
+"el milagro"
+],
+[
 "기존",
 "gijon",
 "existing",
 "existente"
 ],
 [
+"기지개",
+"gijigae",
+"stretch",
+"el estiramiento"
+],
+[
 "긴급",
 "gingeup",
 "emergency",
 "la urgencia"
+],
+[
+"까다롭다",
+"kkadaropda",
+"to be picky",
+"ser exigente"
+],
+[
+"깔끔하다",
+"kkalkkeumhada",
+"to be neat",
+"ser pulcro"
 ],
 [
 "깔다",
@@ -987,10 +1491,40 @@
 "extenderse"
 ],
 [
+"깜깜하다",
+"kkamkkamhada",
+"to be pitch dark",
+"estar muy oscuro"
+],
+[
+"깜박하다",
+"kkambakhada",
+"to forget for a moment",
+"olvidar un momento"
+],
+[
+"깨뜨리다",
+"kkaetteurida",
+"to break",
+"romper"
+],
+[
+"깨어나다",
+"kkaeeonada",
+"to wake up",
+"despertar"
+],
+[
 "꺾다",
 "kkeokkda",
 "to break / bend",
 "romper"
+],
+[
+"꼼꼼하다",
+"kkomkkomhada",
+"to be meticulous",
+"ser meticuloso"
 ],
 [
 "꼽다",
@@ -1017,6 +1551,12 @@
 "clavarse"
 ],
 [
+"꽃무늬",
+"kkotmunui",
+"floral pattern",
+"el estampado de flores"
+],
+[
 "꾸리다",
 "kkurida",
 "to pack / manage",
@@ -1027,6 +1567,18 @@
 "kkulhda",
 "to kneel",
 "arrodillarse"
+],
+[
+"끄덕이다",
+"kkeudeokida",
+"to nod",
+"asentir"
+],
+[
+"끊어지다",
+"kkeunheojida",
+"to be severed",
+"romperse"
 ],
 [
 "끊임없다",
@@ -1047,6 +1599,18 @@
 "atraer"
 ],
 [
+"끌어안다",
+"kkeuleoanda",
+"to embrace",
+"abrazar"
+],
+[
+"끼어들다",
+"kkieodeulda",
+"to cut in",
+"entrometerse"
+],
+[
 "끼치다",
 "kkichida",
 "to cause / inflict",
@@ -1059,16 +1623,124 @@
 "a su manera"
 ],
 [
+"나무라다",
+"namurada",
+"to scold",
+"regañar"
+],
+[
+"나뭇가지",
+"namutgaji",
+"branch",
+"la rama"
+],
+[
+"나뭇잎",
+"namutip",
+"leaf",
+"la hoja"
+],
+[
+"나빠지다",
+"nappajida",
+"to get worse",
+"empeorar"
+],
+[
+"나아가다",
+"naagada",
+"to move forward",
+"avanzar"
+],
+[
+"나아지다",
+"naajida",
+"to get better",
+"mejorar"
+],
+[
+"나이프",
+"naipeu",
+"knife",
+"el cuchillo"
+],
+[
+"나타내다",
+"natanaeda",
+"to show",
+"mostrar"
+],
+[
 "난처하다",
 "nancheohada",
 "to be awkward",
 "estar en un aprieto"
 ],
 [
+"날아가다",
+"nalagada",
+"to fly away",
+"volar"
+],
+[
+"날아다니다",
+"naladanida",
+"to fly around",
+"revolotear"
+],
+[
+"날아오다",
+"nalaoda",
+"to fly in",
+"venir volando"
+],
+[
+"날카롭다",
+"nalkaropda",
+"to be sharp",
+"ser afilado"
+],
+[
+"내다보다",
+"naedaboda",
+"to look out",
+"mirar hacia fuera"
+],
+[
+"내려놓다",
+"naeryeonotda",
+"to put down",
+"dejar"
+],
+[
+"내려다보다",
+"naeryeodaboda",
+"to look down",
+"mirar hacia abajo"
+],
+[
 "내려앉다",
 "naeryeoanjda",
 "to sink down",
 "hundirse"
+],
+[
+"내버리다",
+"naebeorida",
+"to throw away",
+"tirar"
+],
+[
+"내보내다",
+"naebonaeda",
+"to send out",
+"echar"
+],
+[
+"내성적",
+"naeseongjeok",
+"introverted",
+"introvertido"
 ],
 [
 "내세우다",
@@ -1095,16 +1767,118 @@
 "expulsar"
 ],
 [
+"내후년",
+"naehunyeon",
+"year after next",
+"dentro de dos años"
+],
+[
+"낼모레",
+"naelmore",
+"day after tomorrow",
+"pasado mañana"
+],
+[
 "냉정하다",
 "naengjeonghada",
 "to be cold-hearted",
 "ser frío"
 ],
 [
+"너그럽다",
+"neogeureopda",
+"to be generous",
+"ser indulgente"
+],
+[
+"너무나",
+"neomuna",
+"so much",
+"tanto"
+],
+[
+"넉넉하다",
+"neokneokhada",
+"to be ample",
+"ser abundante"
+],
+[
+"넓어지다",
+"neolbeojida",
+"to widen",
+"ensancharse"
+],
+[
+"넘겨주다",
+"neomgyeojuda",
+"to hand over",
+"entregar"
+],
+[
+"넘어가다",
+"neomeogada",
+"to cross over / be deceived",
+"pasar"
+],
+[
+"넘어뜨리다",
+"neomeotteurida",
+"to knock down",
+"derribar"
+],
+[
+"넘어서다",
+"neomeoseoda",
+"to surpass",
+"superar"
+],
+[
+"넘어오다",
+"neomeooda",
+"to come over",
+"pasar a este lado"
+],
+[
+"네티즌",
+"netijeun",
+"netizen",
+"el internauta"
+],
+[
 "노동자",
 "nodongja",
 "worker",
 "el trabajador"
+],
+[
+"노려보다",
+"noryeoboda",
+"to glare",
+"mirar con ira"
+],
+[
+"노선도",
+"noseondo",
+"route map",
+"el mapa de rutas"
+],
+[
+"노약자",
+"noyakja",
+"the elderly and weak",
+"las personas mayores y débiles"
+],
+[
+"노트북",
+"noteubuk",
+"laptop",
+"el portátil"
+],
+[
+"녹화",
+"nokhwa",
+"video recording",
+"la grabación de vídeo"
 ],
 [
 "논리적",
@@ -1125,10 +1899,76 @@
 "la polémica"
 ],
 [
+"놀이터",
+"noliteo",
+"playground",
+"el parque infantil"
+],
+[
+"농사",
+"nongsa",
+"farming",
+"la agricultura"
+],
+[
+"농사일",
+"nongsail",
+"farm work",
+"el trabajo agrícola"
+],
+[
+"농산물",
+"nongsanmul",
+"agricultural products",
+"los productos agrícolas"
+],
+[
 "농업",
 "nongeop",
 "agriculture",
 "la agricultura"
+],
+[
+"높아지다",
+"nopajida",
+"to rise",
+"subir"
+],
+[
+"높임말",
+"nopimmal",
+"honorific speech",
+"el lenguaje honorífico"
+],
+[
+"놓아두다",
+"notaduda",
+"to leave",
+"dejar"
+],
+[
+"눈동자",
+"nundongja",
+"pupil",
+"la pupila"
+],
+[
+"눈부시다",
+"nunbusida",
+"to be dazzling",
+"ser deslumbrante"
+],
+[
+"눈사람",
+"nunsaram",
+"snowman",
+"el muñeco de nieve"
+],
+[
+"눈싸움",
+"nunssaum",
+"snowball fight",
+"la pelea de bolas de nieve"
 ],
 [
 "눈치",
@@ -1143,10 +1983,28 @@
 "estar relajado"
 ],
 [
+"느끼하다",
+"neukkihada",
+"to be greasy",
+"ser empalagoso"
+],
+[
+"늘어나다",
+"neuleonada",
+"to increase",
+"aumentar"
+],
+[
 "늘어놓다",
 "neuleonotda",
 "to spread out",
 "esparcir"
+],
+[
+"늘어서다",
+"neuleoseoda",
+"to line up",
+"alinearse"
 ],
 [
 "늘이다",
@@ -1155,10 +2013,70 @@
 "alargar"
 ],
 [
+"늦가을",
+"neutgaeul",
+"late autumn",
+"el final del otoño"
+],
+[
+"늦겨울",
+"neutgyeoul",
+"late winter",
+"el final del invierno"
+],
+[
+"늦어지다",
+"neuteojida",
+"to be delayed",
+"retrasarse"
+],
+[
+"늦여름",
+"neutyeoreum",
+"late summer",
+"el final del verano"
+],
+[
+"다가가다",
+"dagagada",
+"to approach",
+"acercarse"
+],
+[
+"다가서다",
+"dagaseoda",
+"to step closer",
+"acercarse"
+],
+[
+"다가오다",
+"dagaoda",
+"to come near",
+"acercarse"
+],
+[
+"다녀가다",
+"danyeogada",
+"to visit and leave",
+"pasar por aquí"
+],
+[
 "다듬다",
 "dadeumda",
 "to trim / refine",
 "pulir"
+],
+[
+"다리미",
+"darimi",
+"iron",
+"la plancha"
+],
+[
+"다림질",
+"darimjil",
+"ironing",
+"el planchado"
 ],
 [
 "다수",
@@ -1167,10 +2085,28 @@
 "la mayoría"
 ],
 [
+"다운로드",
+"daunrodeu",
+"download",
+"la descarga"
+],
+[
 "다짐",
 "dajim",
 "resolution",
 "la promesa"
+],
+[
+"다행스럽다",
+"dahaengseureopda",
+"to be fortunate",
+"ser afortunado"
+],
+[
+"단계",
+"dangye",
+"stage",
+"la etapa"
 ],
 [
 "단기",
@@ -1179,10 +2115,22 @@
 "el corto plazo"
 ],
 [
+"단단하다",
+"dandanhada",
+"to be firm",
+"ser duro"
+],
+[
 "단독",
 "dandok",
 "sole",
 "único"
+],
+[
+"단발머리",
+"danbalmeori",
+"bobbed hair",
+"el pelo corto"
 ],
 [
 "단속",
@@ -1197,10 +2145,22 @@
 "ser pulcro"
 ],
 [
+"달라지다",
+"dalrajida",
+"to change",
+"cambiar"
+],
+[
 "달래다",
 "dalraeda",
 "to soothe",
 "calmar"
+],
+[
+"달려가다",
+"dalryeogada",
+"to run to",
+"correr hacia"
 ],
 [
 "달려들다",
@@ -1209,10 +2169,28 @@
 "abalanzarse"
 ],
 [
+"달려오다",
+"dalryeooda",
+"to come running",
+"venir corriendo"
+],
+[
 "달성",
 "dalseong",
 "achievement",
 "el logro"
+],
+[
+"달아나다",
+"dalanada",
+"to run away",
+"huir"
+],
+[
+"달콤하다",
+"dalkomhada",
+"to be sweet",
+"ser dulce"
 ],
 [
 "달하다",
@@ -1233,10 +2211,40 @@
 "el encargado"
 ],
 [
+"담백하다",
+"dambaekhada",
+"to be plain / light",
+"ser ligero"
+],
+[
 "답변",
 "dapbyeon",
 "reply",
 "la respuesta"
+],
+[
+"당당하다",
+"dangdanghada",
+"to be confident",
+"ser digno"
+],
+[
+"당분간",
+"dangbungan",
+"for the time being",
+"por el momento"
+],
+[
+"당연하다",
+"dangyeonhada",
+"to be natural",
+"ser natural"
+],
+[
+"당장",
+"dangjang",
+"right away",
+"ahora mismo"
 ],
 [
 "당하다",
@@ -1257,16 +2265,40 @@
 "a gran escala"
 ],
 [
+"대기업",
+"daegieop",
+"large corporation",
+"la gran empresa"
+],
+[
 "대다수",
 "daedasu",
 "great majority",
 "la gran mayoría"
 ],
 [
+"대단하다",
+"daedanhada",
+"to be great",
+"ser genial"
+],
+[
+"대도시",
+"daedosi",
+"big city",
+"la gran ciudad"
+],
+[
 "대비",
 "daebi",
 "preparation",
 "la preparación"
+],
+[
+"대사",
+"daesa",
+"lines (in a play)",
+"el diálogo"
 ],
 [
 "대상자",
@@ -1293,10 +2325,2176 @@
 "el público"
 ],
 [
+"대중가요",
+"daejunggayo",
+"popular music",
+"la música popular"
+],
+[
+"대중교통",
+"daejunggyotong",
+"public transport",
+"el transporte público"
+],
+[
+"대중문화",
+"daejungmunhwa",
+"pop culture",
+"la cultura popular"
+],
+[
 "대처",
 "daecheo",
 "coping",
 "el afrontamiento"
+],
+[
+"대청소",
+"daecheongso",
+"major cleaning",
+"la limpieza general"
+],
+[
+"대체로",
+"daechero",
+"generally",
+"en general"
+],
+[
+"대통령",
+"daetongryeong",
+"president",
+"el presidente"
+],
+[
+"대표적",
+"daepyojeok",
+"representative",
+"representativo"
+],
+[
+"대한민국",
+"daehanminguk",
+"Republic of Korea",
+"la República de Corea"
+],
+[
+"더구나",
+"deoguna",
+"moreover",
+"además"
+],
+[
+"더러워지다",
+"deoreowojida",
+"to get dirty",
+"ensuciarse"
+],
+[
+"더럽히다",
+"deoreophida",
+"to dirty",
+"ensuciar"
+],
+[
+"더불다",
+"deobulda",
+"to go along with",
+"acompañar"
+],
+[
+"더욱더",
+"deoukdeo",
+"even more",
+"aún más"
+],
+[
+"더욱이",
+"deouki",
+"furthermore",
+"es más"
+],
+[
+"덕택",
+"deoktaek",
+"thanks to",
+"gracias a"
+],
+[
+"덜다",
+"deolda",
+"to reduce",
+"reducir"
+],
+[
+"덧붙이다",
+"deotbutida",
+"to add (words)",
+"añadir"
+],
+[
+"덩어리",
+"deongeori",
+"lump",
+"el trozo"
+],
+[
+"도대체",
+"dodaeche",
+"on earth",
+"en el mundo"
+],
+[
+"도리어",
+"dorieo",
+"on the contrary",
+"al contrario"
+],
+[
+"도망가다",
+"domanggada",
+"to run away",
+"huir"
+],
+[
+"도망치다",
+"domangchida",
+"to flee",
+"escapar"
+],
+[
+"도무지",
+"domuji",
+"at all",
+"en absoluto"
+],
+[
+"도시락",
+"dosirak",
+"lunch box",
+"la fiambrera"
+],
+[
+"도입",
+"doip",
+"introduction",
+"la introducción"
+],
+[
+"도장",
+"dojang",
+"seal / stamp",
+"el sello"
+],
+[
+"독감",
+"dokgam",
+"flu",
+"la gripe"
+],
+[
+"독일어",
+"dokileo",
+"German language",
+"el alemán"
+],
+[
+"독자",
+"dokja",
+"reader",
+"el lector"
+],
+[
+"독하다",
+"dokhada",
+"to be strong / harsh",
+"ser fuerte"
+],
+[
+"돌려받다",
+"dolryeobatda",
+"to get back",
+"recibir de vuelta"
+],
+[
+"돌려보내다",
+"dolryeobonaeda",
+"to send back",
+"devolver"
+],
+[
+"돌아다니다",
+"doladanida",
+"to wander about",
+"andar"
+],
+[
+"돌아서다",
+"dolaseoda",
+"to turn around",
+"darse la vuelta"
+],
+[
+"동그라미",
+"donggeurami",
+"circle",
+"el círculo"
+],
+[
+"동그랗다",
+"donggeuratda",
+"to be round",
+"ser redondo"
+],
+[
+"동기",
+"donggi",
+"motive / classmate",
+"el motivo"
+],
+[
+"동남아",
+"dongnama",
+"Southeast Asia",
+"el sudeste asiático"
+],
+[
+"동서남북",
+"dongseonambuk",
+"north-south-east-west",
+"los cuatro puntos cardinales"
+],
+[
+"동양인",
+"dongyangin",
+"Asian person",
+"el asiático"
+],
+[
+"동영상",
+"dongyeongsang",
+"video clip",
+"el vídeo"
+],
+[
+"동의",
+"dongui",
+"agreement",
+"el acuerdo"
+],
+[
+"동일",
+"dongil",
+"sameness",
+"la igualdad"
+],
+[
+"동창회",
+"dongchanghoe",
+"alumni meeting",
+"la reunión de antiguos alumnos"
+],
+[
+"동포",
+"dongpo",
+"compatriot",
+"el compatriota"
+],
+[
+"동화책",
+"donghwachaek",
+"storybook",
+"el libro de cuentos"
+],
+[
+"되도록",
+"doedorok",
+"as much as possible",
+"en lo posible"
+],
+[
+"되돌리다",
+"doedolrida",
+"to return",
+"devolver"
+],
+[
+"되돌아가다",
+"doedolagada",
+"to go back",
+"volver"
+],
+[
+"되돌아오다",
+"doedolaoda",
+"to come back",
+"regresar"
+],
+[
+"되살리다",
+"doesalrida",
+"to revive",
+"revivir"
+],
+[
+"되살아나다",
+"doesalanada",
+"to come back to life",
+"revivir"
+],
+[
+"되풀이",
+"doepuli",
+"repetition",
+"la repetición"
+],
+[
+"두뇌",
+"dunoe",
+"brain / intellect",
+"el cerebro"
+],
+[
+"두드러지다",
+"dudeureojida",
+"to stand out",
+"destacar"
+],
+[
+"두드리다",
+"dudeurida",
+"to knock",
+"golpear"
+],
+[
+"두려움",
+"duryeoum",
+"fear",
+"el temor"
+],
+[
+"두려워하다",
+"duryeowohada",
+"to fear",
+"temer"
+],
+[
+"두르다",
+"dureuda",
+"to wrap around",
+"envolver"
+],
+[
+"두리번거리다",
+"duribeongeorida",
+"to look around",
+"mirar alrededor"
+],
+[
+"두통약",
+"dutongyak",
+"headache medicine",
+"el analgésico"
+],
+[
+"둘러싸다",
+"dulreossada",
+"to surround",
+"rodear"
+],
+[
+"둘러싸이다",
+"dulreossaida",
+"to be surrounded",
+"estar rodeado"
+],
+[
+"둘레",
+"dulre",
+"circumference",
+"el perímetro"
+],
+[
+"뒤늦다",
+"dwineutda",
+"to be belated",
+"ser tardío"
+],
+[
+"뒤따르다",
+"dwittareuda",
+"to follow",
+"seguir"
+],
+[
+"뒤떨어지다",
+"dwitteoleojida",
+"to fall behind",
+"quedarse atrás"
+],
+[
+"뒤지다",
+"dwijida",
+"to fall behind / search",
+"quedarse atrás / rebuscar"
+],
+[
+"뒷골목",
+"dwitgolmok",
+"back alley",
+"el callejón trasero"
+],
+[
+"뒷모습",
+"dwitmoseup",
+"rear view",
+"la espalda"
+],
+[
+"드나들다",
+"deunadeulda",
+"to go in and out",
+"entrar y salir"
+],
+[
+"드라이브",
+"deuraibeu",
+"drive",
+"el paseo en coche"
+],
+[
+"드라이어",
+"deuraieo",
+"hair dryer",
+"el secador"
+],
+[
+"드라이클리닝",
+"deuraikeulrining",
+"dry cleaning",
+"la limpieza en seco"
+],
+[
+"드러내다",
+"deureonaeda",
+"to reveal",
+"revelar"
+],
+[
+"드레스",
+"deureseu",
+"dress",
+"el vestido"
+],
+[
+"드물다",
+"deumulda",
+"to be rare",
+"ser raro"
+],
+[
+"든든하다",
+"deundeunhada",
+"to feel secure",
+"sentirse seguro"
+],
+[
+"들려오다",
+"deulryeooda",
+"to be heard",
+"oírse"
+],
+[
+"들려주다",
+"deulryeojuda",
+"to let someone hear",
+"contar"
+],
+[
+"들어서다",
+"deuleoseoda",
+"to enter",
+"entrar"
+],
+[
+"들어주다",
+"deuleojuda",
+"to listen to / grant",
+"escuchar / conceder"
+],
+[
+"들여다보다",
+"deulyeodaboda",
+"to look into",
+"asomarse"
+],
+[
+"등기",
+"deunggi",
+"registration",
+"el registro"
+],
+[
+"등록금",
+"deungrokgeum",
+"tuition",
+"la matrícula"
+],
+[
+"등록증",
+"deungrokjeung",
+"registration card",
+"la tarjeta de registro"
+],
+[
+"등산복",
+"deungsanbok",
+"hiking clothes",
+"la ropa de montaña"
+],
+[
+"등장",
+"deungjang",
+"appearance",
+"la aparición"
+],
+[
+"디자이너",
+"dijaineo",
+"designer",
+"el diseñador"
+],
+[
+"디지털",
+"dijiteol",
+"digital",
+"digital"
+],
+[
+"따라가다",
+"ttaragada",
+"to follow",
+"seguir"
+],
+[
+"따라다니다",
+"ttaradanida",
+"to follow around",
+"perseguir"
+],
+[
+"따라오다",
+"ttaraoda",
+"to come along",
+"venir detrás"
+],
+[
+"따로따로",
+"ttarottaro",
+"separately",
+"por separado"
+],
+[
+"따르릉",
+"ttareureung",
+"ring ring",
+"ring ring"
+],
+[
+"따지다",
+"ttajida",
+"to question / calculate",
+"cuestionar"
+],
+[
+"딱딱하다",
+"ttakttakhada",
+"to be hard / stiff",
+"ser duro"
+],
+[
+"땅바닥",
+"ttangbadak",
+"ground",
+"el suelo"
+],
+[
+"때때로",
+"ttaettaero",
+"sometimes",
+"a veces"
+],
+[
+"떠나가다",
+"tteonagada",
+"to leave",
+"marcharse"
+],
+[
+"떠나오다",
+"tteonaoda",
+"to leave (to here)",
+"dejar atrás"
+],
+[
+"떠오르다",
+"tteooreuda",
+"to rise / come to mind",
+"surgir"
+],
+[
+"떠올리다",
+"tteoolrida",
+"to recall",
+"recordar"
+],
+[
+"떨어뜨리다",
+"tteoleotteurida",
+"to drop",
+"dejar caer"
+],
+[
+"또다시",
+"ttodasi",
+"again",
+"de nuevo"
+],
+[
+"똑똑히",
+"ttokttokhi",
+"clearly",
+"claramente"
+],
+[
+"뚫리다",
+"ttulhrida",
+"to be pierced",
+"perforarse"
+],
+[
+"뛰어나오다",
+"ttwieonaoda",
+"to run out",
+"salir corriendo"
+],
+[
+"뛰어내리다",
+"ttwieonaerida",
+"to jump down",
+"saltar"
+],
+[
+"뛰어넘다",
+"ttwieoneomda",
+"to leap over",
+"saltar por encima"
+],
+[
+"뛰어놀다",
+"ttwieonolda",
+"to play around",
+"jugar corriendo"
+],
+[
+"뛰어다니다",
+"ttwieodanida",
+"to run around",
+"correr por todas partes"
+],
+[
+"뛰어들다",
+"ttwieodeulda",
+"to jump into",
+"lanzarse"
+],
+[
+"뜻대로",
+"tteutdaero",
+"as one wishes",
+"como uno quiere"
+],
+[
+"뜻밖에",
+"tteutbakke",
+"unexpectedly",
+"inesperadamente"
+],
+[
+"띄다",
+"ttuida",
+"to catch the eye",
+"llamar la atención"
+],
+[
+"띠다",
+"ttida",
+"to wear / carry",
+"llevar"
+],
+[
+"렌터카",
+"renteoka",
+"rental car",
+"el coche de alquiler"
+],
+[
+"로그인",
+"rogeuin",
+"login",
+"el inicio de sesión"
+],
+[
+"리모컨",
+"rimokeon",
+"remote control",
+"el mando a distancia"
+],
+[
+"마냥",
+"manyang",
+"just like / endlessly",
+"sin parar"
+],
+[
+"마디",
+"madi",
+"joint / knot",
+"la articulación"
+],
+[
+"마땅하다",
+"mattanghada",
+"to be appropriate",
+"ser adecuado"
+],
+[
+"마라톤",
+"maraton",
+"marathon",
+"el maratón"
+],
+[
+"마련",
+"maryeon",
+"preparation",
+"la preparación"
+],
+[
+"마무리",
+"mamuri",
+"finishing",
+"el remate"
+],
+[
+"마사지",
+"masaji",
+"massage",
+"el masaje"
+],
+[
+"마우스",
+"mauseu",
+"mouse",
+"el ratón"
+],
+[
+"마음가짐",
+"maeumgajim",
+"mindset",
+"la actitud"
+],
+[
+"마음껏",
+"maeumkkeot",
+"to one's heart's content",
+"a su gusto"
+],
+[
+"마음대로",
+"maeumdaero",
+"as one pleases",
+"a su antojo"
+],
+[
+"마음먹다",
+"maeummeokda",
+"to make up one's mind",
+"decidirse"
+],
+[
+"마음속",
+"maeumsok",
+"in one's heart",
+"en el corazón"
+],
+[
+"마음씨",
+"maeumssi",
+"disposition",
+"el carácter"
+],
+[
+"마이크",
+"maikeu",
+"microphone",
+"el micrófono"
+],
+[
+"마주치다",
+"majuchida",
+"to run into",
+"toparse"
+],
+[
+"마찬가지",
+"machangaji",
+"the same",
+"lo mismo"
+],
+[
+"마찰",
+"machal",
+"friction",
+"la fricción"
+],
+[
+"막상",
+"maksang",
+"when it comes to",
+"a la hora de"
+],
+[
+"만만하다",
+"manmanhada",
+"to be easy to deal with",
+"ser fácil de manejar"
+],
+[
+"만족스럽다",
+"manjokseureopda",
+"to be satisfying",
+"ser satisfactorio"
+],
+[
+"많아지다",
+"manhajida",
+"to increase",
+"aumentar"
+],
+[
+"말기",
+"malgi",
+"final stage",
+"la fase final"
+],
+[
+"말끔히",
+"malkkeumhi",
+"neatly",
+"limpiamente"
+],
+[
+"말다툼",
+"maldatum",
+"quarrel",
+"la riña"
+],
+[
+"맘대로",
+"mamdaero",
+"as one likes",
+"a su antojo"
+],
+[
+"망가지다",
+"manggajida",
+"to break down",
+"estropearse"
+],
+[
+"망설이다",
+"mangseolida",
+"to hesitate",
+"dudar"
+],
+[
+"맞은편",
+"mateunpyeon",
+"opposite side",
+"el lado opuesto"
+],
+[
+"맞이하다",
+"matihada",
+"to welcome",
+"recibir"
+],
+[
+"맞춤법",
+"matchumbeop",
+"spelling rules",
+"la ortografía"
+],
+[
+"매달리다",
+"maedalrida",
+"to cling",
+"aferrarse"
+],
+[
+"매력",
+"maeryeok",
+"charm",
+"el encanto"
+],
+[
+"매운맛",
+"maeunmat",
+"spicy taste",
+"el sabor picante"
+],
+[
+"매운탕",
+"maeuntang",
+"spicy fish stew",
+"el guiso picante de pescado"
+],
+[
+"매체",
+"maeche",
+"media",
+"el medio"
+],
+[
+"맺다",
+"maetda",
+"to form (ties)",
+"establecer"
+],
+[
+"머리칼",
+"meorikal",
+"hair",
+"el cabello"
+],
+[
+"머릿속",
+"meoritsok",
+"in one's head",
+"en la cabeza"
+],
+[
+"머무르다",
+"meomureuda",
+"to stay",
+"quedarse"
+],
+[
+"머뭇거리다",
+"meomutgeorida",
+"to hesitate",
+"titubear"
+],
+[
+"먹고살다",
+"meokgosalda",
+"to make a living",
+"ganarse la vida"
+],
+[
+"멀어지다",
+"meoleojida",
+"to get distant",
+"alejarse"
+],
+[
+"멀쩡하다",
+"meoljjeonghada",
+"to be fine / intact",
+"estar intacto"
+],
+[
+"멋대로",
+"meotdaero",
+"arbitrarily",
+"a su antojo"
+],
+[
+"멎다",
+"meotda",
+"to stop",
+"detenerse"
+],
+[
+"메뉴판",
+"menyupan",
+"menu board",
+"la carta"
+],
+[
+"메모지",
+"memoji",
+"note paper",
+"el papel de notas"
+],
+[
+"메우다",
+"meuda",
+"to fill in",
+"rellenar"
+],
+[
+"멜로디",
+"melrodi",
+"melody",
+"la melodía"
+],
+[
+"며느리",
+"myeoneuri",
+"daughter-in-law",
+"la nuera"
+],
+[
+"면적",
+"myeonjeok",
+"area",
+"la superficie"
+],
+[
+"면하다",
+"myeonhada",
+"to avoid",
+"evitar"
+],
+[
+"면허증",
+"myeonheojeung",
+"license card",
+"el carné"
+],
+[
+"명예",
+"myeongye",
+"honor",
+"el honor"
+],
+[
+"명확하다",
+"myeonghwakhada",
+"to be clear",
+"ser claro"
+],
+[
+"모니터",
+"moniteo",
+"monitor",
+"el monitor"
+],
+[
+"모범",
+"mobeom",
+"example",
+"el ejemplo"
+],
+[
+"모여들다",
+"moyeodeulda",
+"to flock",
+"congregarse"
+],
+[
+"모처럼",
+"mocheoreom",
+"after a long while",
+"por fin"
+],
+[
+"목구멍",
+"mokgumeong",
+"throat",
+"la garganta"
+],
+[
+"목사",
+"moksa",
+"pastor",
+"el pastor"
+],
+[
+"목적지",
+"mokjeokji",
+"destination",
+"el destino"
+],
+[
+"몫",
+"moks",
+"share",
+"la parte"
+],
+[
+"몰라보다",
+"molraboda",
+"to fail to recognize",
+"no reconocer"
+],
+[
+"몰려들다",
+"molryeodeulda",
+"to crowd in",
+"aglomerarse"
+],
+[
+"몰려오다",
+"molryeooda",
+"to flock in",
+"llegar en masa"
+],
+[
+"못지않다",
+"motjianhda",
+"to be no less than",
+"no ser menos que"
+],
+[
+"무관심",
+"mugwansim",
+"indifference",
+"la indiferencia"
+],
+[
+"무관하다",
+"mugwanhada",
+"to be unrelated",
+"no tener relación"
+],
+[
+"무너지다",
+"muneojida",
+"to collapse",
+"derrumbarse"
+],
+[
+"무더위",
+"mudeowi",
+"sultry heat",
+"el calor sofocante"
+],
+[
+"무려",
+"muryeo",
+"as many as",
+"nada menos que"
+],
+[
+"무서워하다",
+"museowohada",
+"to fear",
+"temer"
+],
+[
+"무의미",
+"muuimi",
+"meaninglessness",
+"la falta de sentido"
+],
+[
+"무지개",
+"mujigae",
+"rainbow",
+"el arcoíris"
+],
+[
+"무책임",
+"muchaekim",
+"irresponsibility",
+"la irresponsabilidad"
+],
+[
+"묵묵히",
+"mukmukhi",
+"silently",
+"en silencio"
+],
+[
+"문구점",
+"mungujeom",
+"stationery store",
+"la papelería"
+],
+[
+"문명",
+"munmyeong",
+"civilization",
+"la civilización"
+],
+[
+"문방구",
+"munbanggu",
+"stationery",
+"la papelería"
+],
+[
+"문법",
+"munbeop",
+"grammar",
+"la gramática"
+],
+[
+"문학",
+"munhak",
+"literature",
+"la literatura"
+],
+[
+"문화적",
+"munhwajeok",
+"cultural",
+"cultural"
+],
+[
+"묻히다",
+"muthida",
+"to be buried",
+"ser enterrado"
+],
+[
+"물감",
+"mulgam",
+"paint",
+"la pintura"
+],
+[
+"물러나다",
+"mulreonada",
+"to step back",
+"retirarse"
+],
+[
+"물러서다",
+"mulreoseoda",
+"to back off",
+"retroceder"
+],
+[
+"물소리",
+"mulsori",
+"sound of water",
+"el sonido del agua"
+],
+[
+"물질",
+"muljil",
+"matter / substance",
+"la sustancia"
+],
+[
+"물질적",
+"muljiljeok",
+"material",
+"material"
+],
+[
+"뭉치다",
+"mungchida",
+"to clump / unite",
+"unirse"
+],
+[
+"뮤지컬",
+"myujikeol",
+"musical",
+"el musical"
+],
+[
+"미국인",
+"migukin",
+"American",
+"el estadounidense"
+],
+[
+"미끄럽다",
+"mikkeureopda",
+"to be slippery",
+"ser resbaladizo"
+],
+[
+"미디어",
+"midieo",
+"media",
+"los medios"
+],
+[
+"미련",
+"miryeon",
+"lingering feelings",
+"el apego"
+],
+[
+"미만",
+"miman",
+"less than",
+"menos de"
+],
+[
+"미성년자",
+"miseongnyeonja",
+"minor",
+"el menor de edad"
+],
+[
+"미용사",
+"miyongsa",
+"hairdresser",
+"el peluquero"
+],
+[
+"미장원",
+"mijangwon",
+"beauty salon",
+"la peluquería"
+],
+[
+"미지근하다",
+"mijigeunhada",
+"to be lukewarm",
+"estar tibio"
+],
+[
+"미처",
+"micheo",
+"not yet",
+"todavía no"
+],
+[
+"민속놀이",
+"minsoknoli",
+"folk game",
+"el juego tradicional"
+],
+[
+"밀리미터",
+"milrimiteo",
+"millimeter",
+"el milímetro"
+],
+[
+"밑바닥",
+"mitbadak",
+"bottom",
+"el fondo"
+],
+[
+"바",
+"ba",
+"way / matter",
+"el modo"
+],
+[
+"바가지",
+"bagaji",
+"gourd dipper / rip-off",
+"el cazo"
+],
+[
+"바구니",
+"baguni",
+"basket",
+"la cesta"
+],
+[
+"바닷물",
+"badatmul",
+"seawater",
+"el agua de mar"
+],
+[
+"바래다주다",
+"baraedajuda",
+"to see someone off",
+"acompañar"
+],
+[
+"바로잡다",
+"barojapda",
+"to correct",
+"corregir"
+],
+[
+"바싹",
+"bassak",
+"closely / dry",
+"muy cerca"
+],
+[
+"바치다",
+"bachida",
+"to dedicate",
+"dedicar"
+],
+[
+"바탕",
+"batang",
+"background",
+"el fondo"
+],
+[
+"박다",
+"bakda",
+"to hammer in",
+"clavar"
+],
+[
+"박사",
+"baksa",
+"doctor (PhD)",
+"el doctor"
+],
+[
+"박히다",
+"bakhida",
+"to be stuck in",
+"clavarse"
+],
+[
+"반대말",
+"bandaemal",
+"antonym",
+"el antónimo"
+],
+[
+"반대쪽",
+"bandaejjok",
+"opposite side",
+"el lado opuesto"
+],
+[
+"반면",
+"banmyeon",
+"on the other hand",
+"en cambio"
+],
+[
+"반발",
+"banbal",
+"resistance",
+"la resistencia"
+],
+[
+"반성",
+"banseong",
+"reflection",
+"la reflexión"
+],
+[
+"반영",
+"banyeong",
+"reflection",
+"el reflejo"
+],
+[
+"반장",
+"banjang",
+"class president",
+"el delegado de clase"
+],
+[
+"반짝거리다",
+"banjjakgeorida",
+"to twinkle",
+"brillar"
+],
+[
+"반짝반짝",
+"banjjakbanjjak",
+"sparkling",
+"brillante"
+],
+[
+"반짝이다",
+"banjjakida",
+"to sparkle",
+"destellar"
+],
+[
+"반창고",
+"banchanggo",
+"adhesive bandage",
+"la tirita"
+],
+[
+"발길",
+"balgil",
+"footsteps",
+"los pasos"
+],
+[
+"발꿈치",
+"balkkumchi",
+"heel",
+"el talón"
+],
+[
+"발자국",
+"baljaguk",
+"footprint",
+"la huella"
+],
+[
+"발표회",
+"balpyohoe",
+"recital / presentation",
+"el recital"
+],
+[
+"발행",
+"balhaeng",
+"publication",
+"la emisión"
+],
+[
+"밝혀내다",
+"balghyeonaeda",
+"to find out",
+"esclarecer"
+],
+[
+"밝혀지다",
+"balghyeojida",
+"to be revealed",
+"esclarecerse"
+],
+[
+"밤새우다",
+"bamsaeuda",
+"to stay up all night",
+"trasnochar"
+],
+[
+"밥그릇",
+"bapgeureut",
+"rice bowl",
+"el cuenco de arroz"
+],
+[
+"방면",
+"bangmyeon",
+"direction / field",
+"la dirección"
+],
+[
+"방바닥",
+"bangbadak",
+"floor of a room",
+"el suelo de la habitación"
+],
+[
+"방송사",
+"bangsongsa",
+"broadcaster",
+"la cadena de televisión"
+],
+[
+"방지",
+"bangji",
+"prevention",
+"la prevención"
+],
+[
+"배낭여행",
+"baenangyeohaeng",
+"backpacking trip",
+"el viaje de mochilero"
+],
+[
+"배우자",
+"baeuja",
+"spouse",
+"el cónyuge"
+],
+[
+"배치",
+"baechi",
+"arrangement",
+"la disposición"
+],
+[
+"배터리",
+"baeteori",
+"battery",
+"la batería"
+],
+[
+"번갈다",
+"beongalda",
+"to alternate",
+"alternar"
+],
+[
+"번거롭다",
+"beongeoropda",
+"to be troublesome",
+"ser molesto"
+],
+[
+"번호표",
+"beonhopyo",
+"number ticket",
+"el ticket de turno"
+],
+[
+"번화하다",
+"beonhwahada",
+"to be bustling",
+"ser bullicioso"
+],
+[
+"벌어지다",
+"beoleojida",
+"to break out / widen",
+"ocurrir"
+],
+[
+"벌이다",
+"beolida",
+"to start / undertake",
+"emprender"
+],
+[
+"법적",
+"beopjeok",
+"legal",
+"legal"
+],
+[
+"법칙",
+"beopchik",
+"law / rule",
+"la ley"
+],
+[
+"벗어나다",
+"beoteonada",
+"to escape",
+"escapar"
+],
+[
+"베풀다",
+"bepulda",
+"to bestow",
+"otorgar"
+],
+[
+"벽시계",
+"byeoksigye",
+"wall clock",
+"el reloj de pared"
+],
+[
+"변덕스럽다",
+"byeondeokseureopda",
+"to be fickle",
+"ser caprichoso"
+],
+[
+"변동",
+"byeondong",
+"fluctuation",
+"la fluctuación"
+],
+[
+"별다르다",
+"byeoldareuda",
+"to be special",
+"ser especial"
+],
+[
+"별말씀",
+"byeolmalsseum",
+"don't mention it",
+"no hay de qué"
+],
+[
+"보름달",
+"boreumdal",
+"full moon",
+"la luna llena"
+],
+[
+"보리차",
+"boricha",
+"barley tea",
+"el té de cebada"
+],
+[
+"보살피다",
+"bosalpida",
+"to look after",
+"cuidar"
+],
+[
+"보상",
+"bosang",
+"compensation",
+"la compensación"
+],
+[
+"보완",
+"bowan",
+"supplement",
+"el complemento"
+],
+[
+"보장",
+"bojang",
+"guarantee",
+"la garantía"
+],
+[
+"보전",
+"bojeon",
+"preservation",
+"la conservación"
+],
+[
+"보조",
+"bojo",
+"aid",
+"la ayuda"
+],
+[
+"보충",
+"bochung",
+"supplement",
+"el suplemento"
+],
+[
+"보행자",
+"bohaengja",
+"pedestrian",
+"el peatón"
+],
+[
+"복사",
+"boksa",
+"copy",
+"la copia"
+],
+[
+"복수",
+"boksu",
+"revenge / plural",
+"la venganza / el plural"
+],
+[
+"복숭아",
+"boksunga",
+"peach",
+"el melocotón"
+],
+[
+"본능",
+"bonneung",
+"instinct",
+"el instinto"
+],
+[
+"본부",
+"bonbu",
+"headquarters",
+"la sede"
+],
+[
+"볼거리",
+"bolgeori",
+"sights",
+"las atracciones"
+],
+[
+"봉사",
+"bongsa",
+"volunteering",
+"el voluntariado"
+],
+[
+"부끄러움",
+"bukkeureoum",
+"shame",
+"la vergüenza"
+],
+[
+"부끄러워하다",
+"bukkeureowohada",
+"to feel ashamed",
+"avergonzarse"
+],
+[
+"부대",
+"budae",
+"military unit",
+"la unidad"
+],
+[
+"부딪치다",
+"buditchida",
+"to collide",
+"chocar"
+],
+[
+"부러워하다",
+"bureowohada",
+"to envy",
+"envidiar"
+],
+[
+"부러지다",
+"bureojida",
+"to break",
+"romperse"
+],
+[
+"부문",
+"bumun",
+"sector",
+"el sector"
+],
+[
+"부서지다",
+"buseojida",
+"to be broken",
+"romperse"
+],
+[
+"부자",
+"buja",
+"rich person",
+"el rico"
+],
+[
+"부잣집",
+"bujatjip",
+"wealthy family",
+"la familia rica"
+],
+[
+"부정적",
+"bujeongjeok",
+"negative",
+"negativo"
+],
+[
+"부정확",
+"bujeonghwak",
+"inaccuracy",
+"la inexactitud"
+],
+[
+"부주의",
+"bujuui",
+"carelessness",
+"el descuido"
+],
+[
+"부지런히",
+"bujireonhi",
+"diligently",
+"diligentemente"
+],
+[
+"분노",
+"bunno",
+"rage",
+"la ira"
+],
+[
+"분실물",
+"bunsilmul",
+"lost item",
+"el objeto perdido"
+],
+[
+"분포",
+"bunpo",
+"distribution",
+"la distribución"
+],
+[
+"불가",
+"bulga",
+"impossible",
+"imposible"
+],
+[
+"불가능",
+"bulganeung",
+"impossibility",
+"la imposibilidad"
+],
+[
+"불구하다",
+"bulguhada",
+"to disregard",
+"a pesar de"
+],
+[
+"불규칙",
+"bulgyuchik",
+"irregularity",
+"la irregularidad"
+],
+[
+"불균형",
+"bulgyunhyeong",
+"imbalance",
+"el desequilibrio"
+],
+[
+"불러일으키다",
+"bulreoileukida",
+"to arouse",
+"suscitar"
+],
+[
+"불만족",
+"bulmanjok",
+"dissatisfaction",
+"la insatisfacción"
+],
+[
+"불만족스럽다",
+"bulmanjokseureopda",
+"to be unsatisfactory",
+"ser insatisfactorio"
+],
+[
+"불법",
+"bulbeop",
+"illegality",
+"la ilegalidad"
+],
+[
+"불어오다",
+"buleooda",
+"to blow in",
+"soplar"
+],
+[
+"불완전",
+"bulwanjeon",
+"incompleteness",
+"la imperfección"
+],
+[
+"불이익",
+"buliik",
+"disadvantage",
+"la desventaja"
+],
+[
+"불충분",
+"bulchungbun",
+"insufficiency",
+"la insuficiencia"
+],
+[
+"불친절",
+"bulchinjeol",
+"unkindness",
+"la descortesía"
+],
+[
+"불필요",
+"bulpilyo",
+"unnecessary",
+"innecesario"
+],
+[
+"불확실",
+"bulhwaksil",
+"uncertainty",
+"la incertidumbre"
+],
+[
+"붙잡히다",
+"butjaphida",
+"to be caught",
+"ser capturado"
+],
+[
+"비로소",
+"biroso",
+"only then",
+"por fin"
+],
+[
+"비롯하다",
+"birothada",
+"to begin with",
+"comenzar con"
+],
+[
+"비바람",
+"bibaram",
+"wind and rain",
+"el viento y la lluvia"
+],
+[
+"비법",
+"bibeop",
+"secret method",
+"la fórmula secreta"
+],
+[
+"비상구",
+"bisanggu",
+"emergency exit",
+"la salida de emergencia"
+],
+[
+"비상하다",
+"bisanghada",
+"to be extraordinary",
+"ser extraordinario"
+],
+[
+"비중",
+"bijung",
+"proportion",
+"la proporción"
+],
+[
+"비타민",
+"bitamin",
+"vitamin",
+"la vitamina"
+],
+[
+"비틀거리다",
+"biteulgeorida",
+"to stagger",
+"tambalearse"
+],
+[
+"비판적",
+"bipanjeok",
+"critical",
+"crítico"
+],
+[
+"비하다",
+"bihada",
+"to compare",
+"comparar"
+],
+[
+"비행장",
+"bihaengjang",
+"airfield",
+"el aeródromo"
+],
+[
+"빈자리",
+"binjari",
+"vacant seat",
+"el asiento libre"
+],
+[
+"빗방울",
+"bitbangul",
+"raindrop",
+"la gota de lluvia"
+],
+[
+"빠뜨리다",
+"ppatteurida",
+"to omit",
+"omitir"
+],
+[
+"빠져나가다",
+"ppajyeonagada",
+"to slip out",
+"escabullirse"
+],
+[
+"빠져나오다",
+"ppajyeonaoda",
+"to get out",
+"salir"
+],
+[
+"빠짐없이",
+"ppajimeopsi",
+"without exception",
+"sin excepción"
+],
+[
+"빨개지다",
+"ppalgaejida",
+"to turn red",
+"ponerse rojo"
+],
+[
+"빼앗기다",
+"ppaeatgida",
+"to be robbed of",
+"ser despojado"
+],
+[
+"뿌리치다",
+"ppurichida",
+"to shake off",
+"rechazar"
+],
+[
+"사교적",
+"sagyojeok",
+"sociable",
+"sociable"
+],
+[
+"사들이다",
+"sadeulida",
+"to buy up",
+"comprar"
+],
+[
+"사라지다",
+"sarajida",
+"to disappear",
+"desaparecer"
+],
+[
+"사랑스럽다",
+"sarangseureopda",
+"to be lovely",
+"ser adorable"
+],
+[
+"사로잡다",
+"sarojapda",
+"to capture",
+"cautivar"
+],
+[
+"사망",
+"samang",
+"death",
+"el fallecimiento"
+],
+[
+"사무소",
+"samuso",
+"office",
+"la oficina"
+],
+[
+"사무직",
+"samujik",
+"clerical work",
+"el trabajo administrativo"
 ]
 ]
 },
