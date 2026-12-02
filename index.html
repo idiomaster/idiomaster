@@ -666,7 +666,9 @@ function gRain(){
 }
 
 /* ---------- 대화 듣기 · 모의고사 ---------- */
-function speakSeq(lines,lang){try{speechSynthesis.cancel();lines.forEach((t,i)=>{const u=new SpeechSynthesisUtterance(t);u.lang=lang;u.rate=.85;u.pitch=i%2?1.35:1;speechSynthesis.speak(u)})}catch(e){}}
+function pickVoice(lang){try{const vs=speechSynthesis.getVoices().filter(v=>v.lang&&v.lang.replace("_","-").toLowerCase().startsWith(lang.slice(0,2).toLowerCase()));if(!vs.length)return null;const sc=v=>{const n=v.name.toLowerCase();let p=0;if(/natural|neural|online/.test(n))p+=50;if(/google/.test(n))p+=30;if(/yuna|sun-hi|sunhi|injoon|premium|enhanced/.test(n))p+=25;if(v.lang.toLowerCase().replace("_","-")===lang.toLowerCase())p+=5;if(v.localService)p-=1;return p};return vs.sort((a,b)=>sc(b)-sc(a))[0]}catch(e){return null}}
+try{speechSynthesis.onvoiceschanged=()=>{}}catch(e){}
+function speakSeq(lines,lang){try{speechSynthesis.cancel();lines.forEach((t,i)=>{const u=new SpeechSynthesisUtterance(t);u.lang=lang;const v=pickVoice(lang);if(v)u.voice=v;u.rate=.92;u.pitch=i%2?1.12:.98;speechSynthesis.speak(u)})}catch(e){}}
 const isPrem=()=>!!(me&&me.is_premium);
 const MKEY=()=>"mk_"+(me&&me.id||"guest")+"_"+LV;
 async function mockUsed(){
@@ -815,7 +817,7 @@ function gReview(){
 }
 
 /* ---------- 발음 듣기 (브라우저 내장 음성, 무료) ---------- */
-function speak(text,lang){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=.9;speechSynthesis.speak(u)}catch(e){}}
+function speak(text,lang){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;const v=pickVoice(lang);if(v)u.voice=v;u.rate=.95;speechSynthesis.speak(u)}catch(e){}}
 const TL=()=>me.native_lang==="ko"?"es-ES":"ko-KR";
 
 /* ---------- 내 단어장 ---------- */
