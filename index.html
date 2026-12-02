@@ -28,6 +28,7 @@ input,select{width:100%;border:1px solid var(--line);background:var(--surface);c
 .person small{display:block;color:var(--sub)}
 .av{width:42px;height:42px;border-radius:50%;background:var(--lav);display:grid;place-items:center;font-size:18px}
 .gcard{display:block;width:100%;text-align:left;border:0;border-radius:22px;padding:18px;margin-bottom:12px;font:inherit;color:var(--ink);cursor:pointer}
+.htabs{display:flex;gap:8px;margin:6px 0 14px}.htab{flex:1;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:11px;font:inherit;font-weight:700;cursor:pointer}.htab.on{background:var(--ink);color:var(--surface);border-color:var(--ink)}
 .gcard b{font-size:18px;display:block}.gcard span{color:var(--sub);font-size:14px}
 .gcard[data-g=match],.gcard[data-g=listen]{background:var(--yellow)}.gcard[data-g=fill],.gcard[data-g=review]{background:var(--sage)}.gcard[data-g=situation]{background:var(--lav)}.gcard[data-g=order]{background:var(--lav)}
 .gcard[data-g=duel]{background:var(--surface);border:1px solid var(--line)}
@@ -129,10 +130,9 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
       <div class="hprow"><span class="hp"></span><button class="link" id="inv-home">친구 초대하고 하트 +2</button></div>
       <div class="lv" id="lv"></div><div class="lvinfo" id="lvinfo"></div>
       <p class="note" id="agenote">나이는 공식 기준이 아니라, 원어민 아이의 말 발달에 빗댄 대략적인 비유예요.</p>
+      <div class="htabs"><button class="htab on" data-t="study">📚 공부</button><button class="htab" data-t="game">🎮 게임</button></div>
+      <div class="hpane" id="pane-study"><p class="sub">차근차근 배우고 시험을 준비해요</p>
       <button class="gcard" data-g="review"><b>오늘의 복습</b><span>복습할 단어가 아직 없어요</span></button>
-      <button class="gcard" data-g="rain"><b>낱말 떨어지기</b><span>떨어지는 낱말의 뜻을 직접 입력해요</span></button>
-      <button class="gcard" data-g="match"><b>단어 짝 맞추기</b><span>같은 뜻의 단어를 연결해요</span></button>
-      <button class="gcard" data-g="listen"><b>듣기 퀴즈</b><span>소리를 듣고 알맞은 단어를 골라요</span></button>
       <button class="gcard" data-g="grammar" data-k="1" style="display:none"><b>문법 학습</b><span>핵심 문법을 배우고 바로 연습해요</span></button>
       <button class="gcard" data-g="reading" data-k="1" style="display:none"><b>읽기 연습</b><span>짧은 글을 읽고 문제를 풀어요</span></button>
       <button class="gcard" data-g="dialog" data-k="1" style="display:none"><b>대화 듣기</b><span>대화를 듣고 알맞은 답을 골라요</span></button>
@@ -140,8 +140,14 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
       <button class="gcard" data-g="situation"><b>상황 대화</b><span>한마디에 알맞게 대답해요</span></button>
       <button class="gcard" data-g="fill"><b>빈칸 채우기</b><span>문장에 알맞은 표현을 골라요</span></button>
       <button class="gcard" data-g="order"><b>문장 순서 배열</b><span>흩어진 단어로 문장을 완성해요</span></button>
-      <button class="gcard" data-g="duel"><b>대결 퀴즈</b><span>봇과 연습하거나, 친구와 실시간으로 겨뤄요</span></button>
       <button class="btn alt" id="go-vocab">내 단어장</button>
+      </div>
+      <div class="hpane" id="pane-game" style="display:none"><p class="sub">재미있게 겨루며 단어를 익혀요</p>
+      <button class="gcard" data-g="rain"><b>낱말 떨어지기</b><span>떨어지는 낱말의 뜻을 직접 입력해요</span></button>
+      <button class="gcard" data-g="match"><b>단어 짝 맞추기</b><span>같은 뜻의 단어를 연결해요</span></button>
+      <button class="gcard" data-g="listen"><b>듣기 퀴즈</b><span>소리를 듣고 알맞은 단어를 골라요</span></button>
+      <button class="gcard" data-g="duel"><b>대결 퀴즈</b><span>봇과 연습하거나, 친구와 실시간으로 겨뤄요</span></button>
+      </div>
       <button class="btn alt" id="go-chat">친구와 메시지 (번역 대화)</button>
     </main>
   </section>
@@ -391,6 +397,8 @@ async function start(user){
 /* ---------- 홈 / 게임 ---------- */
 const area=$("#area");
 const TITLES={match:"단어 짝 맞추기",fill:"빈칸 채우기",order:"문장 순서 배열",duel:"대결 퀴즈",listen:"듣기 퀴즈",review:"오늘의 복습",situation:"상황 대화",grammar:"문법 학습",reading:"읽기 연습",dialog:"대화 듣기",mock:"모의고사",rain:"낱말 떨어지기"};
+document.querySelectorAll(".htab").forEach(t=>t.onclick=()=>{try{localStorage.setItem("htab",t.dataset.t)}catch(e){}document.querySelectorAll(".htab").forEach(x=>x.classList.toggle("on",x===t));["study","game"].forEach(k=>{$("#pane-"+k).style.display=k===t.dataset.t?"":"none"})});
+try{const ht=localStorage.getItem("htab");if(ht==="game")document.querySelector('.htab[data-t=game]').click()}catch(e){}
 document.querySelectorAll(".gcard[data-g]").forEach(b=>b.onclick=()=>openGame(b.dataset.g));
 $("#gback").onclick=()=>{leaveDuel();clearInterval(window.MOCKT);cancelAnimationFrame(window.RAINF);try{speechSynthesis.cancel()}catch(e){}show("s-home")};
 $("#go-chat").onclick=async()=>{await loadFriends();friendsScreen()};
