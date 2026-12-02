@@ -3,12 +3,6 @@
 "words": {
 "사회와 생활": [
 [
-"이웃",
-"iut",
-"neighbor",
-"el vecino"
-],
-[
 "주민",
 "jumin",
 "resident",
@@ -45,28 +39,10 @@
 "el ruido"
 ],
 [
-"쓰레기",
-"sseuregi",
-"trash",
-"la basura"
-],
-[
 "분리수거",
 "bunrisugeo",
 "recycling sorting",
 "la separación de residuos"
-],
-[
-"재활용",
-"jaehwalyong",
-"recycling",
-"el reciclaje"
-],
-[
-"환경",
-"hwangyeong",
-"environment",
-"el medio ambiente"
 ],
 [
 "오염",
@@ -75,46 +51,10 @@
 "la contaminación"
 ],
 [
-"날씨",
-"nalssi",
-"weather",
-"el tiempo"
-],
-[
-"기온",
-"gion",
-"temperature",
-"la temperatura"
-],
-[
-"태풍",
-"taepung",
-"typhoon",
-"el tifón"
-],
-[
-"홍수",
-"hongsu",
-"flood",
-"la inundación"
-],
-[
-"지진",
-"jijin",
-"earthquake",
-"el terremoto"
-],
-[
 "인구",
 "ingu",
 "population",
 "la población"
-],
-[
-"도시",
-"dosi",
-"city",
-"la ciudad"
 ],
 [
 "농촌",
@@ -153,24 +93,6 @@
 "jiwon",
 "application / support",
 "la solicitud / el apoyo"
-],
-[
-"합격",
-"hapgyeok",
-"passing",
-"la aprobación"
-],
-[
-"불합격",
-"bulhapgyeok",
-"failing",
-"el suspenso"
-],
-[
-"동료",
-"dongryo",
-"colleague",
-"el compañero de trabajo"
 ],
 [
 "후배",
@@ -227,12 +149,6 @@
 "la economía / el partido"
 ],
 [
-"업무",
-"eopmu",
-"work duties",
-"las tareas laborales"
-],
-[
 "책임",
 "chaekim",
 "responsibility",
@@ -241,28 +157,10 @@
 ],
 "교육과 학문": [
 [
-"전공",
-"jeongong",
-"major",
-"la especialidad"
-],
-[
 "학점",
 "hakjeom",
 "credit / grade",
 "el crédito / la nota"
-],
-[
-"장학금",
-"janghakgeum",
-"scholarship",
-"la beca"
-],
-[
-"발표",
-"balpyo",
-"presentation",
-"la presentación"
 ],
 [
 "토론",
@@ -301,12 +199,6 @@
 "el proceso / el curso"
 ],
 [
-"경험",
-"gyeongheom",
-"experience",
-"la experiencia"
-],
-[
 "실력",
 "silryeok",
 "skill",
@@ -339,12 +231,6 @@
 ],
 "건강과 문화": [
 [
-"습관",
-"seupgwan",
-"habit",
-"el hábito"
-],
-[
 "스트레스",
 "seuteureseu",
 "stress",
@@ -367,12 +253,6 @@
 "yeongyang",
 "nutrition",
 "la nutrición"
-],
-[
-"치료",
-"chiryo",
-"treatment",
-"el tratamiento"
 ],
 [
 "예방",
@@ -443,12 +323,6 @@
 "la amistad"
 ],
 [
-"사랑",
-"sarang",
-"love",
-"el amor"
-],
-[
 "신뢰",
 "sinroe",
 "trust",
@@ -473,12 +347,6 @@
 "la decepción"
 ],
 [
-"감동",
-"gamdong",
-"being moved",
-"la emoción"
-],
-[
 "만족",
 "manjok",
 "satisfaction",
@@ -493,28 +361,10 @@
 ],
 "동사 4": [
 [
-"신청하다",
-"sincheonghada",
-"to apply",
-"solicitar"
-],
-[
 "제출하다",
 "jechulhada",
 "to submit",
 "presentar"
-],
-[
-"확인하다",
-"hwakinhada",
-"to confirm",
-"confirmar"
-],
-[
-"취소하다",
-"chwisohada",
-"to cancel",
-"cancelar"
 ],
 [
 "변경하다",
@@ -527,12 +377,6 @@
 "yeonrakhada",
 "to contact",
 "contactar"
-],
-[
-"이해하다",
-"ihaehada",
-"to understand",
-"comprender"
 ],
 [
 "추천하다",
@@ -551,30 +395,6 @@
 "jikida",
 "to keep / protect",
 "cumplir / proteger"
-],
-[
-"늘다",
-"neulda",
-"to increase",
-"aumentar"
-],
-[
-"줄다",
-"julda",
-"to decrease",
-"disminuir"
-],
-[
-"참다",
-"chamda",
-"to endure",
-"aguantar"
-],
-[
-"포기하다",
-"pogihada",
-"to give up",
-"rendirse"
 ],
 [
 "도전하다",
@@ -653,12 +473,6 @@
 "sin embargo"
 ],
 [
-"그래서",
-"geuraeseo",
-"so",
-"por eso"
-],
-[
 "그러므로",
 "geureomeuro",
 "therefore",
@@ -681,12 +495,6 @@
 "bandeusi",
 "by all means",
 "sin falta"
-],
-[
-"아마",
-"ama",
-"perhaps",
-"quizás"
 ],
 [
 "결국",
@@ -717,18 +525,6 @@
 "daebubun",
 "mostly",
 "la mayoría"
-],
-[
-"전혀",
-"jeonhyeo",
-"not at all",
-"en absoluto"
-],
-[
-"거의",
-"geoui",
-"almost",
-"casi"
 ]
 ]
 },

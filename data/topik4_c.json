@@ -167,12 +167,6 @@
 "el pago a plazos"
 ],
 [
-"현금",
-"hyeongeum",
-"cash",
-"el efectivo"
-],
-[
 "카드 결제",
 "kadeu gyeolje",
 "card payment",
@@ -197,34 +191,16 @@
 "la devolución"
 ],
 [
-"환불",
-"hwanbul",
-"refund",
-"el reembolso"
-],
-[
 "품질",
 "pumjil",
 "quality",
 "la calidad"
 ],
 [
-"상품",
-"sangpum",
-"product",
-"la mercancía"
-],
-[
 "브랜드",
 "beuraendeu",
 "brand",
 "la marca"
-],
-[
-"광고",
-"gwanggo",
-"advertisement",
-"la publicidad"
 ],
 [
 "홍보",
@@ -251,12 +227,6 @@
 "robot",
 "robot",
 "el robot"
-],
-[
-"인터넷",
-"inteonet",
-"Internet",
-"el internet"
 ],
 [
 "스마트폰",
@@ -323,12 +293,6 @@
 "sudan",
 "means",
 "el medio"
-],
-[
-"과제",
-"gwaje",
-"task / assignment",
-"la tarea"
 ]
 ],
 "환경과 자연": [
@@ -498,12 +462,6 @@
 ]
 ],
 "형용사와 표현 8": [
-[
-"확실하다",
-"hwaksilhada",
-"to be certain",
-"ser seguro"
-],
 [
 "불확실하다",
 "bulhwaksilhada",

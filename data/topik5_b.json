@@ -51,12 +51,6 @@
 "el reportaje"
 ],
 [
-"갈등",
-"galdeung",
-"conflict",
-"el conflicto"
-],
-[
 "반대",
 "bandae",
 "opposition",
@@ -97,12 +91,6 @@
 "sooe",
 "alienation",
 "la marginación"
-],
-[
-"격차",
-"gyeokcha",
-"gap",
-"la brecha"
 ],
 [
 "빈곤",
@@ -161,12 +149,6 @@
 "la baja natalidad"
 ],
 [
-"고령화",
-"goryeonghwa",
-"aging",
-"el envejecimiento"
-],
-[
 "인구 감소",
 "ingu gamso",
 "population decline",
@@ -203,12 +185,6 @@
 "jaesaeng eneoji",
 "renewable energy",
 "la energía renovable"
-],
-[
-"개발",
-"gaebal",
-"development",
-"el desarrollo"
 ],
 [
 "보존",
@@ -255,18 +231,6 @@
 ],
 "사고와 가치": [
 [
-"태도",
-"taedo",
-"attitude",
-"la actitud"
-],
-[
-"가치",
-"gachi",
-"value",
-"el valor"
-],
-[
 "신념",
 "sinnyeom",
 "belief",
@@ -309,12 +273,6 @@
 "ganjuhada",
 "to regard",
 "considerar"
-],
-[
-"추진하다",
-"chujinhada",
-"to push forward",
-"impulsar"
 ],
 [
 "저하되다",
@@ -395,12 +353,6 @@
 "budamseureopda",
 "to be burdensome",
 "ser una carga"
-],
-[
-"바람직하다",
-"baramjikhada",
-"to be desirable",
-"ser deseable"
 ]
 ],
 "부사와 표현": [

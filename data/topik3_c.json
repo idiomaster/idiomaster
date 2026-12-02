@@ -39,12 +39,6 @@
 "el cierre"
 ],
 [
-"일정",
-"iljeong",
-"schedule",
-"el calendario"
-],
-[
 "회의록",
 "hoeuirok",
 "meeting minutes",
@@ -131,12 +125,6 @@
 "el examen de ingreso"
 ],
 [
-"대학교",
-"daehakgyo",
-"university",
-"la universidad"
-],
-[
 "대학원",
 "daehakwon",
 "graduate school",
@@ -213,12 +201,6 @@
 "chamgo",
 "reference",
 "la referencia"
-],
-[
-"질문",
-"jilmun",
-"question",
-"la pregunta"
 ],
 [
 "답",
@@ -319,12 +301,6 @@
 "la consulta médica"
 ],
 [
-"입원",
-"ipwon",
-"hospitalization",
-"la hospitalización"
-],
-[
 "퇴원",
 "toewon",
 "discharge",
@@ -349,12 +325,6 @@
 "beomjoe",
 "crime",
 "el delito"
-],
-[
-"경찰",
-"gyeongchal",
-"police",
-"la policía"
 ],
 [
 "소방관",
@@ -503,12 +473,6 @@
 "chocar"
 ],
 [
-"놀라다",
-"nolrada",
-"to be surprised",
-"sorprenderse"
-],
-[
 "당황하다",
 "danghwanghada",
 "to be flustered",
@@ -593,12 +557,6 @@
 "dapdaphada",
 "to be frustrated / stuffy",
 "sentirse agobiado"
-],
-[
-"지루하다",
-"jiruhada",
-"to be boring",
-"ser aburrido"
 ],
 [
 "흥미롭다",

@@ -39,12 +39,6 @@
 "la igualdad"
 ],
 [
-"복지",
-"bokji",
-"welfare",
-"el bienestar social"
-],
-[
 "공공",
 "gonggong",
 "public",
@@ -87,36 +81,6 @@
 "la condición"
 ],
 [
-"자료",
-"jaryo",
-"data / material",
-"los datos"
-],
-[
-"통계",
-"tonggye",
-"statistics",
-"la estadística"
-],
-[
-"조사",
-"josa",
-"survey",
-"la encuesta"
-],
-[
-"결과",
-"gyeolgwa",
-"result",
-"el resultado"
-],
-[
-"영향",
-"yeonghyang",
-"influence",
-"la influencia"
-],
-[
 "효과",
 "hyogwa",
 "effect",
@@ -143,12 +107,6 @@
 "la distribución"
 ],
 [
-"시장",
-"sijang",
-"market",
-"el mercado"
-],
-[
 "수요",
 "suyo",
 "demand",
@@ -171,18 +129,6 @@
 "sonhae",
 "loss",
 "la pérdida"
-],
-[
-"비용",
-"biyong",
-"cost",
-"el costo"
-],
-[
-"예산",
-"yesan",
-"budget",
-"el presupuesto"
 ],
 [
 "계좌",
@@ -227,12 +173,6 @@
 "gaebal",
 "development (of a product)",
 "el desarrollo"
-],
-[
-"연구",
-"yeongu",
-"research",
-"la investigación"
 ],
 [
 "실험",
@@ -309,12 +249,6 @@
 "el significado"
 ],
 [
-"의견",
-"uigyeon",
-"opinion",
-"la opinión"
-],
-[
 "주장",
 "jujang",
 "claim",
@@ -327,28 +261,10 @@
 "el fundamento"
 ],
 [
-"주제",
-"juje",
-"topic / theme",
-"el tema"
-],
-[
-"내용",
-"naeyong",
-"content",
-"el contenido"
-],
-[
 "사례",
 "sarye",
 "case / example",
 "el caso"
-],
-[
-"역사",
-"yeoksa",
-"history",
-"la historia"
 ],
 [
 "세대",
@@ -383,12 +299,6 @@
 "liderar"
 ],
 [
-"이용하다",
-"iyonghada",
-"to use",
-"utilizar"
-],
-[
 "활용하다",
 "hwalyonghada",
 "to utilize",
@@ -401,34 +311,10 @@
 "aplicar"
 ],
 [
-"증가하다",
-"jeunggahada",
-"to increase",
-"aumentar"
-],
-[
-"감소하다",
-"gamsohada",
-"to decrease",
-"disminuir"
-],
-[
 "발표하다",
 "balpyohada",
 "to announce",
 "anunciar"
-],
-[
-"주장하다",
-"jujanghada",
-"to insist",
-"sostener"
-],
-[
-"요구하다",
-"yoguhada",
-"to demand",
-"exigir"
 ],
 [
 "제공하다",
@@ -497,12 +383,6 @@
 "geuphada",
 "to be urgent",
 "ser urgente"
-],
-[
-"넓다",
-"neolbda",
-"to be wide",
-"ser amplio"
 ],
 [
 "공정하다",

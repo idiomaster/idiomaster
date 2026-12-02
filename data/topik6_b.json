@@ -9,12 +9,6 @@
 "el gobierno"
 ],
 [
-"권력",
-"gwonryeok",
-"power",
-"el poder"
-],
-[
 "권한",
 "gwonhan",
 "authority",
@@ -27,30 +21,6 @@
 "la constitución"
 ],
 [
-"국가",
-"gukga",
-"nation",
-"el Estado"
-],
-[
-"국제",
-"gukje",
-"international",
-"internacional"
-],
-[
-"외교",
-"oegyo",
-"diplomacy",
-"la diplomacia"
-],
-[
-"안보",
-"anbo",
-"security",
-"la seguridad nacional"
-],
-[
 "분단",
 "bundan",
 "division",
@@ -61,12 +31,6 @@
 "tongil",
 "unification",
 "la unificación"
-],
-[
-"개혁",
-"gaehyeok",
-"reform",
-"la reforma"
 ],
 [
 "혁신",
@@ -100,12 +64,6 @@
 ]
 ],
 "경제와 산업": [
-[
-"무역",
-"muyeok",
-"trade",
-"el comercio"
-],
 [
 "관세",
 "gwanse",
@@ -143,12 +101,6 @@
 "la deuda"
 ],
 [
-"적자",
-"jeokja",
-"deficit",
-"el déficit"
-],
-[
 "흑자",
 "heukja",
 "surplus",
@@ -167,12 +119,6 @@
 "el monopolio"
 ],
 [
-"소득",
-"sodeuk",
-"income",
-"el ingreso"
-],
-[
 "분배",
 "bunbae",
 "distribution",
@@ -187,24 +133,6 @@
 "el pensamiento"
 ],
 [
-"본질",
-"bonjil",
-"essence",
-"la esencia"
-],
-[
-"현상",
-"hyeonsang",
-"phenomenon",
-"el fenómeno"
-],
-[
-"가설",
-"gaseol",
-"hypothesis",
-"la hipótesis"
-],
-[
 "검증",
 "geomjeung",
 "verification",
@@ -215,12 +143,6 @@
 "churon",
 "inference",
 "la inferencia"
-],
-[
-"모순",
-"mosun",
-"contradiction",
-"la contradicción"
 ],
 [
 "통찰",
@@ -311,12 +233,6 @@
 "plantear"
 ],
 [
-"입증하다",
-"ipjeunghada",
-"to prove",
-"demostrar"
-],
-[
 "시사하다",
 "sisahada",
 "to suggest",
@@ -333,12 +249,6 @@
 "suryeomhada",
 "to gather (opinions)",
 "recabar"
-],
-[
-"반영하다",
-"banyeonghada",
-"to reflect",
-"reflejar"
 ],
 [
 "표방하다",
@@ -372,24 +282,6 @@
 ]
 ],
 "형용사 7": [
-[
-"방대하다",
-"bangdaehada",
-"to be vast",
-"ser vasto"
-],
-[
-"미묘하다",
-"mimyohada",
-"to be subtle",
-"ser sutil"
-],
-[
-"모호하다",
-"mohohada",
-"to be vague",
-"ser ambiguo"
-],
 [
 "획기적이다",
 "hoekgijeokida",

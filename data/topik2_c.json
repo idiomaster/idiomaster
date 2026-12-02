@@ -3,12 +3,6 @@
 "words": {
 "가족과 사람": [
 [
-"부모님",
-"bumonim",
-"parents",
-"los padres"
-],
-[
 "형제",
 "hyeongje",
 "siblings",
@@ -33,12 +27,6 @@
 "el primo"
 ],
 [
-"어른",
-"eoreun",
-"adult / elder",
-"el adulto"
-],
-[
 "어린이",
 "eorini",
 "child",
@@ -55,18 +43,6 @@
 "noin",
 "the elderly",
 "el anciano"
-],
-[
-"손님",
-"sonnim",
-"guest / customer",
-"el invitado / el cliente"
-],
-[
-"주인",
-"juin",
-"owner",
-"el dueño"
 ],
 [
 "이웃집",
@@ -89,12 +65,6 @@
 ],
 "집과 동네": [
 [
-"아파트",
-"apateu",
-"apartment",
-"el apartamento"
-],
-[
 "원룸",
 "wonrum",
 "studio apartment",
@@ -107,40 +77,10 @@
 "la entrada"
 ],
 [
-"거실",
-"geosil",
-"living room",
-"la sala"
-],
-[
-"침실",
-"chimsil",
-"bedroom",
-"el dormitorio"
-],
-[
-"부엌",
-"bueok",
-"kitchen",
-"la cocina"
-],
-[
 "베란다",
 "beranda",
 "balcony",
 "el balcón"
-],
-[
-"계단",
-"gyedan",
-"stairs",
-"las escaleras"
-],
-[
-"엘리베이터",
-"elribeiteo",
-"elevator",
-"el ascensor"
 ],
 [
 "옥상",
@@ -159,12 +99,6 @@
 "dam",
 "wall / fence",
 "la tapia"
-],
-[
-"열쇠",
-"yeolsoe",
-"key",
-"la llave"
 ],
 [
 "비밀번호",
@@ -217,12 +151,6 @@
 "el vinagre"
 ],
 [
-"기름",
-"gireum",
-"oil",
-"el aceite"
-],
-[
 "참기름",
 "chamgireum",
 "sesame oil",
@@ -235,40 +163,10 @@
 "la pimienta"
 ],
 [
-"마늘",
-"maneul",
-"garlic",
-"el ajo"
-],
-[
-"양파",
-"yangpa",
-"onion",
-"la cebolla"
-],
-[
 "파",
 "pa",
 "green onion",
 "la cebolleta"
-],
-[
-"고추",
-"gochu",
-"chili pepper",
-"el chile"
-],
-[
-"당근",
-"danggeun",
-"carrot",
-"la zanahoria"
-],
-[
-"감자",
-"gamja",
-"potato",
-"la papa"
 ],
 [
 "고구마",
@@ -277,22 +175,10 @@
 "el boniato"
 ],
 [
-"오이",
-"oi",
-"cucumber",
-"el pepino"
-],
-[
 "배추",
 "baechu",
 "napa cabbage",
 "la col china"
-],
-[
-"두부",
-"dubu",
-"tofu",
-"el tofu"
 ],
 [
 "달걀",
@@ -325,30 +211,6 @@
 "los mariscos"
 ],
 [
-"김밥",
-"gimbap",
-"gimbap",
-"el gimbap"
-],
-[
-"비빔밥",
-"bibimbap",
-"bibimbap",
-"el bibimbap"
-],
-[
-"냉면",
-"naengmyeon",
-"cold noodles",
-"los fideos fríos"
-],
-[
-"삼겹살",
-"samgyeopsal",
-"pork belly",
-"la panceta de cerdo"
-],
-[
 "된장찌개",
 "doenjangjjigae",
 "soybean paste stew",
@@ -365,12 +227,6 @@
 "sseolda",
 "to slice",
 "cortar"
-],
-[
-"넣다",
-"neotda",
-"to put in",
-"meter"
 ]
 ],
 "옷과 쇼핑": [
@@ -423,12 +279,6 @@
 "los calcetines"
 ],
 [
-"모자",
-"moja",
-"hat",
-"el sombrero"
-],
-[
 "안경",
 "angyeong",
 "glasses",
@@ -447,40 +297,10 @@
 "la bufanda"
 ],
 [
-"우산",
-"usan",
-"umbrella",
-"el paraguas"
-],
-[
 "반지",
 "banji",
 "ring",
 "el anillo"
-],
-[
-"시계",
-"sigye",
-"watch",
-"el reloj"
-],
-[
-"입다",
-"ipda",
-"to wear (clothes)",
-"ponerse (ropa)"
-],
-[
-"신다",
-"sinda",
-"to wear (shoes)",
-"calzarse"
-],
-[
-"쓰다",
-"sseuda",
-"to wear (hat/glasses)",
-"ponerse (sombrero/gafas)"
 ],
 [
 "끼다",
@@ -503,12 +323,6 @@
 ],
 "취미와 여가": [
 [
-"영화관",
-"yeonghwagwan",
-"movie theater",
-"el cine"
-],
-[
 "공연장",
 "gongyeonjang",
 "performance hall",
@@ -519,18 +333,6 @@
 "misulgwan",
 "art museum",
 "el museo de arte"
-],
-[
-"박물관",
-"bakmulgwan",
-"museum",
-"el museo"
-],
-[
-"놀이공원",
-"noligongwon",
-"amusement park",
-"el parque de atracciones"
 ],
 [
 "산책",
@@ -561,24 +363,6 @@
 "yoga",
 "yoga",
 "el yoga"
-],
-[
-"게임",
-"geim",
-"game",
-"el juego"
-],
-[
-"사진",
-"sajin",
-"photo",
-"la foto"
-],
-[
-"그림",
-"geurim",
-"painting",
-"el dibujo"
 ],
 [
 "노래방",
@@ -625,36 +409,6 @@
 ],
 "일상 동사 4": [
 [
-"일어나다",
-"ileonada",
-"to get up",
-"levantarse"
-],
-[
-"눕다",
-"nupda",
-"to lie down",
-"acostarse"
-],
-[
-"앉다",
-"anjda",
-"to sit",
-"sentarse"
-],
-[
-"서다",
-"seoda",
-"to stand",
-"estar de pie"
-],
-[
-"걷다",
-"geotda",
-"to walk",
-"caminar"
-],
-[
 "뛰다",
 "ttwida",
 "to run / jump",
@@ -667,79 +421,13 @@
 "levantar / sostener"
 ],
 [
-"놓다",
-"notda",
-"to put down",
-"poner"
-],
-[
-"열다",
-"yeolda",
-"to open",
-"abrir"
-],
-[
-"닫다",
-"datda",
-"to close",
-"cerrar"
-],
-[
-"켜다",
-"kyeoda",
-"to turn on",
-"encender"
-],
-[
-"끄다",
-"kkeuda",
-"to turn off",
-"apagar"
-],
-[
 "잠그다",
 "jamgeuda",
 "to lock",
 "cerrar con llave"
-],
-[
-"씻다",
-"ssitda",
-"to wash",
-"lavar"
-],
-[
-"닦다",
-"dakkda",
-"to wipe / brush",
-"limpiar / cepillar"
-],
-[
-"꺼내다",
-"kkeonaeda",
-"to take out",
-"sacar"
 ]
 ],
 "생각과 말": [
-[
-"생각하다",
-"saenggakhada",
-"to think",
-"pensar"
-],
-[
-"기억하다",
-"gieokhada",
-"to remember",
-"recordar"
-],
-[
-"잊다",
-"itda",
-"to forget",
-"olvidar"
-],
 [
 "알리다",
 "alrida",
@@ -747,40 +435,10 @@
 "avisar"
 ],
 [
-"대답하다",
-"daedaphada",
-"to answer",
-"responder"
-],
-[
 "질문하다",
 "jilmunhada",
 "to ask a question",
 "preguntar"
-],
-[
-"말하다",
-"malhada",
-"to speak",
-"hablar"
-],
-[
-"이야기하다",
-"iyagihada",
-"to talk",
-"conversar"
-],
-[
-"부탁하다",
-"butakhada",
-"to ask a favor",
-"pedir un favor"
-],
-[
-"약속하다",
-"yaksokhada",
-"to promise",
-"prometer"
 ],
 [
 "사과하다",
