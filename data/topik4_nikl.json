@@ -6829,6 +6829,684 @@
 "jeokgeukjeok",
 "active",
 "activo"
+],
+[
+"적성",
+"jeokseong",
+"aptitude",
+"la aptitud"
+],
+[
+"적용",
+"jeokyong",
+"application",
+"la aplicación"
+],
+[
+"적응",
+"jeokeung",
+"adaptation",
+"la adaptación"
+],
+[
+"전개",
+"jeongae",
+"development",
+"el desarrollo"
+],
+[
+"전달",
+"jeondal",
+"delivery",
+"la transmisión"
+],
+[
+"전문적",
+"jeonmunjeok",
+"professional",
+"profesional"
+],
+[
+"전용",
+"jeonyong",
+"exclusive use",
+"el uso exclusivo"
+],
+[
+"전제",
+"jeonje",
+"premise",
+"la premisa"
+],
+[
+"전후",
+"jeonhu",
+"before and after",
+"antes y después"
+],
+[
+"절대",
+"jeoldae",
+"absolute",
+"absoluto"
+],
+[
+"절망",
+"jeolmang",
+"despair",
+"la desesperación"
+],
+[
+"절차",
+"jeolcha",
+"procedure",
+"el procedimiento"
+],
+[
+"점검",
+"jeomgeom",
+"inspection",
+"la revisión"
+],
+[
+"점잖다",
+"jeomjanhda",
+"to be dignified",
+"ser decoroso"
+],
+[
+"점차",
+"jeomcha",
+"gradually",
+"gradualmente"
+],
+[
+"접근",
+"jeopgeun",
+"approach",
+"el acceso"
+],
+[
+"접어들다",
+"jeopeodeulda",
+"to enter (a stage)",
+"entrar en"
+],
+[
+"접촉",
+"jeopchok",
+"contact",
+"el contacto"
+],
+[
+"접하다",
+"jeophada",
+"to come in contact with",
+"entrar en contacto"
+],
+[
+"정기",
+"jeonggi",
+"regular",
+"periódico"
+],
+[
+"정당",
+"jeongdang",
+"political party",
+"el partido político"
+],
+[
+"정반대",
+"jeongbandae",
+"exact opposite",
+"el polo opuesto"
+],
+[
+"정성",
+"jeongseong",
+"devotion",
+"la dedicación"
+],
+[
+"정작",
+"jeongjak",
+"actually",
+"en realidad"
+],
+[
+"정착",
+"jeongchak",
+"settlement",
+"el asentamiento"
+],
+[
+"제거",
+"jegeo",
+"removal",
+"la eliminación"
+],
+[
+"제시",
+"jesi",
+"presentation",
+"la presentación"
+],
+[
+"제약",
+"jeyak",
+"restriction",
+"la restricción"
+],
+[
+"조기",
+"jogi",
+"early",
+"temprano"
+],
+[
+"조작",
+"jojak",
+"manipulation",
+"la manipulación"
+],
+[
+"조절",
+"jojeol",
+"adjustment",
+"la regulación"
+],
+[
+"존재",
+"jonjae",
+"existence",
+"la existencia"
+],
+[
+"좀처럼",
+"jomcheoreom",
+"hardly",
+"apenas"
+],
+[
+"종합",
+"jonghap",
+"synthesis",
+"la síntesis"
+],
+[
+"주관적",
+"jugwanjeok",
+"subjective",
+"subjetivo"
+],
+[
+"주목",
+"jumok",
+"attention",
+"la atención"
+],
+[
+"주요",
+"juyo",
+"main",
+"principal"
+],
+[
+"주저앉다",
+"jujeoanjda",
+"to sit down heavily",
+"desplomarse"
+],
+[
+"줄곧",
+"julgot",
+"all along",
+"constantemente"
+],
+[
+"중단",
+"jungdan",
+"interruption",
+"la interrupción"
+],
+[
+"중독",
+"jungdok",
+"addiction",
+"la adicción"
+],
+[
+"중소기업",
+"jungsogieop",
+"small and medium business",
+"la pyme"
+],
+[
+"즉",
+"jeuk",
+"that is",
+"es decir"
+],
+[
+"증거",
+"jeunggeo",
+"evidence",
+"la prueba"
+],
+[
+"지극히",
+"jigeukhi",
+"extremely",
+"sumamente"
+],
+[
+"지급",
+"jigeup",
+"payment",
+"el pago"
+],
+[
+"지정",
+"jijeong",
+"designation",
+"la designación"
+],
+[
+"지혜롭다",
+"jihyeropda",
+"to be wise",
+"ser sabio"
+],
+[
+"진리",
+"jinri",
+"truth",
+"la verdad"
+],
+[
+"진술",
+"jinsul",
+"statement",
+"la declaración"
+],
+[
+"진출",
+"jinchul",
+"advancement",
+"el avance"
+],
+[
+"집단",
+"jipdan",
+"group",
+"el grupo"
+],
+[
+"집중적",
+"jipjungjeok",
+"intensive",
+"intensivo"
+],
+[
+"차원",
+"chawon",
+"dimension / level",
+"la dimensión"
+],
+[
+"착각",
+"chakgak",
+"illusion",
+"el error"
+],
+[
+"창작",
+"changjak",
+"creation",
+"la creación"
+],
+[
+"창조",
+"changjo",
+"creation",
+"la creación"
+],
+[
+"채택",
+"chaetaek",
+"adoption",
+"la adopción"
+],
+[
+"처벌",
+"cheobeol",
+"punishment",
+"el castigo"
+],
+[
+"처하다",
+"cheohada",
+"to be in (situation)",
+"encontrarse"
+],
+[
+"철저히",
+"cheoljeohi",
+"thoroughly",
+"a fondo"
+],
+[
+"청하다",
+"cheonghada",
+"to request",
+"solicitar"
+],
+[
+"체계",
+"chegye",
+"system",
+"el sistema"
+],
+[
+"체면",
+"chemyeon",
+"face / dignity",
+"el prestigio"
+],
+[
+"초점",
+"chojeom",
+"focus",
+"el enfoque"
+],
+[
+"추진",
+"chujin",
+"promotion",
+"el impulso"
+],
+[
+"추측",
+"chucheuk",
+"guess",
+"la conjetura"
+],
+[
+"출신",
+"chulsin",
+"origin",
+"el origen"
+],
+[
+"출판",
+"chulpan",
+"publishing",
+"la publicación"
+],
+[
+"출현",
+"chulhyeon",
+"appearance",
+"la aparición"
+],
+[
+"측",
+"cheuk",
+"side",
+"el lado"
+],
+[
+"쾌적하다",
+"kwaejeokhada",
+"to be comfortable",
+"ser confortable"
+],
+[
+"타고나다",
+"tagonada",
+"to be born with",
+"nacer con"
+],
+[
+"타인",
+"tain",
+"others",
+"los demás"
+],
+[
+"탄생",
+"tansaeng",
+"birth",
+"el nacimiento"
+],
+[
+"탈출",
+"talchul",
+"escape",
+"la fuga"
+],
+[
+"터뜨리다",
+"teotteurida",
+"to burst",
+"reventar"
+],
+[
+"토의",
+"toui",
+"discussion",
+"el debate"
+],
+[
+"특성",
+"teukseong",
+"characteristic",
+"la característica"
+],
+[
+"특수",
+"teuksu",
+"special",
+"especial"
+],
+[
+"특정",
+"teukjeong",
+"specific",
+"específico"
+],
+[
+"파괴",
+"pagoe",
+"destruction",
+"la destrucción"
+],
+[
+"펴내다",
+"pyeonaeda",
+"to publish",
+"publicar"
+],
+[
+"폐지",
+"pyeji",
+"abolition",
+"la abolición"
+],
+[
+"폭넓다",
+"pokneolbda",
+"to be broad",
+"ser amplio"
+],
+[
+"표면",
+"pyomyeon",
+"surface",
+"la superficie"
+],
+[
+"표준",
+"pyojun",
+"standard",
+"el estándar"
+],
+[
+"품다",
+"pumda",
+"to harbor",
+"albergar"
+],
+[
+"풍기다",
+"punggida",
+"to give off",
+"desprender"
+],
+[
+"학문",
+"hakmun",
+"learning",
+"el saber"
+],
+[
+"합리적",
+"haprijeok",
+"rational",
+"racional"
+],
+[
+"항의",
+"hangui",
+"protest",
+"la protesta"
+],
+[
+"해당",
+"haedang",
+"relevant",
+"correspondiente"
+],
+[
+"해방",
+"haebang",
+"liberation",
+"la liberación"
+],
+[
+"해설",
+"haeseol",
+"commentary",
+"el comentario"
+],
+[
+"해소",
+"haeso",
+"resolution / relief",
+"la eliminación"
+],
+[
+"핵심",
+"haeksim",
+"core",
+"el núcleo"
+],
+[
+"행위",
+"haengwi",
+"act",
+"el acto"
+],
+[
+"행하다",
+"haenghada",
+"to perform",
+"realizar"
+],
+[
+"허가",
+"heoga",
+"permission",
+"el permiso"
+],
+[
+"허용",
+"heoyong",
+"allowance",
+"la admisión"
+],
+[
+"헤아리다",
+"hearida",
+"to fathom / count",
+"calcular"
+],
+[
+"협력",
+"hyeopryeok",
+"cooperation",
+"la cooperación"
+],
+[
+"협조",
+"hyeopjo",
+"cooperation",
+"la colaboración"
+],
+[
+"형성",
+"hyeongseong",
+"formation",
+"la formación"
+],
+[
+"화폐",
+"hwapye",
+"currency",
+"la moneda"
+],
+[
+"확보",
+"hwakbo",
+"securing",
+"el aseguramiento"
+],
+[
+"확산",
+"hwaksan",
+"spread",
+"la propagación"
+],
+[
+"확장",
+"hwakjang",
+"expansion",
+"la expansión"
+],
+[
+"회담",
+"hoedam",
+"talks",
+"la conversación oficial"
+],
+[
+"효율적",
+"hyoyuljeok",
+"efficient",
+"eficiente"
+],
+[
+"흔적",
+"heunjeok",
+"trace",
+"el rastro"
+],
+[
+"희생",
+"huisaeng",
+"sacrifice",
+"el sacrificio"
 ]
 ]
 },
