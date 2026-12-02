@@ -1627,6 +1627,546 @@
 "ppudeutada",
 "to feel proud",
 "sentirse orgulloso"
+],
+[
+"사면초가",
+"samyeonchoga",
+"surrounded by enemies",
+"la situación desesperada"
+],
+[
+"산전수전",
+"sanjeonsujeon",
+"all kinds of hardships",
+"las mil batallas"
+],
+[
+"살신성인",
+"salsinseongin",
+"self-sacrifice for virtue",
+"el sacrificio por el bien"
+],
+[
+"소탐대실",
+"sotamdaesil",
+"penny wise, pound foolish",
+"perder mucho por poco"
+],
+[
+"속수무책",
+"soksumuchaek",
+"helplessness",
+"la impotencia"
+],
+[
+"수수방관",
+"susubanggwan",
+"standing idly by",
+"quedarse de brazos cruzados"
+],
+[
+"순망치한",
+"sunmangchihan",
+"interdependence",
+"la interdependencia"
+],
+[
+"시기상조",
+"sigisangjo",
+"being premature",
+"lo prematuro"
+],
+[
+"시시비비",
+"sisibibi",
+"right and wrong",
+"lo correcto y lo incorrecto"
+],
+[
+"신출귀몰",
+"sinchulgwimol",
+"appearing and vanishing freely",
+"la ubicuidad"
+],
+[
+"십시일반",
+"sipsiilban",
+"many hands make light work",
+"la unión hace la fuerza"
+],
+[
+"사근사근하다",
+"sageunsageunhada",
+"to be amiable",
+"ser afable"
+],
+[
+"사족",
+"sajok",
+"unnecessary addition",
+"lo superfluo"
+],
+[
+"삼삼하다",
+"samsamhada",
+"to be lightly seasoned",
+"estar suave"
+],
+[
+"상투적",
+"sangtujeok",
+"clichéd",
+"trillado"
+],
+[
+"서먹하다",
+"seomeokada",
+"to feel awkward",
+"sentirse incómodo"
+],
+[
+"소담하다",
+"sodamhada",
+"to be neat and pretty",
+"ser bonito"
+],
+[
+"수월하다",
+"suwolhada",
+"to be easy",
+"ser fácil"
+],
+[
+"시큰둥하다",
+"sikeundunghada",
+"to be indifferent",
+"ser indiferente"
+],
+[
+"심드렁하다",
+"simdeureonghada",
+"to be uninterested",
+"estar desganado"
+],
+[
+"씁쓸하다",
+"sseupsseulhada",
+"to be bittersweet",
+"ser amargo"
+],
+[
+"아전인수",
+"ajeoninsu",
+"self-serving interpretation",
+"arrimar el ascua a su sardina"
+],
+[
+"안하무인",
+"anhamuin",
+"arrogance",
+"la arrogancia"
+],
+[
+"애지중지",
+"aejijungji",
+"treasuring dearly",
+"el cuidado extremo"
+],
+[
+"약육강식",
+"yagyukgangsik",
+"survival of the fittest",
+"la ley del más fuerte"
+],
+[
+"어부지리",
+"eobujiri",
+"third party's gain",
+"el beneficio del tercero"
+],
+[
+"어불성설",
+"eobulseongseol",
+"absurdity",
+"el absurdo"
+],
+[
+"역지사지",
+"yeokjisaji",
+"putting oneself in another's shoes",
+"ponerse en el lugar del otro"
+],
+[
+"오리무중",
+"orimujung",
+"being in a fog",
+"el misterio total"
+],
+[
+"오매불망",
+"omaebulmang",
+"longing day and night",
+"el anhelo constante"
+],
+[
+"온고지신",
+"ongojisin",
+"learning from the past",
+"aprender del pasado"
+],
+[
+"와신상담",
+"wasinsangdam",
+"enduring hardship for revenge",
+"soportar penurias por un objetivo"
+],
+[
+"우왕좌왕",
+"uwangjwawang",
+"running around confused",
+"ir de un lado a otro"
+],
+[
+"우유부단",
+"uyubudan",
+"indecisiveness",
+"la indecisión"
+],
+[
+"유비무환",
+"yubimuhwan",
+"preparedness prevents trouble",
+"más vale prevenir que curar"
+],
+[
+"이구동성",
+"igudongseong",
+"with one voice",
+"al unísono"
+],
+[
+"인과응보",
+"ingwaeungbo",
+"karma",
+"el karma"
+],
+[
+"일거양득",
+"ilgeoyangdeuk",
+"killing two birds with one stone",
+"matar dos pájaros de un tiro"
+],
+[
+"일취월장",
+"ilchwiwoljang",
+"rapid progress",
+"el progreso rápido"
+],
+[
+"일편단심",
+"ilpyeondansim",
+"single-hearted devotion",
+"la lealtad inquebrantable"
+],
+[
+"아등바등",
+"adeungbadeung",
+"struggling hard",
+"a duras penas"
+],
+[
+"아리송하다",
+"arisonghada",
+"to be ambiguous",
+"ser confuso"
+],
+[
+"안간힘",
+"anganhim",
+"desperate effort",
+"el esfuerzo desesperado"
+],
+[
+"애꿎다",
+"aekkutda",
+"to be innocent (wronged)",
+"ser inocente"
+],
+[
+"애당초",
+"aedangcho",
+"from the very beginning",
+"desde el principio"
+],
+[
+"얼버무리다",
+"eolbeomurida",
+"to equivocate",
+"eludir"
+],
+[
+"엄두",
+"eomdu",
+"courage to attempt",
+"el valor para intentar"
+],
+[
+"오롯이",
+"orosi",
+"wholly",
+"íntegramente"
+],
+[
+"옹졸하다",
+"ongjolhada",
+"to be narrow-minded",
+"ser mezquino"
+],
+[
+"우두커니",
+"udukeoni",
+"blankly",
+"absorto"
+],
+[
+"으레",
+"eure",
+"as a matter of course",
+"por costumbre"
+],
+[
+"을씨년스럽다",
+"eulssinyeonseureopda",
+"to be dreary",
+"ser lúgubre"
+],
+[
+"이골",
+"igol",
+"being accustomed",
+"la costumbre"
+],
+[
+"자업자득",
+"jaeopjadeuk",
+"you reap what you sow",
+"quien siembra vientos recoge tempestades"
+],
+[
+"자화자찬",
+"jahwajachan",
+"self-praise",
+"el autobombo"
+],
+[
+"작심삼일",
+"jaksimsamil",
+"short-lived resolution",
+"la determinación efímera"
+],
+[
+"전화위복",
+"jeonhwawibok",
+"turning misfortune into blessing",
+"convertir la desgracia en fortuna"
+],
+[
+"조삼모사",
+"josammosa",
+"playing with words to deceive",
+"el engaño"
+],
+[
+"주객전도",
+"jugaekjeondo",
+"putting the cart before the horse",
+"invertir las prioridades"
+],
+[
+"죽마고우",
+"jungmagou",
+"childhood friend",
+"el amigo de la infancia"
+],
+[
+"진퇴양난",
+"jintoeyangnan",
+"dilemma",
+"el dilema"
+],
+[
+"천고마비",
+"cheongomabi",
+"autumn's high sky",
+"el otoño agradable"
+],
+[
+"천차만별",
+"cheonchamanbyeol",
+"infinite variety",
+"la gran diversidad"
+],
+[
+"청출어람",
+"cheongchureoram",
+"pupil surpassing master",
+"el alumno supera al maestro"
+],
+[
+"초지일관",
+"chojiilgwan",
+"consistency of purpose",
+"la perseverancia"
+],
+[
+"칠전팔기",
+"chiljeonpalgi",
+"never giving up",
+"levantarse tras caer"
+],
+[
+"타산지석",
+"tasanjiseok",
+"lesson from others' mistakes",
+"aprender de errores ajenos"
+],
+[
+"토사구팽",
+"tosagupaeng",
+"discarding after use",
+"usar y tirar"
+],
+[
+"파죽지세",
+"pajukjise",
+"irresistible force",
+"el avance imparable"
+],
+[
+"함흥차사",
+"hamheungchasa",
+"no news",
+"sin noticias"
+],
+[
+"허심탄회",
+"heosimtanhoe",
+"frankness",
+"la franqueza"
+],
+[
+"호시탐탐",
+"hositamtam",
+"watching for a chance",
+"acechar la oportunidad"
+],
+[
+"홍익인간",
+"hongigingan",
+"benefiting all humanity",
+"el beneficio para la humanidad"
+],
+[
+"횡설수설",
+"hoengseolsuseol",
+"incoherent talk",
+"la palabrería incoherente"
+],
+[
+"후회막급",
+"huhoemakgeup",
+"bitter regret",
+"el arrepentimiento profundo"
+],
+[
+"자초지종",
+"jachojijong",
+"whole story",
+"toda la historia"
+],
+[
+"잔망스럽다",
+"janmangseureopda",
+"to be cheeky",
+"ser travieso"
+],
+[
+"전전긍긍",
+"jeonjeongeunggeung",
+"being on tenterhooks",
+"la inquietud"
+],
+[
+"조바심",
+"jobasim",
+"impatience",
+"la impaciencia"
+],
+[
+"짐짓",
+"jimjit",
+"deliberately",
+"deliberadamente"
+],
+[
+"차일피일",
+"chailpiil",
+"putting off day by day",
+"el aplazamiento"
+],
+[
+"천덕꾸러기",
+"cheondeokkkureogi",
+"black sheep",
+"la oveja negra"
+],
+[
+"치다꺼리",
+"chidakkeori",
+"taking care of",
+"el cuidado"
+],
+[
+"탐탁하다",
+"tamtakada",
+"to be satisfactory",
+"ser satisfactorio"
+],
+[
+"푸대접",
+"pudaejeop",
+"cold treatment",
+"el maltrato"
+],
+[
+"하릴없이",
+"harireobsi",
+"helplessly",
+"sin remedio"
+],
+[
+"허투루",
+"heoturu",
+"carelessly",
+"a la ligera"
+],
+[
+"헛되다",
+"heotdoeda",
+"to be vain",
+"ser vano"
+],
+[
+"호락호락하다",
+"horakorakada",
+"to be easy to deal with",
+"ser fácil"
+],
+[
+"흐지부지",
+"heujibuji",
+"fizzling out",
+"el quedar en nada"
 ]
 ]
 },

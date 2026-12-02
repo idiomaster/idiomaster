@@ -3733,6 +3733,900 @@
 "ppyeodae",
 "framework",
 "la estructura"
+],
+[
+"사면",
+"samyeon",
+"amnesty",
+"la amnistía"
+],
+[
+"사명감",
+"samyeonggam",
+"sense of duty",
+"el sentido del deber"
+],
+[
+"사안",
+"saan",
+"matter / issue",
+"el asunto"
+],
+[
+"사양",
+"sayang",
+"declining / specification",
+"la declinación / la especificación"
+],
+[
+"사주",
+"saju",
+"instigation",
+"la instigación"
+],
+[
+"사치",
+"sachi",
+"luxury",
+"el lujo"
+],
+[
+"삭감",
+"sakgam",
+"cut / reduction",
+"el recorte"
+],
+[
+"산출",
+"sanchul",
+"calculation / output",
+"el cálculo"
+],
+[
+"산하",
+"sanha",
+"affiliated",
+"afiliado"
+],
+[
+"상반되다",
+"sangbandoeda",
+"to be contrary",
+"ser opuesto"
+],
+[
+"상응",
+"sangeung",
+"correspondence",
+"la correspondencia"
+],
+[
+"상주",
+"sangju",
+"residing / chief mourner",
+"residente"
+],
+[
+"상쇄",
+"sangswae",
+"offset",
+"la compensación"
+],
+[
+"생색",
+"saengsaek",
+"showing off one's favor",
+"el alarde"
+],
+[
+"서슴없이",
+"seoseumeobsi",
+"without hesitation",
+"sin vacilar"
+],
+[
+"선도",
+"seondo",
+"leading",
+"el liderazgo"
+],
+[
+"선별",
+"seonbyeol",
+"selection",
+"la selección"
+],
+[
+"선입견",
+"seonipgyeon",
+"preconception",
+"el prejuicio"
+],
+[
+"선처",
+"seoncheo",
+"lenient treatment",
+"la clemencia"
+],
+[
+"섭렵",
+"seomnyeop",
+"wide reading",
+"la lectura extensa"
+],
+[
+"성급하다",
+"seonggeupada",
+"to be hasty",
+"ser impaciente"
+],
+[
+"성행",
+"seonghaeng",
+"prevalence",
+"la popularidad"
+],
+[
+"소진",
+"sojin",
+"exhaustion",
+"el agotamiento"
+],
+[
+"손색",
+"sonsaek",
+"inferiority",
+"la inferioridad"
+],
+[
+"쇄도",
+"swaedo",
+"rush / flood",
+"la avalancha"
+],
+[
+"수긍",
+"sugeung",
+"assent",
+"la aceptación"
+],
+[
+"수렴",
+"suryeom",
+"convergence",
+"la convergencia"
+],
+[
+"수록",
+"surok",
+"inclusion (in a book)",
+"la inclusión"
+],
+[
+"수반",
+"suban",
+"accompaniment",
+"el acompañamiento"
+],
+[
+"수습",
+"suseup",
+"handling / apprenticeship",
+"el control / las prácticas"
+],
+[
+"숙고",
+"sukgo",
+"deliberation",
+"la reflexión"
+],
+[
+"순탄하다",
+"suntanhada",
+"to be smooth",
+"ser fluido"
+],
+[
+"술술",
+"sulsul",
+"smoothly",
+"con fluidez"
+],
+[
+"숭고하다",
+"sunggohada",
+"to be sublime",
+"ser sublime"
+],
+[
+"습득",
+"seupdeuk",
+"acquisition",
+"la adquisición"
+],
+[
+"시사",
+"sisa",
+"current affairs / suggestion",
+"la actualidad / la sugerencia"
+],
+[
+"시정",
+"sijeong",
+"correction",
+"la corrección"
+],
+[
+"식견",
+"sikgyeon",
+"insight",
+"el discernimiento"
+],
+[
+"신뢰도",
+"silloedo",
+"reliability",
+"la fiabilidad"
+],
+[
+"신속하다",
+"sinsokada",
+"to be swift",
+"ser rápido"
+],
+[
+"실마리",
+"silmari",
+"clue",
+"la pista"
+],
+[
+"실추",
+"silchu",
+"loss (of reputation)",
+"el deterioro"
+],
+[
+"심오하다",
+"simohada",
+"to be profound",
+"ser profundo"
+],
+[
+"심혈",
+"simhyeol",
+"heart and soul",
+"el esfuerzo total"
+],
+[
+"쌍방",
+"ssangbang",
+"both sides",
+"ambas partes"
+],
+[
+"쏠리다",
+"ssollida",
+"to lean / be drawn",
+"inclinarse"
+],
+[
+"쓸모",
+"sseulmo",
+"use / usefulness",
+"la utilidad"
+],
+[
+"아랑곳",
+"aranggot",
+"concern / heed",
+"la atención"
+],
+[
+"안목",
+"anmok",
+"discerning eye",
+"el buen ojo"
+],
+[
+"안이하다",
+"anihada",
+"to be complacent",
+"ser complaciente"
+],
+[
+"알선",
+"alseon",
+"mediation / arrangement",
+"la intermediación"
+],
+[
+"압도",
+"apdo",
+"overwhelming",
+"el dominio"
+],
+[
+"압박",
+"apbak",
+"pressure",
+"la presión"
+],
+[
+"애로",
+"aero",
+"difficulty / bottleneck",
+"la dificultad"
+],
+[
+"애착",
+"aechak",
+"attachment",
+"el apego"
+],
+[
+"야기",
+"yagi",
+"causing",
+"la provocación"
+],
+[
+"양성",
+"yangseong",
+"training / fostering",
+"la formación"
+],
+[
+"억제",
+"eokje",
+"suppression",
+"la contención"
+],
+[
+"엄수",
+"eomsu",
+"strict observance",
+"el cumplimiento estricto"
+],
+[
+"여지",
+"yeoji",
+"room / scope",
+"el margen"
+],
+[
+"역량",
+"yeongnyang",
+"capability",
+"la capacidad"
+],
+[
+"역설",
+"yeokseol",
+"paradox / emphasis",
+"la paradoja / el énfasis"
+],
+[
+"연루",
+"yeollu",
+"involvement (in a crime)",
+"la implicación"
+],
+[
+"연면적",
+"yeonmyeonjeok",
+"total floor area",
+"la superficie total"
+],
+[
+"열악하다",
+"yeorakada",
+"to be poor (conditions)",
+"ser precario"
+],
+[
+"염두",
+"yeomdu",
+"mind (keeping in mind)",
+"la mente"
+],
+[
+"영위",
+"yeongwi",
+"leading (a life)",
+"el llevar (una vida)"
+],
+[
+"예속",
+"yesok",
+"subordination",
+"la subordinación"
+],
+[
+"와해",
+"wahae",
+"collapse",
+"el colapso"
+],
+[
+"왜곡",
+"waegok",
+"distortion",
+"la distorsión"
+],
+[
+"용이하다",
+"yongihada",
+"to be easy",
+"ser fácil"
+],
+[
+"우발적",
+"ubaljeok",
+"accidental",
+"accidental"
+],
+[
+"우위",
+"uwi",
+"superiority",
+"la ventaja"
+],
+[
+"운운",
+"unun",
+"so and so (mentioning)",
+"el mencionar"
+],
+[
+"원활하다",
+"wonhwalhada",
+"to be smooth",
+"ser fluido"
+],
+[
+"위축",
+"wichuk",
+"shrinking / intimidation",
+"la contracción"
+],
+[
+"유념",
+"yunyeom",
+"bearing in mind",
+"el tener en cuenta"
+],
+[
+"유도",
+"yudo",
+"inducement / judo",
+"la inducción / el judo"
+],
+[
+"유보",
+"yubo",
+"reservation / postponement",
+"la reserva"
+],
+[
+"유연하다",
+"yuyeonhada",
+"to be flexible",
+"ser flexible"
+],
+[
+"유치",
+"yuchi",
+"attraction (of investment)",
+"la atracción"
+],
+[
+"윤택하다",
+"yuntaekada",
+"to be affluent",
+"ser próspero"
+],
+[
+"은폐",
+"eunpye",
+"concealment",
+"el encubrimiento"
+],
+[
+"응집",
+"eungjip",
+"cohesion",
+"la cohesión"
+],
+[
+"의거",
+"uigeo",
+"basis (based on)",
+"la base"
+],
+[
+"의아하다",
+"uiahada",
+"to be puzzled",
+"estar perplejo"
+],
+[
+"이견",
+"igyeon",
+"differing opinion",
+"la discrepancia"
+],
+[
+"이바지",
+"ibaji",
+"contribution",
+"la contribución"
+],
+[
+"이행",
+"ihaeng",
+"fulfillment / transition",
+"el cumplimiento / la transición"
+],
+[
+"인색하다",
+"insaekada",
+"to be stingy",
+"ser tacaño"
+],
+[
+"일관성",
+"ilgwanseong",
+"consistency",
+"la coherencia"
+],
+[
+"일임",
+"irim",
+"entrusting entirely",
+"la delegación total"
+],
+[
+"임박",
+"imbak",
+"imminence",
+"la inminencia"
+],
+[
+"입증",
+"ipjeung",
+"proof",
+"la demostración"
+],
+[
+"자발적",
+"jabaljeok",
+"voluntary",
+"voluntario"
+],
+[
+"자생",
+"jasaeng",
+"self-sufficiency",
+"la autosuficiencia"
+],
+[
+"자제",
+"jaje",
+"self-restraint",
+"el autocontrol"
+],
+[
+"작정",
+"jakjeong",
+"intention",
+"la intención"
+],
+[
+"잠식",
+"jamsik",
+"encroachment",
+"la invasión"
+],
+[
+"잠정적",
+"jamjeongjeok",
+"provisional",
+"provisional"
+],
+[
+"장려",
+"jangnyeo",
+"encouragement",
+"el fomento"
+],
+[
+"재고",
+"jaego",
+"reconsideration / inventory",
+"la reconsideración / el inventario"
+],
+[
+"저하",
+"jeoha",
+"decline",
+"el descenso"
+],
+[
+"적신호",
+"jeoksinho",
+"red light (warning)",
+"la señal de alarma"
+],
+[
+"전락",
+"jeollak",
+"degradation",
+"la caída"
+],
+[
+"전무하다",
+"jeonmuhada",
+"to be nonexistent",
+"ser inexistente"
+],
+[
+"절감",
+"jeolgam",
+"reduction / keen awareness",
+"la reducción"
+],
+[
+"제고",
+"jego",
+"enhancement",
+"la mejora"
+],
+[
+"조율",
+"joyul",
+"coordination / tuning",
+"la coordinación"
+],
+[
+"존속",
+"jonsok",
+"continuation",
+"la permanencia"
+],
+[
+"좌절",
+"jwajeol",
+"frustration",
+"la frustración"
+],
+[
+"주시",
+"jusi",
+"close watch",
+"la observación atenta"
+],
+[
+"준수",
+"junsu",
+"compliance",
+"el cumplimiento"
+],
+[
+"지양",
+"jiyang",
+"avoidance (sublation)",
+"la superación"
+],
+[
+"지향",
+"jihyang",
+"orientation",
+"la orientación"
+],
+[
+"진척",
+"jincheok",
+"progress",
+"el avance"
+],
+[
+"집약",
+"jibyak",
+"concentration",
+"la concentración"
+],
+[
+"차질",
+"chajil",
+"setback",
+"el contratiempo"
+],
+[
+"착수",
+"chaksu",
+"commencement",
+"el inicio"
+],
+[
+"참작",
+"chamjak",
+"consideration",
+"la consideración"
+],
+[
+"창출",
+"changchul",
+"creation",
+"la creación"
+],
+[
+"척박하다",
+"cheokbakada",
+"to be barren",
+"ser árido"
+],
+[
+"철회",
+"cheolhoe",
+"withdrawal",
+"la retirada"
+],
+[
+"초래",
+"chorae",
+"bringing about",
+"la provocación"
+],
+[
+"촉구",
+"chokgu",
+"urging",
+"la exhortación"
+],
+[
+"충족",
+"chungjok",
+"satisfaction (of needs)",
+"la satisfacción"
+],
+[
+"취지",
+"chwiji",
+"purpose",
+"el propósito"
+],
+[
+"치중",
+"chijung",
+"emphasis",
+"el énfasis"
+],
+[
+"쾌거",
+"kwaegeo",
+"feat",
+"la hazaña"
+],
+[
+"타개",
+"tagae",
+"breakthrough",
+"la superación"
+],
+[
+"탈피",
+"talpi",
+"breaking away",
+"la ruptura"
+],
+[
+"태동",
+"taedong",
+"stirring / beginning",
+"el inicio"
+],
+[
+"토대",
+"todae",
+"foundation",
+"la base"
+],
+[
+"퇴보",
+"toebo",
+"regression",
+"el retroceso"
+],
+[
+"투철하다",
+"tucheolhada",
+"to be thorough",
+"ser firme"
+],
+[
+"파급",
+"pageup",
+"spread / ripple effect",
+"la repercusión"
+],
+[
+"파악",
+"paak",
+"grasp / understanding",
+"la comprensión"
+],
+[
+"편향",
+"pyeonhyang",
+"bias",
+"el sesgo"
+],
+[
+"폐해",
+"pyehae",
+"harmful effect",
+"el perjuicio"
+],
+[
+"표방",
+"pyobang",
+"advocacy",
+"la proclamación"
+],
+[
+"피력",
+"piryeok",
+"expression (of opinion)",
+"la expresión"
+],
+[
+"필연적",
+"piryeonjeok",
+"inevitable",
+"inevitable"
+],
+[
+"합당하다",
+"hapdanghada",
+"to be appropriate",
+"ser adecuado"
+],
+[
+"행보",
+"haengbo",
+"move / steps",
+"el paso"
+],
+[
+"확충",
+"hwakchung",
+"expansion",
+"la ampliación"
+],
+[
+"활성화",
+"hwalseonghwa",
+"revitalization",
+"la reactivación"
+],
+[
+"회의적",
+"hoeuijeok",
+"skeptical",
+"escéptico"
+],
+[
+"획기적",
+"hoekgijeok",
+"epoch-making",
+"revolucionario"
+],
+[
+"휩쓸리다",
+"hwipsseullida",
+"to be swept away",
+"ser arrastrado"
 ]
 ]
 },
