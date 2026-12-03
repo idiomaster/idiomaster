@@ -328,16 +328,32 @@ const isKo=()=>!!me&&me.native_lang!=="ko";            /* 한국어를 배우는
 const lvName=()=>isKo()?LV.slice(1)+"급":LV;
 const EASY=()=>LV==="A1"||LV==="T1"||LV==="T2";         /* 쉬운 수준은 모국어 힌트를 바로 보여줌 */
 const rm=w=>ROMAN[w]?` [${ROMAN[w]}]`:"";
-const ESLOADED={};
-/* 한국어 사용자용 스페인어 단어 확장 파일: data/es_words_A1.json = {"words":[["스페인어","한국어"],...]} */
+let TGT="es";try{TGT=localStorage.getItem("tl")==="en"?"en":"es"}catch(e){}
+const BASE={};
+/* 한국어 사용자용 학습 언어(스페인어/영어) 데이터: data/{es|en}_words_A1.json = {"words":[["외국어","한국어"],...]}
+   영어는 data/en_A1.json(단어·빈칸·순서·상황)을 기본으로 쓰고 en_words 파일을 이어 붙여요 */
 async function loadEsWords(lv){
-  if(ESLOADED[lv]||!WORDS[lv])return true;
-  try{
-    const r=await fetch("data/es_words_"+lv+".json");if(!r.ok)throw 0;
-    const d=await r.json(),seen=new Set(WORDS[lv].map(w=>w[0]));
-    (d.words||[]).forEach(w=>{if(Array.isArray(w)&&w.length>=2&&typeof w[0]==="string"&&!seen.has(w[0])){seen.add(w[0]);WORDS[lv].push([w[0],w[1]])}});
-  }catch(e){}
-  ESLOADED[lv]=true;return true;
+  if(!WORDS[lv])return true;
+  if(!BASE[lv])BASE[lv]={W:WORDS[lv].slice(),F:(FILL[lv]||[]).slice(),O:(ORDER[lv]||[]).slice(),S:(SIT[lv]||[]).slice()};
+  const get=async u=>{try{const r=await fetch(u);return r.ok?await r.json():null}catch(e){return null}};
+  const add=(W,seen,d)=>((d&&d.words)||[]).forEach(w=>{if(Array.isArray(w)&&w.length>=2&&typeof w[0]==="string"&&!seen.has(w[0])){seen.add(w[0]);W.push([w[0],w[1]])}});
+  if(TGT==="en"){
+    const [b,x]=await Promise.all([get("data/en_"+lv+".json"),get("data/en_words_"+lv+".json")]);
+    const W=[],seen=new Set();
+    if(b&&Array.isArray(b.words))b.words.forEach(o=>{if(o&&o.w&&o.t&&o.t.ko&&!seen.has(o.w)){seen.add(o.w);W.push([o.w,o.t.ko])}});
+    add(W,seen,x);
+    if(W.length){
+      WORDS[lv]=W;
+      FILL[lv]=((b&&b.fill)||[]).map(f=>[f.q,f.a,f.x,f.t.ko]);
+      ORDER[lv]=((b&&b.order)||[]).map(o=>[o.s,o.t.ko,o.alt||[]]);
+      SIT[lv]=((b&&b.situation)||[]).map(o=>[o.p,o.a,o.x,o.t.ko]);
+    }
+  }else{
+    const x=await get("data/es_words_"+lv+".json"),W=BASE[lv].W.slice(),seen=new Set(W.map(w=>w[0]));
+    add(W,seen,x);
+    WORDS[lv]=W;FILL[lv]=BASE[lv].F.slice();ORDER[lv]=BASE[lv].O.slice();SIT[lv]=BASE[lv].S.slice();
+  }
+  return true;
 }
 async function loadLevelData(lv){
   if(!isKo())return loadEsWords(lv);
@@ -1091,7 +1107,7 @@ function gReview(){
 
 /* ---------- 발음 듣기 (브라우저 내장 음성, 무료) ---------- */
 function speak(text,lang){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;const v=pickVoice(lang);if(v)u.voice=v;u.rate=.95;speechSynthesis.speak(u)}catch(e){}}
-const TL=()=>me.native_lang==="ko"?"es-ES":"ko-KR";
+const TL=()=>me.native_lang==="ko"?(TGT==="en"?"en-US":"es-ES"):"ko-KR";
 
 /* ---------- 내 단어장 ---------- */
 let VOC=[];
@@ -1180,6 +1196,10 @@ function renderLevels(){
   const c=L.find(x=>x.k===LV)||L[0];
   $("#lvinfo").innerHTML=`<b>${c.name}</b>`+(c.age?`<br>원어민 기준 비유: <b>${c.age}</b>`:"")+`<br><small>${c.desc}</small>`;
   const an=$("#agenote");if(an)an.style.display=ks?"none":"";
+  let ts=$("#tlsw");if(!ts){ts=document.createElement("div");ts.id="tlsw";ts.style.cssText="margin:8px 0;display:flex;gap:6px;align-items:center;font-size:13px";$("#lvinfo").after(ts)}
+  ts.style.display=ks?"none":"flex";
+  ts.innerHTML='<span>배울 언어</span>'+[["es","스페인어"],["en","영어"]].map(x=>`<button class="lvb ${x[0]===TGT?"on":""}" data-tl="${x[0]}" style="min-width:64px">${x[1]}</button>`).join("");
+  ts.querySelectorAll("button").forEach(b=>b.onclick=async()=>{TGT=b.dataset.tl;try{localStorage.setItem("tl",TGT)}catch(e){}await loadEsWords(LV);renderLevels()});
   document.querySelectorAll(".lvb").forEach(b=>b.onclick=async()=>{
     if(b.disabled)return;LV=b.dataset.l;try{localStorage.setItem(ks?"klv":"lv",LV)}catch(e){}
     await loadLevelData(LV);renderLevels();
