@@ -94,7 +94,7 @@ input,select{width:100%;border:1px solid var(--line);background:var(--surface);c
 .tile.sel{border-color:var(--lav-d);background:var(--lav)}
 .tile.ok{border-color:var(--sage-d);background:var(--sage);opacity:.85}
 .tile.bad{border-color:var(--err);background:var(--badbg)}
-.q{font-size:24px;margin:18px 0 6px}
+.q,.stt{font-size:24px;margin:18px 0 6px}
 .bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--sage-d)}
 .slot{min-height:58px;border:2px dashed var(--line);border-radius:16px;padding:8px;display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
 .pool{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
@@ -477,7 +477,7 @@ function gStory(){
 }
 function stStage(i){
   const W=WORDS[LV],t=tIdx(),n=1-t,ws=W.slice(i*6,i*6+6);
-  area.innerHTML='<h2 class="q">'+(i+1)+'단계 · 먼저 익혀요</h2><div id="lst"></div><button class="btn" id="stgo">시작!</button><button class="btn alt" id="stmp">지도로</button>';
+  area.innerHTML='<h2 class="stt">'+(i+1)+'단계 · 먼저 익혀요</h2><div id="lst"></div><button class="btn" id="stgo">시작!</button><button class="btn alt" id="stmp">지도로</button>';
   ws.forEach(w=>{const r=el('<div class="wrow"><button class="link spk">🔊</button><b>'+txt(w[t])+'</b><span>'+txt(w[n])+(isKo()&&ROMAN[w[t]]?' · '+txt(ROMAN[w[t]]):"")+'</span></div>');r.querySelector(".spk").onclick=()=>speak(w[t],TL());$("#lst").appendChild(r)});
   $("#stgo").onclick=()=>stQuiz(i,ws);$("#stmp").onclick=gStory;
 }
@@ -1519,7 +1519,75 @@ const TRL=[
 ["첫 메시지를 보내 보세요.","Send the first message.","Envía el primer mensaje."],["참여하기","Join","Unirse"],
 ["상대의 참여를 기다리고 있어요","Waiting for your friend to join","Esperando que tu amigo se una"],
 ["지금 참여할 수 있어요","You can join now","Puedes unirte ahora"],["제안이 만료됐어요","This proposal expired","La propuesta expiró"],
-["· 🎮 게임을 제안했어요","· 🎮 proposed a game","· 🎮 propuso un juego"],["· 새 메시지가 왔어요","· new message","· mensaje nuevo"]
+["· 🎮 게임을 제안했어요","· 🎮 proposed a game","· 🎮 propuso un juego"],["· 새 메시지가 왔어요","· new message","· mensaje nuevo"],
+["📚 공부","📚 Study","📚 Estudio"],
+["🎮 게임","🎮 Games","🎮 Juegos"],
+["차근차근 배우고 시험을 준비해요","Learn step by step and prepare for the exam","Aprende paso a paso y prepárate para el examen"],
+["재미있게 겨루며 단어를 익혀요","Learn words by playing and competing","Aprende palabras jugando y compitiendo"],
+["🗺️ 스토리 모드","🗺️ Story mode","🗺️ Modo historia"],
+["스토리 모드","Story mode","Modo historia"],
+["마을을 하나씩 열며 낱말을 모험처럼 익혀요","Unlock villages one by one and learn words like an adventure","Desbloquea pueblos uno a uno y aprende palabras como en una aventura"],
+["⏱️ 단어 서바이벌","⏱️ Word survival","⏱️ Supervivencia de palabras"],
+["단어 서바이벌","Word survival","Supervivencia de palabras"],
+["시간 안에 목숨 3개로 몇 개나 맞출까요?","How many can you get right in time with 3 lives?","¿Cuántas aciertas a tiempo con 3 vidas?"],
+["🃏 카드 뒤집기","🃏 Card flip","🃏 Voltear cartas"],
+["카드 뒤집기","Card flip","Voltear cartas"],
+["같은 뜻의 카드 두 장을 기억해서 찾아요","Remember and find two cards with the same meaning","Recuerda y encuentra dos cartas con el mismo significado"],
+["🎯 빙고","🎯 Bingo","🎯 Bingo"],
+["빙고","Bingo","Bingo"],
+["뜻에 맞는 낱말을 눌러 3줄을 만들어요","Tap the matching words to make 3 lines","Toca las palabras correctas para hacer 3 líneas"],
+["ㄱ 한글 자모 퍼즐","ㄱ Hangul jamo puzzle","ㄱ Puzle de jamo hangul"],
+["한글 자모 퍼즐","Hangul jamo puzzle","Puzle de jamo hangul"],
+["자음과 모음을 조합해 낱말을 완성해요","Combine consonants and vowels to build the word","Combina consonantes y vocales para formar la palabra"],
+["🏅 내 배지","🏅 My badges","🏅 Mis insignias"],
+["내 배지","My badges","Mis insignias"],
+["마을을 하나씩 열면서 낱말을 익혀요","Open the villages one by one and learn the words","Abre los pueblos uno a uno y aprende las palabras"],
+["새싹 마을","Sprout Village","Pueblo Brote"],
+["시냇물 마을","Brook Village","Pueblo Arroyo"],
+["달빛 마을","Moonlight Village","Pueblo Luz de Luna"],
+["바람 언덕","Wind Hill","Colina del Viento"],
+["별빛 항구","Starlight Harbor","Puerto Luz de Estrellas"],
+["구름 성","Cloud Castle","Castillo de Nubes"],
+["꽃구름 숲","Blossom Cloud Forest","Bosque de Nubes en Flor"],
+["용의 산","Dragon Mountain","Montaña del Dragón"],
+["오로라 호수","Aurora Lake","Lago Aurora"],
+["하늘 궁전","Sky Palace","Palacio del Cielo"],
+["같은 뜻의 카드 두 장을 찾아요","Find two cards with the same meaning","Encuentra dos cartas con el mismo significado"],
+["뜻에 맞는 낱말을 눌러요 · 3줄이면 승리!","Tap the word that matches the meaning · 3 lines wins!","Toca la palabra que coincide con el significado · ¡3 líneas ganan!"],
+["자음과 모음을 순서대로 눌러 낱말을 만들어요","Tap consonants and vowels in order to build the word","Toca consonantes y vocales en orden para formar la palabra"],
+["지우기","Undo","Borrar"],
+["시작!","Start!","¡Empezar!"],
+["지도로","Back to map","Al mapa"],
+["다시 도전","Try again","Reintentar"],
+["다음 단계","Next stage","Siguiente etapa"],
+["아깝다!","So close!","¡Casi!"],
+["단계 클리어!","Stage clear!","¡Etapa superada!"],
+["게임 오버","Game over","Fin del juego"],
+["빙고 승리!","Bingo! You win!","¡Bingo! ¡Ganaste!"],
+["게임 종료","Game ended","Juego terminado"],
+["첫 걸음","First steps","Primeros pasos"],
+["게임을 처음 끝냈어요","You finished your first game","Terminaste tu primer juego"],
+["XP 100 달성","Reached 100 XP","Alcanzaste 100 XP"],
+["XP 500 달성","Reached 500 XP","Alcanzaste 500 XP"],
+["XP 1,000 달성","Reached 1,000 XP","Alcanzaste 1.000 XP"],
+["3일 연속","3-day streak","3 días seguidos"],
+["3일 연속 학습","Studied 3 days in a row","Estudiaste 3 días seguidos"],
+["7일 연속","7-day streak","7 días seguidos"],
+["7일 연속 학습","Studied 7 days in a row","Estudiaste 7 días seguidos"],
+["30일 연속","30-day streak","30 días seguidos"],
+["30일 연속 학습","Studied 30 days in a row","Estudiaste 30 días seguidos"],
+["서바이벌 20","Survival 20","Supervivencia 20"],
+["서바이벌에서 20개 정답","20 correct in Survival","20 aciertos en Supervivencia"],
+["자모 박사","Jamo master","Maestro de jamo"],
+["자모 퍼즐 10개 완성","Solved 10 jamo puzzles","Resolviste 10 puzles de jamo"],
+["기억력 왕","Memory king","Rey de la memoria"],
+["카드 뒤집기를 실수 없이 완료","Finished Card flip with no mistakes","Completaste Voltear cartas sin errores"],
+["빙고!","Bingo!","¡Bingo!"],
+["빙고 3줄 달성","Got 3 bingo lines","Conseguiste 3 líneas de bingo"],
+["첫 마을","First village","Primer pueblo"],
+["스토리 첫 마을 완주","Completed the first story village","Completaste el primer pueblo de la historia"],
+["모험가","Adventurer","Aventurero"],
+["스토리 3개 마을 완주","Completed 3 story villages","Completaste 3 pueblos de la historia"]
 ];
 const MAPT={};TRL.forEach(([k,e,s])=>{MAPT[k]={en:e,es:s}});
 const KN={"한국어":["Korean","Coreano"]};
@@ -1563,7 +1631,22 @@ const RXT=[
  [/^프로필 생성 실패: ([\s\S]*)$/,m=>({en:`Couldn't create profile: ${m[1]}`,es:`No se pudo crear el perfil: ${m[1]}`})],
  [/^보내기 실패: ([\s\S]*)$/,m=>({en:`Couldn't send: ${m[1]}`,es:`No se pudo enviar: ${m[1]}`})],
  [/^제안을 보내지 못했어요: ([\s\S]*)$/,m=>({en:`Couldn't send the proposal: ${m[1]}`,es:`No se pudo enviar la propuesta: ${m[1]}`})],
- [/^초대 링크를 복사했어요\. 친구에게 보내 주세요!\n([\s\S]*)$/,m=>({en:`Invite link copied. Send it to your friend!\n${m[1]}`,es:`Enlace de invitación copiado. ¡Envíaselo a tu amigo!\n${m[1]}`})]
+ [/^초대 링크를 복사했어요\. 친구에게 보내 주세요!\n([\s\S]*)$/,m=>({en:`Invite link copied. Send it to your friend!\n${m[1]}`,es:`Enlace de invitación copiado. ¡Envíaselo a tu amigo!\n${m[1]}`})],
+ [/^(\d+) \/ (\d+) ?개 모았어요$/,m=>({en:`${m[1]} / ${m[2]} collected`,es:`${m[1]} / ${m[2]} conseguidas`})],
+ [/^최고 (\d+)$/,m=>({en:`Best ${m[1]}`,es:`Récord ${m[1]}`})],
+ [/^시도 (\d+)번$/,m=>({en:`Tries: ${m[1]}`,es:`Intentos: ${m[1]}`})],
+ [/^빙고 (\d+)줄$/,m=>({en:`Bingo: ${m[1]} lines`,es:`Bingo: ${m[1]} líneas`})],
+ [/^(\d+)단계 · 먼저 익혀요$/,m=>({en:`Stage ${m[1]} · Learn first`,es:`Etapa ${m[1]} · Aprende primero`})],
+ [/^(\d+)단계 · (\d+)\/(\d+)$/,m=>({en:`Stage ${m[1]} · ${m[2]}/${m[3]}`,es:`Etapa ${m[1]} · ${m[2]}/${m[3]}`})],
+ [/^(\d+)문제 중 (\d+)개 정답(?: · 별 1개를 받으려면 (\d+)개가 필요해요)?$/,m=>({en:`${m[2]} of ${m[1]} correct`+(m[3]?` · you need ${m[3]} for 1 star`:""),es:`${m[2]} de ${m[1]} correctas`+(m[3]?` · necesitas ${m[3]} para 1 estrella`:"")})],
+ [/^정답 (\d+)개 · (?:🎉 최고 기록!|최고 (\d+)개) \(\+(\d+) XP\)$/,m=>({en:`${m[1]} correct · `+(m[2]?`best ${m[2]}`:"🎉 New record!")+` (+${m[3]} XP)`,es:`${m[1]} correctas · `+(m[2]?`récord ${m[2]}`:"🎉 ¡Nuevo récord!")+` (+${m[3]} XP)`})],
+ [/^시도 (\d+)번 · 실수 (\d+)번(?: · 🎉 최고 기록!)? ?\(\+(\d+) XP\)$/,m=>{const r=/🎉/.test(m[0]);return{en:`${m[1]} tries · ${m[2]} mistakes`+(r?" · 🎉 New record!":"")+` (+${m[3]} XP)`,es:`${m[1]} intentos · ${m[2]} errores`+(r?" · 🎉 ¡Nuevo récord!":"")+` (+${m[3]} XP)`}}],
+ [/^빙고 (\d+)줄 달성!$/,m=>({en:`Got ${m[1]} bingo lines!`,es:`¡${m[1]} líneas de bingo!`})],
+ [/^빙고 (\d+)줄 · 다음엔 3줄에 도전해요$/,m=>({en:`${m[1]} bingo lines · aim for 3 next time`,es:`${m[1]} líneas de bingo · apunta a 3 la próxima vez`})],
+ [/^(\d+)개 중 (\d+)개 완성$/,m=>({en:`${m[2]} of ${m[1]} completed`,es:`${m[2]} de ${m[1]} completadas`})],
+ [/^정답이에요! ([\s\S]*)$/,m=>({en:`Correct! ${m[1]}`,es:`¡Correcto! ${m[1]}`})],
+ [/^아쉬워요\. 정답: ([\s\S]*)$/,m=>({en:`Not quite. Answer: ${m[1]}`,es:`Casi. Respuesta: ${m[1]}`})],
+ [/^🏅 새 배지: (.+)$/,m=>{const k=look(m[1]);return{en:`🏅 New badge: ${k?k.en:m[1]}`,es:`🏅 Nueva insignia: ${k?k.es:m[1]}`}}]
 ];
 function look(k,gen){
   if(MAPT[k])return MAPT[k];
@@ -1578,7 +1661,7 @@ function tr(s){
   const i=s.indexOf(k);return s.slice(0,i)+r[UI]+s.slice(i+k.length);
 }
 /*I18N-END*/
-const SKIPT='script,style,[translate="no"],.rw,.tile,.vcard,.chip,.q,.vrow b';
+const SKIPT='script,style,[translate="no"],.rw,.tile,.vcard,.chip,.q,.vrow b,.wrow b,.bc,.jans';
 function applyT(n){
   if(n.parentElement&&n.parentElement.closest(SKIPT))return;
   if(n.__o===undefined||(n.nodeValue!==n.__o&&n.nodeValue!==n.__k))n.__k=n.nodeValue;
