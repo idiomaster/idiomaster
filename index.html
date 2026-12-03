@@ -455,7 +455,28 @@ function endCard(title,sub,again,extra){
   area.innerHTML='<div class="result"><h2>'+title+'</h2><p class="sub">'+sub+'</p>'+(extra||"")+'<button class="btn" id="again">다시 하기</button><button class="btn alt" id="home">홈으로</button></div>';
   $("#again").onclick=again;$("#home").onclick=()=>show("s-home");award("first");
 }
-function wrongOpts(W,cur,n,k){return shuffle(W.filter(x=>x!==cur&&x[n]!==cur[n])).slice(0,k)}
+const KJ=/^[ㄱ-ㅎㅏ-ㅣ]$/;
+function wKind(w){const k=w[1]||"";if(KJ.test(k))return"j";if(/\s/.test(k)||/[?!.,]/.test(k))return"p";if(/다$/.test(k))return"v";return"n"}
+/* 보기(오답) 고르기: 같은 종류(글자/동사·형용사/명사/구)에서, 길이가 비슷하고 뜻이 겹치지 않는 낱말만 */
+function smartPool(W,cur,k,idx){
+  const kc=wKind(cur),ok=x=>x!==cur&&x[0]!==cur[0]&&x[1]!==cur[1]&&x[idx]!==cur[idx];
+  let c=W.filter(x=>ok(x)&&wKind(x)===kc);
+  if(c.length<k)c=W.filter(x=>ok(x)&&(kc==="j"?wKind(x)==="j":wKind(x)!=="j"));
+  const L=(cur[1]||"").length,seen=new Set(),out=[];
+  c=c.map(x=>[Math.abs((x[1]||"").length-L)+Math.random()*2.2,x]).sort((a,b)=>a[0]-b[0]).map(a=>a[1]);
+  for(const x of shuffle(c.slice(0,Math.max(k*6,18)))){if(seen.has(x[idx]))continue;seen.add(x[idx]);out.push(x);if(out.length===k)break}
+  if(out.length<k)for(const x of shuffle(W)){if(!ok(x)||seen.has(x[idx])||out.includes(x))continue;seen.add(x[idx]);out.push(x);if(out.length===k)break}
+  return out;
+}
+function wrongOpts(W,cur,n,k){return smartPool(W,cur,k,n)}
+/* 같은 종류 낱말 N개 뽑기 (짝 맞추기·카드 뒤집기용) */
+function drawKind(W,key,n){
+  const groups={};W.forEach(w=>(groups[wKind(w)]||(groups[wKind(w)]=[])).push(w));
+  const ks=Object.keys(groups).filter(g=>groups[g].length>=n);
+  if(!ks.length)return drawN(W,key,n);
+  const pref=ks.filter(g=>g!=="j"&&g!=="p");const kk=(pref.length?pref:ks);
+  const g=kk[Math.floor(Math.random()*kk.length)];return drawN(groups[g],key+g,n);
+}
 
 /* 1) 스토리 모드 */
 const AREAS=["새싹 마을","시냇물 마을","달빛 마을","바람 언덕","별빛 항구","구름 성","꽃구름 숲","용의 산","오로라 호수","하늘 궁전"];
@@ -541,10 +562,10 @@ function gSurvive(){
 /* 3) 카드 뒤집기 */
 function gFlip(){
   const W=WORDS[LV];if(!W||W.length<6){area.innerHTML=NOPREP;return}
-  const t=tIdx(),n=1-t,set=drawN(W,"fl"+LV,6);
+  const t=tIdx(),n=1-t,set=drawKind(W,"fl"+LV,6);
   const cards=shuffle(set.flatMap((w,i)=>[{i,txt:w[t],side:"t"},{i,txt:w[n],side:"n"}]));
-  let open=[],moves=0,found=0,lock=false;
-  area.innerHTML='<p class="sub">같은 뜻의 카드 두 장을 찾아요</p><div class="fgrid" id="fg"></div><p class="sub" id="stat">시도 0번</p>';
+  let open=[],moves=0,found=0,lock=true;
+  area.innerHTML='<p class="sub" id="fhint">같은 뜻의 카드 두 장을 찾아요</p><div class="fgrid" id="fg"></div><p class="sub" id="stat">시도 0번</p><button class="btn alt" id="fskip">바로 시작</button>';
   cards.forEach(c=>{
     const b=el('<button class="fc"><span>?</span></button>');c.b=b;
     b.onclick=()=>{
@@ -557,6 +578,13 @@ function gFlip(){
       }
     };$("#fg").appendChild(b);
   });
+  /* 처음에는 모든 카드를 보여 줘서 외울 시간을 줘요 */
+  const secs=EASY()?7:6;let left=secs;
+  cards.forEach(c=>{c.b.classList.add("up");c.b.firstChild.textContent=c.txt});
+  const hideAll=()=>{clearInterval(window.SVT);cards.forEach(c=>{c.b.classList.remove("up");c.b.firstChild.textContent="?"});lock=false;$("#fhint").textContent="이제 같은 뜻의 짝을 찾아요";if($("#fskip"))$("#fskip").remove()};
+  $("#fhint").textContent="기억하세요! "+left+"초 뒤에 카드가 뒤집혀요";
+  window.SVT=setInterval(()=>{left--;if(left<=0)return hideAll();$("#fhint").textContent="기억하세요! "+left+"초 뒤에 카드가 뒤집혀요"},1000);
+  $("#fskip").onclick=hideAll;
   function done(){
     const miss=moves-6,xp=miss===0?35:miss<=3?25:15;addXp(xp);if(miss===0)award("fl");
     const bk="fl_"+LV,bb=bestGet(bk),nb=!bb||moves<bb;if(nb)bestSet(bk,moves);
@@ -646,7 +674,7 @@ function finish(score,total,again){
 
 /* 1) 단어 짝 맞추기 */
 function gMatch(){
-  const t=me.native_lang==="ko"?0:1,n=1-t,set=drawN(WORDS[LV],"w"+LV,5);
+  const t=me.native_lang==="ko"?0:1,n=1-t,set=drawKind(WORDS[LV],"w"+LV,5);
   let sel=null,found=0,miss=0;
   area.innerHTML='<p class="sub">같은 뜻끼리 짝을 지어 보세요</p><div class="grid2"><div id="L"></div><div id="R"></div></div><p class="sub" id="stat"></p>';
   const mk=(box,idx,side)=>shuffle(set.map((w,i)=>[w[idx],i])).forEach(([label,i])=>{
@@ -1005,7 +1033,7 @@ function gListen(){
   const t=me.native_lang==="ko"?0:1,n=1-t,pool=WORDS[LV],qs=drawN(pool,"l"+LV,6);let k=0,score=0;
   (function q(){
     if(k===qs.length)return finish(`${qs.length}문제 중 ${score}문제 정답`,qs.length,gListen);
-    const w=qs[k],opts=shuffle([w[t],...shuffle(pool.filter(x=>x!==w)).slice(0,3).map(x=>x[t])]);
+    const w=qs[k],opts=shuffle([w[t],...smartPool(pool,w,3,t).map(x=>x[t])]);
     area.innerHTML=`<div class="bar"><i style="width:${k/qs.length*100}%"></i></div><h2 class="q">🔊 잘 들어 보세요</h2><p class="sub">들은 단어를 골라 보세요</p><button class="btn alt" id="play" style="margin:0 0 14px">다시 듣기</button><div id="o"></div><div class="fb" id="fb"></div>`;
     const play=()=>speak(w[t],TL());$("#play").onclick=play;setTimeout(play,250);
     opts.forEach(o=>{
@@ -1032,7 +1060,7 @@ function gReview(){
   const n=me.native_lang==="ko"?1:0,ALL=Object.entries(WORDS).filter(([key])=>isKo()===(key[0]==="T")).flatMap(e=>e[1]);let k=0,score=0;
   (function q(){
     if(k===due.length)return finish(`${due.length}문제 중 ${score}문제 정답`,due.length,gReview);
-    const it=due[k],opts=shuffle([it.m,...shuffle([...new Set(ALL.map(x=>x[n]))].filter(m=>m!==it.m)).slice(0,3)]);
+    const it=due[k],curW=isKo()?[it.m,it.w]:[it.w,it.m],opts=shuffle([it.m,...smartPool(ALL,curW,3,n).map(x=>x[n])]);
     area.innerHTML=`<div class="bar"><i style="width:${k/due.length*100}%"></i></div><h2 class="q">${txt(it.w)}</h2><p class="sub">${txt(rm(it.w).trim())} 알맞은 뜻을 골라 주세요</p><button class="link" id="dsp">🔊 듣기</button><div id="o"></div><div class="fb" id="fb"></div>`;
     $("#dsp").onclick=()=>speak(it.w,TL());
     opts.forEach(o=>{
@@ -1166,7 +1194,7 @@ function duelBot(){
       $("#stage").innerHTML=`<div class="result"><h2>${msg}</h2><p class="sub">나 ${score}점 · 봇 ${bot}점</p><button class="btn" id="again">다시 대결하기</button><button class="btn alt" id="home">홈으로</button>${guestNote()}</div>`;
       $("#again").onclick=duelBot;$("#home").onclick=()=>{leaveDuel();show("s-home")};return;
     }
-    const w=qs[k],opts=shuffle([w[n],...shuffle(pool.filter(x=>x!==w)).slice(0,3).map(x=>x[n])]);
+    const w=qs[k],opts=shuffle([w[n],...smartPool(pool,w,3,n).map(x=>x[n])]);
     $("#st").textContent=`문제 ${k+1}/${total} · 수준 ${LV}`;
     $("#stage").innerHTML=board()+`<div class="timer"><i id="tm" style="transition:width ${secs}s linear"></i></div><h2 class="q">${txt(w[t])}</h2><p class="sub">${txt(rm(w[t]).trim())} 알맞은 뜻을 골라 주세요</p><button class="link" id="dsp">🔊 듣기</button><div id="o"></div>`;
     $("#dsp").onclick=()=>speak(w[t],TL());
@@ -1224,7 +1252,7 @@ function duelRoom(u,roomLvl=LV){
     (function q(){
       if(k===idxs.length){myDone=true;$("#st").textContent="";if(oppDone)return result();$("#stage").innerHTML=board()+'<p class="empty">상대가 끝낼 때까지 기다리는 중…</p>';return}
       const w=pool[idxs[k]];
-      const opts=shuffle([w[n],...shuffle(pool.filter(x=>x!==w)).slice(0,3).map(x=>x[n])]);
+      const opts=shuffle([w[n],...smartPool(pool,w,3,n).map(x=>x[n])]);
       $("#st").textContent=`문제 ${k+1}/${idxs.length} · 수준 ${lvl}`;
       $("#stage").innerHTML=board()+`<h2 class="q">${txt(w[t])}</h2><p class="sub">${txt(rm(w[t]).trim())} 알맞은 뜻을 골라 주세요</p><button class="link" id="dsp">🔊 듣기</button><div id="o"></div>`;$("#dsp").onclick=()=>speak(w[t],TL());
       opts.forEach(o=>{
@@ -1587,7 +1615,9 @@ const TRL=[
 ["첫 마을","First village","Primer pueblo"],
 ["스토리 첫 마을 완주","Completed the first story village","Completaste el primer pueblo de la historia"],
 ["모험가","Adventurer","Aventurero"],
-["스토리 3개 마을 완주","Completed 3 story villages","Completaste 3 pueblos de la historia"]
+["스토리 3개 마을 완주","Completed 3 story villages","Completaste 3 pueblos de la historia"],
+["바로 시작","Start now","Empezar ya"],
+["이제 같은 뜻의 짝을 찾아요","Now find the matching pairs","Ahora encuentra las parejas"]
 ];
 const MAPT={};TRL.forEach(([k,e,s])=>{MAPT[k]={en:e,es:s}});
 const KN={"한국어":["Korean","Coreano"]};
@@ -1646,7 +1676,8 @@ const RXT=[
  [/^(\d+)개 중 (\d+)개 완성$/,m=>({en:`${m[2]} of ${m[1]} completed`,es:`${m[2]} de ${m[1]} completadas`})],
  [/^정답이에요! ([\s\S]*)$/,m=>({en:`Correct! ${m[1]}`,es:`¡Correcto! ${m[1]}`})],
  [/^아쉬워요\. 정답: ([\s\S]*)$/,m=>({en:`Not quite. Answer: ${m[1]}`,es:`Casi. Respuesta: ${m[1]}`})],
- [/^🏅 새 배지: (.+)$/,m=>{const k=look(m[1]);return{en:`🏅 New badge: ${k?k.en:m[1]}`,es:`🏅 Nueva insignia: ${k?k.es:m[1]}`}}]
+ [/^🏅 새 배지: (.+)$/,m=>{const k=look(m[1]);return{en:`🏅 New badge: ${k?k.en:m[1]}`,es:`🏅 Nueva insignia: ${k?k.es:m[1]}`}}],
+ [/^기억하세요! (\d+)초 뒤에 카드가 뒤집혀요$/,m=>({en:`Memorize! Cards flip in ${m[1]}s`,es:`¡Memoriza! Las cartas se voltean en ${m[1]} s`})]
 ];
 function look(k,gen){
   if(MAPT[k])return MAPT[k];
