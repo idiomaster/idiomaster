@@ -328,7 +328,19 @@ const isKo=()=>!!me&&me.native_lang!=="ko";            /* 한국어를 배우는
 const lvName=()=>isKo()?LV.slice(1)+"급":LV;
 const EASY=()=>LV==="A1"||LV==="T1"||LV==="T2";         /* 쉬운 수준은 모국어 힌트를 바로 보여줌 */
 const rm=w=>ROMAN[w]?` [${ROMAN[w]}]`:"";
+const ESLOADED={};
+/* 한국어 사용자용 스페인어 단어 확장 파일: data/es_words_A1.json = {"words":[["스페인어","한국어"],...]} */
+async function loadEsWords(lv){
+  if(ESLOADED[lv]||!WORDS[lv])return true;
+  try{
+    const r=await fetch("data/es_words_"+lv+".json");if(!r.ok)throw 0;
+    const d=await r.json(),seen=new Set(WORDS[lv].map(w=>w[0]));
+    (d.words||[]).forEach(w=>{if(Array.isArray(w)&&w.length>=2&&typeof w[0]==="string"&&!seen.has(w[0])){seen.add(w[0]);WORDS[lv].push([w[0],w[1]])}});
+  }catch(e){}
+  ESLOADED[lv]=true;return true;
+}
 async function loadLevelData(lv){
+  if(!isKo())return loadEsWords(lv);
   const L=me.native_lang==="es"?"es":"en";
   if(!KFILES[lv])return false;
   if(KLOADED[lv+L])return true;
@@ -355,7 +367,7 @@ async function loadLevelData(lv){
 async function setTrack(){
   let s=null;try{s=localStorage.getItem(isKo()?"klv":"lv")}catch(e){}
   LV=isKo()?(KLEVELS.some(l=>l[0]===s&&l[3])?s:"T1"):(s&&LEVELS.some(l=>l[0]===s)?s:"A1");
-  if(isKo())await loadLevelData(LV);
+  await loadLevelData(LV);
   renderLevels();
 }
 const SEEN={};
@@ -1170,7 +1182,7 @@ function renderLevels(){
   const an=$("#agenote");if(an)an.style.display=ks?"none":"";
   document.querySelectorAll(".lvb").forEach(b=>b.onclick=async()=>{
     if(b.disabled)return;LV=b.dataset.l;try{localStorage.setItem(ks?"klv":"lv",LV)}catch(e){}
-    if(ks)await loadLevelData(LV);renderLevels();
+    await loadLevelData(LV);renderLevels();
   });
 }
 
