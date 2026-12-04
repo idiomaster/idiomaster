@@ -353,6 +353,14 @@ async function loadEsWords(lv){
     add(W,seen,x);
     WORDS[lv]=W;FILL[lv]=BASE[lv].F.slice();ORDER[lv]=BASE[lv].O.slice();SIT[lv]=BASE[lv].S.slice();
   }
+  /* 활용 문제 확장 파일: data/{es|en}_ex_A1.json = {"fill":[[문장,정답,[오답],한국어]],"order":[[문장,한국어]],"sit":[[말,정답,[오답],한국어]]} */
+  const ex=await get("data/"+TGT+"_ex_"+lv+".json");
+  if(ex){
+    const ok=(a,n)=>Array.isArray(a)&&a.length>=n;
+    FILL[lv]=(FILL[lv]||[]).concat((ex.fill||[]).filter(f=>ok(f,4)&&Array.isArray(f[2])));
+    ORDER[lv]=(ORDER[lv]||[]).concat((ex.order||[]).filter(o=>ok(o,2)).map(o=>[o[0],o[1],o[2]||[]]));
+    SIT[lv]=(SIT[lv]||[]).concat((ex.sit||[]).filter(f=>ok(f,4)&&Array.isArray(f[2])));
+  }
   return true;
 }
 async function loadLevelData(lv){
