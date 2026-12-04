@@ -144,7 +144,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
       <div class="htabs"><button class="htab on" data-t="study">📚 공부</button><button class="htab" data-t="game">🎮 게임</button></div>
       <div class="hpane" id="pane-study"><p class="sub">차근차근 배우고 시험을 준비해요</p>
       <button class="gcard" data-g="review"><b>오늘의 복습</b><span>복습할 단어가 아직 없어요</span></button>
-      <button class="gcard" data-g="grammar" data-k="1" style="display:none"><b>문법 학습</b><span>핵심 문법을 배우고 바로 연습해요</span></button>
+      <button class="gcard" data-g="grammar"><b>문법 학습</b><span>핵심 문법을 배우고 바로 연습해요</span></button>
       <button class="gcard" data-g="reading" data-k="1" style="display:none"><b>읽기 연습</b><span>짧은 글을 읽고 문제를 풀어요</span></button>
       <button class="gcard" data-g="dialog" data-k="1" style="display:none"><b>대화 듣기</b><span>대화를 듣고 알맞은 답을 골라요</span></button>
       <button class="gcard" data-g="mock" data-k="1" style="display:none"><b>모의고사</b><span>듣기·읽기 실전 연습 · 첫 1회 무료</span></button>
@@ -355,6 +355,7 @@ async function loadEsWords(lv){
     WORDS[lv]=W;FILL[lv]=BASE[lv].F.slice();ORDER[lv]=BASE[lv].O.slice();SIT[lv]=BASE[lv].S.slice();
   }
   /* 활용 문제 확장 파일: data/{es|en}_ex_A1.json = {"fill":[[문장,정답,[오답],한국어]],"order":[[문장,한국어]],"sit":[[말,정답,[오답],한국어]]} */
+  const gm=await get("data/"+TGT+"_gram_"+lv+".json");GRAM[lv]=(gm&&Array.isArray(gm.grammar))?gm.grammar:[];
   const ex=await get("data/"+TGT+"_ex_"+lv+".json");
   if(ex){
     const ok=(a,n)=>Array.isArray(a)&&a.length>=n;
@@ -813,13 +814,13 @@ function gSituation(){
 function gGrammar(){
   const G=GRAM[LV];
   if(!G||!G.length){area.innerHTML='<p class="empty">이 수준의 문법은 아직 준비 중이에요.<br>다른 게임을 먼저 해 보세요.</p>';return}
-  const L=me.native_lang==="es"?1:0,pts=drawN(G,"g"+LV,3);let k=0,score=0,total=0;
+  const KO=!isKo(),L=(!KO&&me&&me.native_lang==="es")?1:0,pts=drawN(G,"g"+LV,3);let k=0,score=0,total=0;
   function card(){
     if(k===pts.length)return finish(`${total}문제 중 ${score}문제 정답`,total,gGrammar);
     const g=pts[k];
-    area.innerHTML=`<div class="bar"><i style="width:${k/pts.length*100}%"></i></div><h2 class="q">${txt(g.p)}</h2><p class="sub">${txt(g.e[L])}</p><div id="ex"></div><button class="btn" id="gram-go">연습 문제 풀기</button>`;
+    area.innerHTML=`<div class="bar"><i style="width:${k/pts.length*100}%"></i></div><h2 class="q">${txt(g.p)}</h2><p class="sub">${txt(KO?g.e:g.e[L])}</p><div id="ex"></div><button class="btn" id="gram-go">연습 문제 풀기</button>`;
     g.ex.forEach(x=>{
-      const b=el(`<div class="exbox"><b>${txt(x[0])}</b> <button class="link" aria-label="듣기">🔊</button><br><span class="sub">${txt(x[1+L])}</span></div>`);
+      const b=el(`<div class="exbox"><b>${txt(x[0])}</b> <button class="link" aria-label="듣기">🔊</button><br><span class="sub">${txt(KO?x[1]:x[1+L])}</span></div>`);
       b.querySelector("button").onclick=()=>speak(x[0],TL());$("#ex").appendChild(b);
     });
     $("#gram-go").onclick=()=>quiz(g);
@@ -829,7 +830,7 @@ function gGrammar(){
     const qs=shuffle(g.q).slice(0,3);let i=0;
     (function q(){
       if(i===qs.length){k++;return card()}
-      const [s,ans,wr,en,es]=qs[i],tr=L?es:en;
+      const [s,ans,wr,en,es]=qs[i],tr=KO?en:(L?es:en);
       area.innerHTML=`<div class="bar"><i style="width:${(k+i/qs.length)/pts.length*100}%"></i></div><p class="sub">${txt(g.p)}</p><h2 class="q">${txt(s.replace("___","＿＿＿"))}</h2>${EASY()?`<p class="sub">${txt(tr)}</p>`:`<button class="link" id="hint">힌트 보기</button><p class="sub" id="hintp" hidden>${txt(tr)}</p>`}<div id="o"></div><div class="fb" id="fb"></div>`;
       if($("#hint"))$("#hint").onclick=()=>{$("#hintp").hidden=false;$("#hint").hidden=true};
       shuffle([ans,...wr]).forEach(o=>{
