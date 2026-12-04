@@ -70,8 +70,8 @@ input,select{width:100%;border:1px solid var(--line);background:var(--surface);c
 .timer{height:6px;border-radius:99px;background:var(--line);overflow:hidden;margin:8px 0}.timer i{display:block;height:100%;width:100%;background:var(--lav-d);transition:width 1s linear}
 [hidden]{display:none!important}
 .lv{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
-.lvb{border:2px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 14px;font:inherit;cursor:pointer}
-.lvb.on{background:var(--lav-d);border-color:var(--lav-d);color:var(--bg)}
+.lvb,.tlb{border:2px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 14px;font:inherit;cursor:pointer}
+.lvb.on,.tlb.on{background:var(--lav-d);border-color:var(--lav-d);color:var(--bg)}
 .lvb:disabled{opacity:.4;cursor:default}
 .lvinfo{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:12px 14px}
 .lvinfo small{color:var(--sub)}
@@ -127,7 +127,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
       <div class="err" id="auth-err" role="alert"></div>
       <button class="link" id="toggle">처음이세요? 가입하기</button>
       <label for="glang">체험 모드 · 내 모국어</label>
-      <select id="glang"><option value="en">English (한국어 배우기)</option><option value="es">Español (한국어 배우기)</option><option value="ko">한국어 (스페인어 배우기)</option></select>
+      <select id="glang"><option value="en">English (한국어 배우기)</option><option value="es">Español (한국어 배우기)</option><option value="ko">한국어 (영어·스페인어 배우기)</option></select>
       <button class="btn alt" id="guest">가입 없이 먼저 체험하기</button>
     </main>
   </section>
@@ -1207,7 +1207,7 @@ function renderLevels(){
   const an=$("#agenote");if(an)an.style.display=ks?"none":"";
   let ts=$("#tlsw");if(!ts){ts=document.createElement("div");ts.id="tlsw";ts.style.cssText="margin:8px 0;display:flex;gap:6px;align-items:center;font-size:13px";$("#lvinfo").after(ts)}
   ts.style.display=ks?"none":"flex";
-  ts.innerHTML='<span>배울 언어</span>'+[["es","스페인어"],["en","영어"]].map(x=>`<button class="lvb ${x[0]===TGT?"on":""}" data-tl="${x[0]}" style="min-width:64px">${x[1]}</button>`).join("");
+  ts.innerHTML='<span>배울 언어</span>'+[["es","스페인어"],["en","영어"]].map(x=>`<button class="tlb ${x[0]===TGT?"on":""}" data-tl="${x[0]}" style="min-width:64px">${x[1]}</button>`).join("");
   ts.querySelectorAll("button").forEach(b=>b.onclick=async()=>{TGT=b.dataset.tl;try{localStorage.setItem("tl",TGT)}catch(e){}await loadEsWords(LV);renderLevels()});
   document.querySelectorAll(".lvb").forEach(b=>b.onclick=async()=>{
     if(b.disabled)return;LV=b.dataset.l;try{localStorage.setItem(ks?"klv":"lv",LV)}catch(e){}
