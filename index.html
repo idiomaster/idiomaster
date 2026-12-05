@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>idiomaster</title>
+<meta name="description" content="게임으로 배우는 한국어(TOPIK)·영어·스페인어 학습 앱">
+<meta name="theme-color" content="#6C5BA8">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" type="image/png" href="/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#FBF6E9;--surface:#FFFFFF;--ink:#2F2A3B;--sub:#7A7388;--yellow:#FBE59A;--sage:#CFE0CC;--sage-d:#4F7A52;--lav:#DCD3F2;--lav-d:#6C5BA8;--line:#EDE6D3;--err:#B3402F;--badbg:#F7D4CC}
@@ -167,6 +172,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
       </div>
       <button class="btn alt" id="go-chat">친구와 메시지 (번역 대화)</button>
       <details translate="no" style="margin:18px 0 6px;text-align:center;font-size:10px;color:#9aa0a6"><summary style="cursor:pointer;list-style:none">ⓘ Info</summary><p style="margin:6px 0 0;line-height:1.5">English/Spanish word frequency: OpenSubtitles frequency lists by Hermit Dave (github.com/hermitdave/FrequencyWords), CC BY-SA 4.0. Meanings and level grouping by idiomaster.</p></details>
+      <p id="legal" style="margin:6px 0 24px;text-align:center;font-size:11px;color:#9aa0a6"><a href="/privacy.html" target="_blank" rel="noopener" style="color:inherit">개인정보처리방침</a> · <a href="#" id="delacct" style="color:inherit">계정 삭제</a></p>
     </main>
   </section>
 
@@ -439,6 +445,20 @@ $("#go").onclick=async()=>{
   $("#go").disabled=false;
   if(r.error){err.textContent="실패: "+r.error.message;return}
   await start(r.data.session.user);
+};
+$("#delacct").onclick=async e=>{
+  e.preventDefault();
+  if(GUEST||!me){alert(tr("체험 모드에는 삭제할 계정이 없어요. 가입한 계정은 로그인한 뒤 삭제할 수 있어요."));return}
+  if(!confirm(tr("계정을 삭제하면 학습 기록과 메시지가 모두 지워지고 되돌릴 수 없어요. 계속할까요?")))return;
+  const w=prompt(tr("확인을 위해 '삭제'라고 입력해 주세요."));
+  if(!w||!["삭제","delete","eliminar"].includes(w.trim().toLowerCase()))return;
+  try{
+    const r=await db.rpc("delete_my_account");
+    if(r.error)throw r.error;
+    try{await db.auth.signOut()}catch(_){}
+    try{localStorage.clear()}catch(_){}
+    alert(tr("계정을 삭제했어요. 이용해 주셔서 고마워요."));location.reload();
+  }catch(err){alert(tr("지금은 삭제하지 못했어요. 개인정보처리방침 페이지의 연락처로 삭제를 요청해 주세요."))}
 };
 $("#out1").onclick=async()=>{if(!GUEST)await db.auth.signOut();location.reload()};
 $("#guest").onclick=async()=>{
@@ -1016,11 +1036,12 @@ function gDialog(){
   })();
 }
 /* 모의고사: 듣기 → 읽기, 구역별 제한 시간, 마지막에 채점 (첫 1회 무료, 이후 구독 회원) */
+const MOCK_FREE=true; /* 앱 안 결제는 다루지 않아요. 구독을 열 때만 false로 */
 async function gMock(){
   const LS=LISTEN[LV],R=READ[LV];
   if(!LS||!LS.length||!R||!R.length){area.innerHTML='<p class="empty">이 수준의 모의고사는 아직 준비 중이에요.<br>다른 게임을 먼저 해 보세요.</p>';return}
   const used=await mockUsed();
-  if(used>=1&&!isPrem()){
+  if(used>=1&&!isPrem()&&!MOCK_FREE){
     area.innerHTML=`<div class="result"><h2>무료 모의고사를 이미 사용했어요</h2><p class="sub">모의고사는 첫 1회가 무료예요. 2회차부터는 구독 회원이 이용할 수 있어요.</p><button class="btn" id="sub">구독 안내 보기</button><button class="btn alt" id="home">홈으로</button></div>`;
     $("#sub").onclick=()=>alert("구독 결제는 곧 열릴 예정이에요. 조금만 기다려 주세요!");$("#home").onclick=()=>show("s-home");return;
   }
@@ -1452,7 +1473,12 @@ function listen(){
 /*I18N-START*/
 let UI="ko";try{UI=localStorage.getItem("ui")||"ko"}catch(e){}
 const TRL=[
-["대화로 이해하고, 배움으로 연결되다","Understand through conversation, connect through learning","Entiende conversando, aprende conectando"],
+["개인정보처리방침","Privacy Policy","Política de privacidad"],["계정 삭제","Delete account","Eliminar cuenta"],
+["계정을 삭제하면 학습 기록과 메시지가 모두 지워지고 되돌릴 수 없어요. 계속할까요?","Deleting your account erases all progress and messages and cannot be undone. Continue?","Al eliminar tu cuenta se borran todo tu progreso y tus mensajes, y no se puede deshacer. ¿Continuar?"],
+["확인을 위해 '삭제'라고 입력해 주세요.","To confirm, type 'delete'.","Para confirmar, escribe 'eliminar'."],
+["계정을 삭제했어요. 이용해 주셔서 고마워요.","Your account has been deleted. Thank you for using the app.","Tu cuenta ha sido eliminada. Gracias por usar la aplicación."],
+["지금은 삭제하지 못했어요. 개인정보처리방침 페이지의 연락처로 삭제를 요청해 주세요.","We couldn't delete it right now. Please request deletion using the contact on the Privacy Policy page.","No pudimos eliminarla ahora. Solicita la eliminación con el contacto de la Política de privacidad."],
+["체험 모드에는 삭제할 계정이 없어요. 가입한 계정은 로그인한 뒤 삭제할 수 있어요.","There is no account to delete in guest mode. Sign in first to delete a registered account.","En el modo de prueba no hay cuenta que eliminar. Inicia sesión para eliminar una cuenta registrada."],["대화로 이해하고, 배움으로 연결되다","Understand through conversation, connect through learning","Entiende conversando, aprende conectando"],
 ["이름","Name","Nombre"],["내 모국어","My native language","Mi lengua materna"],["이메일","Email","Correo electrónico"],
 ["비밀번호 (6자 이상)","Password (6+ characters)","Contraseña (mín. 6 caracteres)"],
 ["로그인","Log in","Iniciar sesión"],["가입하기","Sign up","Registrarse"],
@@ -1786,6 +1812,7 @@ $("#glang").onchange=()=>setUI($("#glang").value);
 
 setMode();renderLevels();setUI(UI);
 db.auth.getSession().then(({data})=>{if(data.session)start(data.session.user)});
+if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}));
 </script>
 </body>
 </html>
