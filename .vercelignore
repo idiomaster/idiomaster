@@ -1,0 +1,9 @@
+# 배포(Vercel)에 올리지 않을 파일 — 서버 SQL·작업 메모·옛 파일
+scripts
+sources
+store
+CLAUDE.md
+app.js
+data.js
+style.css
+.gitignore

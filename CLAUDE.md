@@ -14,3 +14,7 @@
 - 비밀번호: Supabase Auth가 bcrypt 해시로 저장. 앱·localStorage·DB 어디에도 원문 저장 금지.
 - 파일 업로드(지금은 없음): 만들게 되면 사진만 — jpg/png/webp, 2MB 이하. 앱에서 확장자·MIME·파일 앞부분(매직 바이트) 확인 + Supabase Storage 버킷에 `allowed_mime_types`·`file_size_limit` 설정, 파일 이름은 서버에서 새로 지을 것.
 - 화면에 사용자 글을 넣을 때는 `txt()`로 감싸거나 `textContent` 사용 (XSS 방지).
+- 서버 강화 SQL: `scripts/security.sql` (RLS 본인 것만, 하트·XP·권한 칸은 서버 함수만 변경, 번역문 위조 금지, 로그인 안 한 사람의 함수 호출 금지). 새 표·함수를 만들면 같은 규칙을 적용할 것.
+- 하트·XP·초대 보상처럼 값이 바뀌는 건 항상 서버 함수에서 계산하고, 앱이 보낸 숫자는 범위(음수·너무 큰 값)를 검사할 것. 결제를 붙이면 결제 성공은 서버(웹훅)에서만 확인.
+- 관리자 화면(/admin)은 만들지 않음. 필요하면 Supabase 대시보드 사용.
+- 비밀 키(service_role, sb_secret, 외부 API 키)는 저장소·index.html에 절대 넣지 않음 (`.gitignore`에 .env). 배포 제외 파일은 `.vercelignore`.

@@ -1212,7 +1212,7 @@ function vocReview(){
   (function r(){
     if(k>=cards.length){$("#vocab").innerHTML='<div class="result"><h2>복습 끝!</h2><button class="btn" id="vb">단어장으로</button></div>';$("#vb").onclick=vocScreen;return}
     const c=cards[k];
-    $("#vocab").innerHTML=`<div class="bar"><i style="width:${k/cards.length*100}%"></i></div><button class="vcard ${flip?"back":""}" id="vc">${txt(flip?c.meaning:c.word)}<small>${flip?c.word:"눌러서 뜻 보기"}</small></button><button class="link" id="vs">🔊 듣기</button><div style="display:flex;gap:10px"><button class="btn alt" id="va">다시 볼래요</button><button class="btn" id="vk">알아요</button></div>`;
+    $("#vocab").innerHTML=`<div class="bar"><i style="width:${k/cards.length*100}%"></i></div><button class="vcard ${flip?"back":""}" id="vc">${txt(flip?c.meaning:c.word)}<small>${flip?txt(c.word):"눌러서 뜻 보기"}</small></button><button class="link" id="vs">🔊 듣기</button><div style="display:flex;gap:10px"><button class="btn alt" id="va">다시 볼래요</button><button class="btn" id="vk">알아요</button></div>`;
     $("#vc").onclick=()=>{flip=!flip;r()};$("#vs").onclick=()=>speak(c.word,TL());
     $("#va").onclick=()=>{cards.push(c);srsMark(c.word,c.meaning,false);k++;flip=false;r()};$("#vk").onclick=()=>{srsMark(c.word,c.meaning,true);addXp(3);k++;flip=false;r()};
   })();
@@ -1425,7 +1425,11 @@ function friendsScreen(){
   $("#cp").onclick=invite;
   $("#fadd").onclick=async()=>{
     const c=$("#fcode").value.trim();if(!c)return;
+    {const m=lkLeft("#fcode");if(m){$("#fmsg").textContent=`친구 코드를 너무 많이 틀렸어요. ${m}분 뒤에 다시 해 보세요.`;return}}
     const {data,error}=await db.rpc("send_friend_request",{code:c});
+    /* 코드 무작위 대입 방지: 없는 코드를 5번 넣으면 15분 잠금 */
+    if(data&&data.error==="not_found"){const v=lkGet("#fcode");v.n=(v.until&&v.until<=Date.now()?0:v.n)+1;v.until=0;lkSet("#fcode",v.n>=LOCK_MAX?{n:0,until:Date.now()+LOCK_MS}:v)}
+    else if(data&&data.ok)lkSet("#fcode",null);
     const M={not_found:"그 코드를 가진 사용자를 찾지 못했어요.",self:"내 코드예요.",already_friends:"이미 친구예요.",already_sent:"이미 요청을 보냈어요."};
     const msg=error||!data?"요청에 실패했어요. 서버 설정(SQL)이 끝났는지 확인해 주세요.":data.ok?(data.accepted?"서로 요청해서 바로 친구가 됐어요!":"친구 요청을 보냈어요."):(M[data.error]||"요청에 실패했어요. 서버 설정(SQL)이 끝났는지 확인해 주세요.");
     friendsRefresh(msg);
@@ -1726,6 +1730,7 @@ const KN={"한국어":["Korean","Coreano"]};
 const RXT=[
  [/^로그인에 (\d+)번 실패해서 잠겼어요\. (\d+)분 뒤에 다시 해 보세요\.$/,m=>({en:`Locked after ${m[1]} failed logins. Try again in ${m[2]} min.`,es:`Bloqueado tras ${m[1]} intentos fallidos. Inténtalo de nuevo en ${m[2]} min.`})],
  [/^이메일 또는 비밀번호가 맞지 않아요\. \(남은 시도 (\d+)번\)$/,m=>({en:`Wrong email or password. (${m[1]} tries left)`,es:`Correo o contraseña incorrectos. (Quedan ${m[1]} intentos)`})],
+ [/^친구 코드를 너무 많이 틀렸어요\. (\d+)분 뒤에 다시 해 보세요\.$/,m=>({en:`Too many wrong friend codes. Try again in ${m[1]} min.`,es:`Demasiados códigos incorrectos. Inténtalo de nuevo en ${m[1]} min.`})],
  [/^(.*)님, 안녕하세요$/,m=>({en:`Hello, ${m[1]}`,es:`Hola, ${m[1]}`})],
  [/^🔥 (\d+)일 연속$/,m=>({en:`🔥 ${m[1]}-day streak`,es:`🔥 ${m[1]} días seguidos`})],
  [/^오늘의 목표 (\d+)\/(\d+) XP( ✓)?$/,m=>({en:`Today's goal ${m[1]}/${m[2]} XP${m[3]||""}`,es:`Meta de hoy ${m[1]}/${m[2]} XP${m[3]||""}`})],
