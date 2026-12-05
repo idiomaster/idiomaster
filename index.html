@@ -140,13 +140,13 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
       <div id="stats"></div>
       <div class="hprow"><span class="hp"></span><button class="link" id="inv-home">친구 초대하고 하트 +2</button></div>
       <div class="lv" id="lv"></div><div class="lvinfo" id="lvinfo"></div>
-      <p class="note" id="agenote">나이는 공식 기준이 아니라, 원어민 아이의 말 발달에 빗댄 대략적인 비유예요.</p>
+      <p class="note" id="agenote">레벨은 공식 CEFR 등급이 아니라 단어가 쓰이는 빈도 순으로 나눈 단계예요. 나이는 원어민 아이의 말 발달에 빗댄 대략적인 비유예요.</p>
       <div class="htabs"><button class="htab on" data-t="study">📚 공부</button><button class="htab" data-t="game">🎮 게임</button></div>
-      <div class="hpane" id="pane-study"><p class="sub">차근차근 배우고 시험을 준비해요</p>
+      <div class="hpane" id="pane-study"><p class="sub">게임으로 차근차근 배워요</p>
       <button class="gcard" data-g="review"><b>오늘의 복습</b><span>복습할 단어가 아직 없어요</span></button>
       <button class="gcard" data-g="grammar"><b>문법 학습</b><span>핵심 문법을 배우고 바로 연습해요</span></button>
-      <button class="gcard" data-g="reading" data-k="1" style="display:none"><b>읽기 연습</b><span>짧은 글을 읽고 문제를 풀어요</span></button>
-      <button class="gcard" data-g="dialog" data-k="1" style="display:none"><b>대화 듣기</b><span>대화를 듣고 알맞은 답을 골라요</span></button>
+      <button class="gcard" data-g="reading"><b>읽기 연습</b><span>짧은 글을 읽고 문제를 풀어요</span></button>
+      <button class="gcard" data-g="dialog"><b>대화 듣기</b><span>대화를 듣고 알맞은 답을 골라요</span></button>
       <button class="gcard" data-g="mock" data-k="1" style="display:none"><b>모의고사</b><span>듣기·읽기 실전 연습 · 첫 1회 무료</span></button>
       <button class="gcard" data-g="situation"><b>상황 대화</b><span>한마디에 알맞게 대답해요</span></button>
       <button class="gcard" data-g="fill"><b>빈칸 채우기</b><span>문장에 알맞은 표현을 골라요</span></button>
@@ -333,6 +333,10 @@ let TGT="es";try{TGT=localStorage.getItem("tl")==="en"?"en":"es"}catch(e){}
 const BASE={};
 /* 한국어 사용자용 학습 언어(스페인어/영어) 데이터: data/{es|en}_words_A1.json = {"words":[["외국어","한국어"],...]}
    영어는 data/en_A1.json(단어·빈칸·순서·상황)을 기본으로 쓰고 en_words 파일을 이어 붙여요 */
+const ADULT_RE=/(?<![\p{L}])(?:fuck\p{L}*|motherfuck\p{L}*|shit\p{L}*|bitch\p{L}*|asshole\p{L}*|ass|asses|arse|arsehole|bastard\p{L}*|dick|dicks|dickhead|cock|cocks|cocksucker|pussy|cunt\p{L}*|slut\p{L}*|whore\p{L}*|piss|pissed|pissing|pissy|porn\p{L}*|horny|tits|boobs?|cum|nigg\p{L}*|wank\p{L}*|twat|prick|bollocks|puta\p{L}*|puto\p{L}*|mierda\p{L}*|joder|jodid\p{L}*|co[ñn]o|cabr[oó]n\p{L}*|pendej\p{L}*|culo|culos|verga|polla|chingar\p{L}*|chingad\p{L}*|carajo|gilipoll\p{L}*|follar|folla|cojones|maric[oó]n\p{L}*|marica|zorra|pinche|hostia\p{L}*|capull\p{L}*|putear|mam[oó]n|cagar\p{L}*|cagad\p{L}*|boludo\p{L}*|pelotud\p{L}*|huev[oó]n|pajero|tetas?|mamada)(?![\p{L}])/iu;
+const KO_BAD=/씨발|시발|좆|개새끼|병신|지랄|꺼져|존나|엿 ?먹|빌어먹|썅|염병|섹스|젖가슴|엉덩이 ?구멍/;
+const ADULT=()=>{try{return localStorage.getItem("adult")==="1"}catch(e){return false}};
+const isBad=t=>ADULT_RE.test(String(t))||KO_BAD.test(String(t));
 async function loadEsWords(lv){
   if(!WORDS[lv])return true;
   if(!BASE[lv])BASE[lv]={W:WORDS[lv].slice(),F:(FILL[lv]||[]).slice(),O:(ORDER[lv]||[]).slice(),S:(SIT[lv]||[]).slice()};
@@ -355,6 +359,7 @@ async function loadEsWords(lv){
     WORDS[lv]=W;FILL[lv]=BASE[lv].F.slice();ORDER[lv]=BASE[lv].O.slice();SIT[lv]=BASE[lv].S.slice();
   }
   /* 활용 문제 확장 파일: data/{es|en}_ex_A1.json = {"fill":[[문장,정답,[오답],한국어]],"order":[[문장,한국어]],"sit":[[말,정답,[오답],한국어]]} */
+  const rl=await get("data/"+TGT+"_rl_"+lv+".json");READ[lv]=(rl&&rl.reading)||[];LISTEN[lv]=(rl&&rl.listening)||[];
   const gm=await get("data/"+TGT+"_gram_"+lv+".json");GRAM[lv]=(gm&&Array.isArray(gm.grammar))?gm.grammar:[];
   const ex=await get("data/"+TGT+"_ex_"+lv+".json");
   if(ex){
@@ -362,6 +367,12 @@ async function loadEsWords(lv){
     FILL[lv]=(FILL[lv]||[]).concat((ex.fill||[]).filter(f=>ok(f,4)&&Array.isArray(f[2])));
     ORDER[lv]=(ORDER[lv]||[]).concat((ex.order||[]).filter(o=>ok(o,2)).map(o=>[o[0],o[1],o[2]||[]]));
     SIT[lv]=(SIT[lv]||[]).concat((ex.sit||[]).filter(f=>ok(f,4)&&Array.isArray(f[2])));
+  }
+  if(!ADULT()){
+    WORDS[lv]=(WORDS[lv]||[]).filter(w=>!isBad(w[0])&&!isBad(w[1]));
+    FILL[lv]=(FILL[lv]||[]).filter(f=>![f[0],f[1],...(f[2]||[]),f[3]].some(isBad));
+    ORDER[lv]=(ORDER[lv]||[]).filter(o=>![o[0],o[1]].some(isBad));
+    SIT[lv]=(SIT[lv]||[]).filter(x=>![x[0],x[1],...(x[2]||[]),x[3]].some(isBad));
   }
   return true;
 }
@@ -852,14 +863,14 @@ function gGrammar(){
 function gReading(){
   const R=READ[LV];
   if(!R||!R.length){area.innerHTML='<p class="empty">이 수준의 읽기 문제는 아직 준비 중이에요.<br>다른 게임을 먼저 해 보세요.</p>';return}
-  const L=me.native_lang==="es"?1:0,p=drawN(R,"r"+LV,1)[0],qs=p.q;let k=0,score=0;
-  area.innerHTML=`<h2 class="q">${txt(p.title)}</h2><div class="pbox" id="pt">${txt(p.text)}</div><button class="link" id="plisten">🔊 듣기</button><button class="link" id="ptr">번역 보기</button><div class="pbox" id="ptx" hidden style="font-size:15px;color:var(--sub)">${txt(L?p.es:p.en)}</div><div id="qa"></div>`;
+  const KO=!isKo(),L=(!KO&&me&&me.native_lang==="es")?1:0,p=drawN(R,"r"+LV,1)[0],qs=p.q;let k=0,score=0;
+  area.innerHTML=`<h2 class="q">${txt(p.title)}</h2><div class="pbox" id="pt">${txt(p.text)}</div><button class="link" id="plisten">🔊 듣기</button><button class="link" id="ptr">번역 보기</button><div class="pbox" id="ptx" hidden style="font-size:15px;color:var(--sub)">${txt(KO?p.ko:(L?p.es:p.en))}</div><div id="qa"></div>`;
   $("#plisten").onclick=()=>speak(p.text.replace(/\n/g,". "),TL());
   $("#ptr").onclick=()=>{const h=$("#ptx").hidden;$("#ptx").hidden=!h;$("#ptr").textContent=h?"번역 숨기기":"번역 보기"};
   (function q(){
     const box=$("#qa");
     if(k===qs.length){box.innerHTML="";return finishRead()}
-    const [qk,ans,wr,en,es]=qs[k],tr=L?es:en;
+    const [qk,ans,wr,en,es]=qs[k],tr=KO?en:(L?es:en);
     box.innerHTML=`<div class="bar"><i style="width:${k/qs.length*100}%"></i></div><h2 class="q">${txt(qk)}</h2>${EASY()?`<p class="sub">${txt(tr)}</p>`:`<button class="link" id="hint">힌트 보기</button><p class="sub" id="hintp" hidden>${txt(tr)}</p>`}<div id="o"></div><div class="fb" id="fb"></div>`;
     if($("#hint"))$("#hint").onclick=()=>{$("#hintp").hidden=false;$("#hint").hidden=true};
     shuffle([ans,...wr]).forEach(o=>{
@@ -983,10 +994,10 @@ async function mockRecord(){
 function gDialog(){
   const D=LISTEN[LV];
   if(!D||!D.length){area.innerHTML='<p class="empty">이 수준의 듣기 문제는 아직 준비 중이에요.<br>다른 게임을 먼저 해 보세요.</p>';return}
-  const L=me.native_lang==="es"?1:0,qs=drawN(D,"d"+LV,4);let k=0,score=0;
+  const KO=!isKo(),L=(!KO&&me&&me.native_lang==="es")?1:0,qs=drawN(D,"d"+LV,4);let k=0,score=0;
   (function q(){
     if(k===qs.length)return finish(`${qs.length}문제 중 ${score}문제 정답`,qs.length,gDialog);
-    const it=qs[k],[qk,ans,wr,en,es]=it.q,trq=L?es:en;let plays=0;
+    const it=qs[k],[qk,ans,wr,en,es]=it.q,trq=KO?en:(L?es:en);let plays=0;
     area.innerHTML=`<div class="bar"><i style="width:${k/qs.length*100}%"></i></div><h2 class="q">🎧 ${txt(qk)}</h2><button class="btn" id="dplay">▶ 듣기 (남은 횟수 2)</button>${EASY()?`<p class="sub">${txt(trq)}</p>`:`<button class="link" id="hint">힌트 보기</button><p class="sub" id="hintp" hidden>${txt(trq)}</p>`}<div id="o"></div><div class="fb" id="fb"></div>`;
     $("#dplay").onclick=()=>{if(plays>=2)return;plays++;speakSeq(it.s,TL());$("#dplay").textContent=`▶ 듣기 (남은 횟수 ${2-plays})`;if(plays>=2)$("#dplay").disabled=true};
     if($("#hint"))$("#hint").onclick=()=>{$("#hintp").hidden=false;$("#hint").hidden=true};
@@ -997,7 +1008,7 @@ function gDialog(){
         const all=[...document.querySelectorAll("#o .tile")];all.forEach(x=>x.disabled=true);
         const ok=o===ans;if(ok){score++;addXp(15)}else spend();
         b.classList.add(ok?"ok":"bad");if(!ok)all.find(x=>x.textContent===ans).classList.add("ok");
-        $("#fb").innerHTML=(ok?"정답이에요! ":"아쉬워요. ")+`<div class="pbox" style="font-size:15px">${it.s.map(txt).join("\n")}</div><span class="sub">${txt(it.t[L])}</span>`;
+        $("#fb").innerHTML=(ok?"정답이에요! ":"아쉬워요. ")+`<div class="pbox" style="font-size:15px">${it.s.map(txt).join("\n")}</div><span class="sub">${txt(KO?it.t:it.t[L])}</span>`;
         const nx=el('<button class="btn">'+(k+1===qs.length?"결과 보기":"다음")+'</button>');nx.onclick=()=>{if(HP.hearts<=0)return noHearts();k++;q()};$("#fb").after(nx);
       };
       $("#o").appendChild(b);
@@ -1209,6 +1220,10 @@ function renderLevels(){
   let ts=$("#tlsw");if(!ts){ts=document.createElement("div");ts.id="tlsw";ts.style.cssText="margin:8px 0;display:flex;gap:6px;align-items:center;font-size:13px";$("#lvinfo").after(ts)}
   ts.style.display=ks?"none":"flex";
   ts.innerHTML='<span>배울 언어</span>'+[["es","스페인어"],["en","영어"]].map(x=>`<button class="tlb ${x[0]===TGT?"on":""}" data-tl="${x[0]}" style="min-width:64px">${x[1]}</button>`).join("");
+  let as=$("#adsw");if(!as){as=document.createElement("label");as.id="adsw";as.style.cssText="margin:4px 0 8px;align-items:center;justify-content:flex-start;gap:8px;font-size:13px;cursor:pointer;width:auto";ts.after(as)}
+  as.style.display=ks?"none":"flex";
+  as.innerHTML='<input type="checkbox" id="adchk" style="width:auto;flex:none;margin:0"'+(ADULT()?" checked":"")+'><span style="flex:none;text-align:left">성인 단어 보기 (욕설·비속어 포함 · 만 18세 이상)</span>';
+  $("#adchk").onchange=async e=>{try{localStorage.setItem("adult",e.target.checked?"1":"0")}catch(_){}await loadEsWords(LV);renderLevels()};
   ts.querySelectorAll("button").forEach(b=>b.onclick=async()=>{TGT=b.dataset.tl;try{localStorage.setItem("tl",TGT)}catch(e){}await loadEsWords(LV);renderLevels()});
   document.querySelectorAll(".lvb").forEach(b=>b.onclick=async()=>{
     if(b.disabled)return;LV=b.dataset.l;try{localStorage.setItem(ks?"klv":"lv",LV)}catch(e){}
@@ -1592,7 +1607,7 @@ const TRL=[
 ["· 🎮 게임을 제안했어요","· 🎮 proposed a game","· 🎮 propuso un juego"],["· 새 메시지가 왔어요","· new message","· mensaje nuevo"],
 ["📚 공부","📚 Study","📚 Estudio"],
 ["🎮 게임","🎮 Games","🎮 Juegos"],
-["차근차근 배우고 시험을 준비해요","Learn step by step and prepare for the exam","Aprende paso a paso y prepárate para el examen"],
+["게임으로 차근차근 배워요","Learn step by step through games","Aprende paso a paso con juegos"],
 ["재미있게 겨루며 단어를 익혀요","Learn words by playing and competing","Aprende palabras jugando y compitiendo"],
 ["🗺️ 스토리 모드","🗺️ Story mode","🗺️ Modo historia"],
 ["스토리 모드","Story mode","Modo historia"],
