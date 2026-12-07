@@ -4,3 +4,8 @@
 *.key
 node_modules/
 .vercel
+
+# 채널 작업 중 생기는 큰 파일
+channel/**/*.mp4
+channel/**/*.wav
+channel/**/*.mp3

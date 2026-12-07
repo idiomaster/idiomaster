@@ -1,0 +1,68 @@
+{
+  "level": 1,
+  "topic": "몸과 건강",
+  "vertical": false,
+  "repeat": 2,
+  "words": [
+    {
+      "ko": "머리",
+      "rom": "meori",
+      "en": "head",
+      "es": "la cabeza"
+    },
+    {
+      "ko": "얼굴",
+      "rom": "eolgul",
+      "en": "face",
+      "es": "la cara"
+    },
+    {
+      "ko": "눈",
+      "rom": "nun",
+      "en": "eye",
+      "es": "el ojo"
+    },
+    {
+      "ko": "코",
+      "rom": "ko",
+      "en": "nose",
+      "es": "la nariz"
+    },
+    {
+      "ko": "입",
+      "rom": "ip",
+      "en": "mouth",
+      "es": "la boca"
+    },
+    {
+      "ko": "귀",
+      "rom": "gwi",
+      "en": "ear",
+      "es": "la oreja"
+    },
+    {
+      "ko": "손",
+      "rom": "son",
+      "en": "hand",
+      "es": "la mano"
+    },
+    {
+      "ko": "발",
+      "rom": "bal",
+      "en": "foot",
+      "es": "el pie"
+    },
+    {
+      "ko": "다리",
+      "rom": "dari",
+      "en": "leg",
+      "es": "la pierna"
+    },
+    {
+      "ko": "몸",
+      "rom": "mom",
+      "en": "body",
+      "es": "el cuerpo"
+    }
+  ]
+}
