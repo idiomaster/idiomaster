@@ -383,7 +383,7 @@ async function loadEsWords(lv){
     WORDS[lv]=W;FILL[lv]=BASE[lv].F.slice();ORDER[lv]=BASE[lv].O.slice();SIT[lv]=BASE[lv].S.slice();
   }
   /* 활용 문제 확장 파일: data/{es|en}_ex_A1.json = {"fill":[[문장,정답,[오답],한국어]],"order":[[문장,한국어]],"sit":[[말,정답,[오답],한국어]]} */
-  const rl=await get("data/"+TGT+"_rl_"+lv+".json");READ[lv]=(rl&&rl.reading)||[];LISTEN[lv]=(rl&&rl.listening)||[];
+  const [rl,rl2]=await Promise.all([get("data/"+TGT+"_rl_"+lv+".json"),get("data/"+TGT+"_rl2_"+lv+".json")]);READ[lv]=[...((rl&&rl.reading)||[]),...((rl2&&rl2.reading)||[])];LISTEN[lv]=[...((rl&&rl.listening)||[]),...((rl2&&rl2.listening)||[])];
   const gm=await get("data/"+TGT+"_gram_"+lv+".json");GRAM[lv]=(gm&&Array.isArray(gm.grammar))?gm.grammar:[];
   const ex=await get("data/"+TGT+"_ex_"+lv+".json");
   if(ex){
