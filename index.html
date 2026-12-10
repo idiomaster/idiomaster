@@ -69,6 +69,11 @@ input,select{width:100%;border:1px solid var(--line);background:var(--surface);c
 @keyframes lu{0%{opacity:0;transform:translate(-50%,-30%) scale(.6)}30%{opacity:1;transform:translate(-50%,-50%) scale(1.1)}100%{opacity:0;transform:translate(-50%,-70%) scale(1)}}
 @media (prefers-reduced-motion:reduce){.pt,.fl,.sky.shake,.lvup{animation:none}}
 .pbox{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:12px 0;font-size:18px;line-height:1.8;white-space:pre-line}
+.gcard[data-g=hangul]{background:var(--yellow)}
+.gcard.hgc{display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line);padding:14px 16px}.hgc>div{flex:1}.hgi{font-style:normal;font-size:26px;font-weight:800;min-width:44px;text-align:center}.hgc.hgok{background:var(--sage)}.hgc.hgnext{border:2px solid var(--ink)}.hgck{font-style:normal;font-weight:800;color:#3a9d5d;font-size:20px}.hgst{font-style:normal;font-size:12px;font-weight:700;background:var(--yellow);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.hgt{font-size:22px;margin:14px 0 8px}.hgp{font-size:16px;line-height:1.7;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:10px 0}
+.hgr{display:flex;align-items:center;gap:12px;width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin:8px 0;cursor:pointer}.hgb{font-size:34px;font-weight:800;min-width:56px;text-align:center}.hgb.hgw{font-size:22px;min-width:96px}.hgko{font-size:20px;font-weight:700}.hgm{flex:1;font-size:15px;line-height:1.5}.hgm small{color:var(--sub);font-size:13px}mark{background:var(--yellow);color:inherit;border-radius:4px;padding:0 3px}.hgs{font-size:18px}
+.hgn{display:flex;gap:10px;margin-top:14px}.hgn .btn{flex:1;margin:0}.hgq{font-size:32px;text-align:center;margin:14px 0}
 .exbox{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:8px 0}.exbox b{font-size:17px}
 .stats{display:flex;justify-content:space-between;font-size:15px;margin:2px 0 6px}
 .goal small{color:var(--sub)}.goal{margin-bottom:14px}
@@ -149,6 +154,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
       <p class="note" id="agenote">레벨은 공식 CEFR 등급이 아니라 단어가 쓰이는 빈도 순으로 나눈 단계예요. 나이는 원어민 아이의 말 발달에 빗댄 대략적인 비유예요.</p>
       <div class="htabs"><button class="htab on" data-t="study">📚 공부</button><button class="htab" data-t="game">🎮 게임</button></div>
       <div class="hpane" id="pane-study"><p class="sub">게임으로 차근차근 배워요</p>
+      <button class="gcard" data-g="hangul" data-k="1"><b>🌱 한글 기초 코스</b><span>자음·모음부터 조사까지, 처음이라면 여기서 시작해요</span></button>
       <button class="gcard" data-g="review"><b>오늘의 복습</b><span>복습할 단어가 아직 없어요</span></button>
       <button class="gcard" data-g="grammar"><b>문법 학습</b><span>핵심 문법을 배우고 바로 연습해요</span></button>
       <button class="gcard" data-g="reading"><b>읽기 연습</b><span>짧은 글을 읽고 문제를 풀어요</span></button>
@@ -518,7 +524,7 @@ async function start(user){
 
 /* ---------- 홈 / 게임 ---------- */
 const area=$("#area");
-const TITLES={match:"단어 짝 맞추기",fill:"빈칸 채우기",order:"문장 순서 배열",duel:"대결 퀴즈",listen:"듣기 퀴즈",review:"오늘의 복습",situation:"상황 대화",grammar:"문법 학습",reading:"읽기 연습",dialog:"대화 듣기",mock:"모의고사",rain:"낱말 떨어지기",story:"스토리 모드",survive:"단어 서바이벌",flip:"카드 뒤집기",bingo:"빙고",jamo:"한글 자모 퍼즐",badges:"내 배지"};
+const TITLES={match:"단어 짝 맞추기",fill:"빈칸 채우기",order:"문장 순서 배열",duel:"대결 퀴즈",listen:"듣기 퀴즈",review:"오늘의 복습",situation:"상황 대화",grammar:"문법 학습",reading:"읽기 연습",dialog:"대화 듣기",mock:"모의고사",rain:"낱말 떨어지기",story:"스토리 모드",survive:"단어 서바이벌",flip:"카드 뒤집기",bingo:"빙고",jamo:"한글 자모 퍼즐",hangul:"한글 기초",badges:"내 배지"};
 document.querySelectorAll(".htab").forEach(t=>t.onclick=()=>{try{localStorage.setItem("htab",t.dataset.t)}catch(e){}document.querySelectorAll(".htab").forEach(x=>x.classList.toggle("on",x===t));["study","game"].forEach(k=>{$("#pane-"+k).style.display=k===t.dataset.t?"":"none"})});
 try{const ht=localStorage.getItem("htab");if(ht==="game")document.querySelector('.htab[data-t=game]').click()}catch(e){}
 document.querySelectorAll(".gcard[data-g]").forEach(b=>b.onclick=()=>openGame(b.dataset.g));
@@ -526,14 +532,15 @@ $("#gback").onclick=()=>{leaveDuel();clearInterval(window.MOCKT);clearInterval(w
 $("#go-chat").onclick=async()=>{await loadFriends();friendsScreen()};
 $("#pback").onclick=()=>show("s-home");
 async function openGame(g){
-  leaveDuel();$("#game-title").textContent=TITLES[g]+" · "+lvName();area.innerHTML="";show("s-game");
+  leaveDuel();$("#game-title").textContent=TITLES[g]+(g==="hangul"?"":" · "+lvName());area.innerHTML="";show("s-game");
+  if(g==="hangul"){clearInterval(window.MOCKT);clearInterval(window.SVT);cancelAnimationFrame(window.RAINF);return gHangul()}
   if(isKo()&&!WORDS[LV]&&!(await loadLevelData(LV))){area.innerHTML='<p class="empty">학습 데이터를 불러오지 못했어요.<br>인터넷 연결을 확인하고 다시 시도해 주세요.</p>';return}
   clearInterval(window.MOCKT);clearInterval(window.SVT);cancelAnimationFrame(window.RAINF);
   if(!["duel","mock","rain","story","survive","flip","bingo","jamo","badges"].includes(g)){await loadHearts();if(HP.hearts<=0)return noHearts()}
-  ({match:gMatch,fill:gFill,order:gOrder,duel:gDuel,listen:gListen,review:gReview,situation:gSituation,grammar:gGrammar,reading:gReading,dialog:gDialog,mock:gMock,rain:gRain,story:gStory,survive:gSurvive,flip:gFlip,bingo:gBingo,jamo:gJamo,badges:gBadges})[g]();
+  ({match:gMatch,fill:gFill,order:gOrder,duel:gDuel,listen:gListen,review:gReview,situation:gSituation,grammar:gGrammar,reading:gReading,dialog:gDialog,mock:gMock,rain:gRain,story:gStory,survive:gSurvive,flip:gFlip,bingo:gBingo,jamo:gJamo,hangul:gHangul,badges:gBadges})[g]();
 }
 /* ---------- 배지 · 새 게임 (스토리 / 서바이벌 / 카드 뒤집기 / 빙고 / 한글 자모) ---------- */
-const BADGES=[["first","🌱","첫 걸음","게임을 처음 끝냈어요"],["xp100","⭐","100 XP","XP 100 달성"],["xp500","🌟","500 XP","XP 500 달성"],["xp1000","🏆","1,000 XP","XP 1,000 달성"],["st3","🔥","3일 연속","3일 연속 학습"],["st7","🔥","7일 연속","7일 연속 학습"],["st30","🔥","30일 연속","30일 연속 학습"],["sv20","⏱️","서바이벌 20","서바이벌에서 20개 정답"],["jm10","ㄱ","자모 박사","자모 퍼즐 10개 완성"],["fl","🃏","기억력 왕","카드 뒤집기를 실수 없이 완료"],["bg","🎯","빙고!","빙고 3줄 달성"],["sa1","🗺️","첫 마을","스토리 첫 마을 완주"],["sa3","🏰","모험가","스토리 3개 마을 완주"]];
+const BADGES=[["first","🌱","첫 걸음","게임을 처음 끝냈어요"],["xp100","⭐","100 XP","XP 100 달성"],["xp500","🌟","500 XP","XP 500 달성"],["xp1000","🏆","1,000 XP","XP 1,000 달성"],["st3","🔥","3일 연속","3일 연속 학습"],["st7","🔥","7일 연속","7일 연속 학습"],["st30","🔥","30일 연속","30일 연속 학습"],["sv20","⏱️","서바이벌 20","서바이벌에서 20개 정답"],["jm10","ㄱ","자모 박사","자모 퍼즐 10개 완성"],["hg","ㅎ","한글 마스터","한글 기초 코스를 모두 마쳤어요"],["fl","🃏","기억력 왕","카드 뒤집기를 실수 없이 완료"],["bg","🎯","빙고!","빙고 3줄 달성"],["sa1","🗺️","첫 마을","스토리 첫 마을 완주"],["sa3","🏰","모험가","스토리 3개 마을 완주"]];
 function bdgGet(){try{return JSON.parse(localStorage.getItem(ukey("bdg"))||"{}")}catch(e){return{}}}
 function bToast(m){const d=el('<div class="btoast">'+txt(m)+'</div>');document.body.appendChild(d);setTimeout(()=>d.remove(),2800)}
 function award(id){
@@ -767,6 +774,107 @@ function gJamo(){
       $("#jt").appendChild(b)});
     $("#jdel").onclick=()=>{const l=pick.pop();if(l){l.b.disabled=false;upd()}};
   })();
+}
+
+/* ---------- 한글 기초 코스: 처음 배우는 사람을 위한 단계별 레슨 (글자 → 받침 → 조사) ----------
+   내용은 data/hangul_basic.json. 레슨 화면은 translate="no" 안에서 영어/스페인어를 직접 골라 보여줘요. */
+let HGD=null;
+const HGL=a=>UI==="es"?a[1]:a[0],HGO=x=>Array.isArray(x)?HGL(x):x;
+const HGT={tap:["Tap a card to hear it.","Toca una tarjeta para escucharla."],back:["Back","Atrás"],next:["Next","Siguiente"],quiz:["Start the quiz","Empezar el quiz"],
+  hear:["Listen and choose the syllable you hear.","Escucha y elige la sílaba que oyes."],rom:["How is this read?","¿Cómo se lee esto?"],mean:["What does this word mean?","¿Qué significa esta palabra?"],
+  ok:["Correct!","¡Correcto!"],no:["Not quite.","Casi."],ans:["Answer","Respuesta"],nq:["Next question","Siguiente pregunta"],res:["See result","Ver resultado"],
+  done:["Lesson complete!","¡Lección completada!"],fail:["Almost there!","¡Casi!"],score:["Score","Puntos"],xp:["XP earned","XP ganados"],
+  need:["You need 70% to complete the lesson. Review it and try again!","Necesitas el 70 % para completar la lección. ¡Repásala e inténtalo otra vez!"],
+  nextl:["Next lesson","Siguiente lección"],list:["All lessons","Todas las lecciones"],retry:["Try the quiz again","Repetir el quiz"],rev:["Review the lesson","Repasar la lección"],
+  cnt:["Completed lessons","Lecciones completadas"],here:["Start here","Empieza aquí"],all:["You finished the whole course! Next stop: TOPIK Level 1.","¡Terminaste todo el curso! Próxima parada: TOPIK nivel 1."]};
+const hgDone=()=>{try{return JSON.parse(localStorage.getItem(ukey("hgl"))||"[]")}catch(e){return[]}};
+const hgMark=id=>{const d=hgDone();if(!d.includes(id)){d.push(id);try{localStorage.setItem(ukey("hgl"),JSON.stringify(d))}catch(e){}}};
+const hgFmt=s=>txt(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\n/g,"<br>");
+const hgMk=s=>txt(s).replace(/«(.+?)»/g,"<mark>$1</mark>");
+const hgPlain=s=>s.replace(/[«»]/g,"");
+const hga=s=>txt(s).replace(/"/g,"&quot;");
+async function gHangul(){
+  if(!HGD){try{const r=await fetch("data/hangul_basic.json");HGD=r.ok?await r.json():null}catch(e){}}
+  if(!HGD){area.innerHTML='<p class="empty">학습 데이터를 불러오지 못했어요.<br>인터넷 연결을 확인하고 다시 시도해 주세요.</p>';return}
+  hgList();
+}
+function hgList(){
+  const D=HGD.lessons,done=hgDone().filter(id=>D.some(l=>l.id===id)),nxt=D.findIndex(l=>!done.includes(l.id));
+  area.innerHTML='<div translate="no" id="hgl"><p class="sub">'+HGL(HGT.cnt)+": "+done.length+"/"+D.length+'</p><div class="bar"><i style="width:'+done.length/D.length*100+'%"></i></div><div id="hgs"></div></div>';
+  D.forEach((l,i)=>{
+    const ok=done.includes(l.id);
+    const b=el('<button class="gcard hgc'+(ok?" hgok":"")+(i===nxt?" hgnext":"")+'"><i class="hgi">'+txt(l.icon)+'</i><div><b>'+(i+1)+". "+txt(HGL(l.t))+'</b><span>'+txt(HGL(l.d))+'</span></div>'+(ok?'<em class="hgck">✓</em>':i===nxt?'<em class="hgst">'+HGL(HGT.here)+'</em>':"")+'</button>');
+    b.onclick=()=>hgLesson(i);$("#hgs").appendChild(b);
+  });
+}
+function hgLesson(i){
+  const D=HGD.lessons,ls=D[i],steps=ls.steps;let s=0;
+  (function step(){
+    const st=steps[s];
+    let h='<div translate="no" id="hgl"><div class="bar"><i style="width:'+s/steps.length*100+'%"></i></div><p class="sub">'+(i+1)+"/"+D.length+" · "+txt(HGL(ls.t))+"</p>";
+    if(st.k==="txt")h+='<h2 class="hgt">'+txt(HGL(st.h))+'</h2><div class="hgp">'+hgFmt(HGL(st.b))+"</div>";
+    else if(st.k==="chars")h+='<p class="sub">'+HGL(HGT.tap)+"</p>"+st.items.map(c=>'<button class="hgr" data-say="'+hga(c[4])+'"><span class="hgb">'+txt(c[0])+'</span><span class="hgm"><b>'+txt(c[1])+"</b> · "+txt(c[4])+" ("+txt(c[5])+")<br><small>"+txt(HGL([c[2],c[3]]))+'</small></span><span class="hgs">🔊</span></button>').join("");
+    else if(st.k==="blocks")h+='<p class="sub">'+HGL(HGT.tap)+"</p>"+st.items.map(b=>'<button class="hgr" data-say="'+hga(b[0])+'"><span class="hgb">'+txt(b[0])+'</span><span class="hgm"><b>'+txt(b[1])+"</b><br><small>"+txt(b[2])+'</small></span><span class="hgs">🔊</span></button>').join("");
+    else if(st.k==="words")h+='<p class="sub">'+HGL(HGT.tap)+"</p>"+st.items.map(x=>'<button class="hgr" data-say="'+hga(x[0])+'"><span class="hgb hgw">'+txt(x[0])+'</span><span class="hgm"><b>'+txt(x[1])+"</b><br><small>"+txt(HGL([x[2],x[3]]))+'</small></span><span class="hgs">🔊</span></button>').join("");
+    else if(st.k==="ex")h+='<p class="sub">'+HGL(HGT.tap)+"</p>"+st.items.map(x=>'<button class="hgr" data-say="'+hga(hgPlain(x[0]))+'"><span class="hgm"><span class="hgko">'+hgMk(x[0])+"</span><br><b>"+txt(x[1])+"</b><br><small>"+txt(HGL([x[2],x[3]]))+'</small></span><span class="hgs">🔊</span></button>').join("");
+    h+='<div class="hgn">'+(s>0?'<button class="btn alt" id="hgb">'+HGL(HGT.back)+"</button>":"")+'<button class="btn" id="hgx">'+HGL(s===steps.length-1?HGT.quiz:HGT.next)+"</button></div></div>";
+    area.innerHTML=h;window.scrollTo(0,0);
+    area.querySelectorAll(".hgr").forEach(b=>b.onclick=()=>speak(b.dataset.say,"ko-KR"));
+    if($("#hgb"))$("#hgb").onclick=()=>{try{speechSynthesis.cancel()}catch(e){}s--;step()};
+    $("#hgx").onclick=()=>{try{speechSynthesis.cancel()}catch(e){}if(s===steps.length-1)return hgQuiz(i);s++;step()};
+  })();
+}
+function hgQs(ls){
+  const D=HGD.lessons,uniq=a=>[...new Set(a)];
+  const man=(ls.review?D.filter(l=>ls.review.includes(l.id)).flatMap(l=>(l.qz||[]).map(q=>({...q,p:q.p||l.qp}))):(ls.qz||[]).map(q=>({...q,p:q.p||ls.qp})));
+  const chars=ls.steps.filter(x=>x.k==="chars").flatMap(x=>x.items),words=ls.steps.filter(x=>x.k==="words").flatMap(x=>x.items);
+  const sp=!!window.speechSynthesis,auto=[];
+  if(chars.length>=3){
+    const pool=[...chars.map(c=>[c[4],c[5]]),...(ls.dis||[])];
+    chars.forEach(c=>{
+      if(sp&&!ls.noHear)auto.push({p:HGT.hear,say:c[4],a:c[4],w:uniq(shuffle(pool.filter(x=>x[0]!==c[4]).map(x=>x[0]))).slice(0,3)});
+      auto.push({p:HGT.rom,s:c[4],a:c[5],w:uniq(shuffle(pool.filter(x=>x[1]!==c[5]).map(x=>x[1]))).slice(0,3)});
+    });
+  }
+  if(words.length>=4)words.forEach(x=>{const m=HGL([x[2],x[3]]);auto.push({p:HGT.mean,s:x[0],say:x[0],a:m,w:uniq(shuffle(words.filter(y=>y[0]!==x[0]).map(y=>HGL([y[2],y[3]])).filter(v=>v!==m))).slice(0,3)})});
+  const mp=shuffle(man).slice(0,ls.review?10:8),ap=shuffle(auto).slice(0,Math.max(0,10-mp.length));
+  return shuffle([...mp,...ap]);
+}
+function hgQuiz(i){
+  const ls=HGD.lessons[i],qs=hgQs(ls);let k=0,score=0;
+  (function q(){
+    if(k===qs.length)return hgEnd(i,score,qs.length);
+    const it=qs[k],ans=HGO(it.a),opts=shuffle([ans,...it.w.map(HGO)]),blank=it.s&&/___/.test(it.s);
+    area.innerHTML='<div translate="no" id="hgl"><div class="bar"><i style="width:'+k/qs.length*100+'%"></i></div><p class="sub">'+(k+1)+"/"+qs.length+" · "+txt(HGL(it.p))+"</p>"+(it.s?'<h2 class="q hgq">'+txt(it.s.replace("___","＿＿＿"))+"</h2>":"")+(it.say?'<p style="text-align:center"><button class="btn alt" id="hgsp" style="width:auto;padding:10px 26px">🔊</button></p>':"")+(it.tr?'<p class="sub" style="text-align:center">'+txt(HGL(it.tr))+"</p>":"")+'<div id="hgo"></div><div class="fb" id="fb"></div></div>';
+    if(it.say){$("#hgsp").onclick=()=>speak(it.say,"ko-KR");setTimeout(()=>speak(it.say,"ko-KR"),250)}
+    const bs=[];
+    opts.forEach(o=>{
+      const b=el('<button class="tile wide">'+txt(o)+"</button>");bs.push([o,b]);
+      b.onclick=()=>{
+        bs.forEach(x=>x[1].disabled=true);const ok=o===ans;
+        if(ok){score++;SFX.ok()}else SFX.bad();
+        b.classList.add(ok?"ok":"bad");if(!ok)bs.find(x=>x[0]===ans)[1].classList.add("ok");
+        const full=blank?it.s.replace("___",ans):"";
+        $("#fb").innerHTML="<b>"+HGL(ok?HGT.ok:HGT.no)+"</b>"+(ok?"":" "+HGL(HGT.ans)+": "+txt(ans))+(full?"<br>"+txt(full)+' <button class="link" id="hgsay">🔊</button>':"")+(it.e?'<br><span class="sub">'+txt(HGL(it.e))+"</span>":"");
+        if($("#hgsay"))$("#hgsay").onclick=()=>speak(full,"ko-KR");
+        if(full)speak(full,"ko-KR");
+        const nx=el('<button class="btn">'+HGL(k+1===qs.length?HGT.res:HGT.nq)+"</button>");nx.onclick=()=>{try{speechSynthesis.cancel()}catch(e){}k++;q()};$("#fb").after(nx);
+      };
+      $("#hgo").appendChild(b);
+    });
+  })();
+}
+function hgEnd(i,score,total){
+  const D=HGD.lessons,ls=D[i],pass=total>0&&score/total>=.7,first=!hgDone().includes(ls.id);
+  let xp=0;
+  if(pass){xp=first?score*2+10:Math.min(score,5);hgMark(ls.id);if(xp)addXp(xp);try{SFX.up()}catch(e){}}
+  const all=pass&&D.every(l=>hgDone().includes(l.id));if(all)award("hg");
+  area.innerHTML='<div translate="no" id="hgl" class="result"><h2>'+HGL(pass?HGT.done:HGT.fail)+'</h2><p class="sub">'+HGL(HGT.score)+": "+score+"/"+total+(xp?" · "+HGL(HGT.xp)+": +"+xp:"")+"</p>"+(pass?"":'<p class="sub">'+HGL(HGT.need)+"</p>")+(all?'<p class="sub">'+HGL(HGT.all)+"</p>":"")+
+    (pass&&i+1<D.length?'<button class="btn" id="hgnx">'+HGL(HGT.nextl)+"</button>":"")+(pass?"":'<button class="btn" id="hgrt">'+HGL(HGT.retry)+"</button>")+'<button class="btn alt" id="hgrv">'+HGL(HGT.rev)+'</button><button class="btn alt" id="hgls">'+HGL(HGT.list)+"</button></div>";
+  award("first");
+  if($("#hgnx"))$("#hgnx").onclick=()=>hgLesson(i+1);
+  if($("#hgrt"))$("#hgrt").onclick=()=>hgQuiz(i);
+  $("#hgrv").onclick=()=>hgLesson(i);$("#hgls").onclick=hgList;
 }
 
 function guard(tbl){
@@ -1732,7 +1840,11 @@ const TRL=[
 ["30일 연속 학습","Studied 30 days in a row","Estudiaste 30 días seguidos"],
 ["서바이벌 20","Survival 20","Supervivencia 20"],
 ["서바이벌에서 20개 정답","20 correct in Survival","20 aciertos en Supervivencia"],
-["자모 박사","Jamo master","Maestro de jamo"],
+["자모 박사","Jamo master","Maestro de jamo"],["한글 마스터","Hangul master","Maestro del hangul"],
+["한글 기초 코스를 모두 마쳤어요","Completed the Hangul basics course","Completaste el curso básico de hangul"],
+["한글 기초","Hangul basics","Hangul básico"],
+["🌱 한글 기초 코스","🌱 Hangul basics course","🌱 Curso básico de hangul"],
+["자음·모음부터 조사까지, 처음이라면 여기서 시작해요","From consonants and vowels to particles. Start here if you're a beginner","De consonantes y vocales a partículas. Empieza aquí si eres principiante"],
 ["자모 퍼즐 10개 완성","Solved 10 jamo puzzles","Resolviste 10 puzles de jamo"],
 ["기억력 왕","Memory king","Rey de la memoria"],
 ["카드 뒤집기를 실수 없이 완료","Finished Card flip with no mistakes","Completaste Voltear cartas sin errores"],

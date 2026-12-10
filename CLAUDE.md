@@ -4,6 +4,7 @@
 - 구조: `index.html` 한 파일 앱(바닐라 JS) + `data/*.json`. main에 푸시하면 Vercel이 자동 배포.
 - 화면 문구 번역: `index.html`의 `TRL`(고정 문구)과 `RXT`(숫자가 들어간 문구)에 한국어→영/스 추가. 새 화면을 만들면 번역도 같이 넣을 것.
 - 데이터 형식: 단어 `[한국어, 로마자, 영어, 스페인어]`, 문법/읽기/듣기는 `data/topik{n}_*.json` 참고.
+- 한글 기초 코스(처음 배우는 사람용): `data/hangul_basic.json` (레슨 16개: 모음·자음·받침·조사). 형식은 `scripts/check-data.mjs`가 검사. 레슨 글은 [영어, 스페인어] 쌍이고 화면은 `gHangul`(index.html)이 translate="no" 안에서 직접 골라 보여줌.
 - 파이썬이 없어도 됨: 점검은 `node scripts/check-data.mjs`.
 - 작업 시작 전 `git pull`, 끝나면 main에 바로 푸시.
 
