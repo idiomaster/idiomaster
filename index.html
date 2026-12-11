@@ -113,6 +113,7 @@ input,select{width:100%;border:1px solid var(--line);background:var(--surface);c
 .xppop{position:fixed;left:50%;top:32%;font-weight:800;font-size:22px;color:var(--ink);background:var(--yellow);padding:6px 16px;border-radius:999px;z-index:97;pointer-events:none;animation:xpr 1.1s ease-out forwards;box-shadow:0 4px 14px #0002}
 .tierpop{position:fixed;left:0;top:0;right:0;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#000a;z-index:99;color:#fff;font-weight:800;font-size:26px;animation:tpi .3s ease-out}.tierpop svg{animation:tpm .6s cubic-bezier(.2,1.6,.4,1)}
 @media (prefers-reduced-motion:reduce){.tile.ok,.tile.bad,.screen.on,.xppop,.tierpop svg{animation:none}.gcard,.btn,.tile,.hgr,.bar i{transition:none}}
+textarea{width:100%;font:inherit;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);resize:vertical}
 .or{display:flex;align-items:center;gap:10px;color:var(--sub);font-size:13px;margin:14px 0 4px}.or:before,.or:after{content:"";flex:1;height:1px;background:var(--line)}
 .gg b{display:inline-flex;width:22px;height:22px;border-radius:50%;background:#fff;color:#4285F4;border:1px solid var(--line);align-items:center;justify-content:center;font-size:13px;margin-right:8px}
 .langask{position:fixed;left:0;top:0;right:0;bottom:0;background:var(--bg);z-index:99;display:flex;align-items:center;justify-content:center;padding:24px}.langask>div{width:100%;max-width:380px;text-align:center}.langask h2{font-size:19px;line-height:1.6}
@@ -194,7 +195,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
       </div>
       <button class="btn alt" id="go-chat">친구와 메시지 (번역 대화)</button>
       <details translate="no" style="margin:18px 0 6px;text-align:center;font-size:10px;color:#9aa0a6"><summary style="cursor:pointer;list-style:none">ⓘ Info</summary><p style="margin:6px 0 0;line-height:1.5">English/Spanish word frequency: OpenSubtitles frequency lists by Hermit Dave (github.com/hermitdave/FrequencyWords), CC BY-SA 4.0. Meanings and level grouping by idiomaster.</p></details>
-      <p id="legal" style="margin:6px 0 24px;text-align:center;font-size:11px;color:#9aa0a6"><a href="/privacy.html" target="_blank" rel="noopener" style="color:inherit">개인정보처리방침</a> · <a href="#" id="delacct" style="color:inherit">계정 삭제</a></p>
+      <p id="legal" style="margin:6px 0 24px;text-align:center;font-size:11px;color:#9aa0a6"><a href="/privacy.html" target="_blank" rel="noopener" style="color:inherit">개인정보처리방침</a> · <a href="#" id="fbk" style="color:inherit">의견 보내기</a> · <a href="#" id="delacct" style="color:inherit">계정 삭제</a></p>
     </main>
   </section>
 
@@ -516,6 +517,21 @@ function askLang(){
     const d=el('<div class="langask" translate="no"><div><h2>Choose your native language<br>Elige tu idioma materno<br>모국어를 골라 주세요</h2><button class="btn" data-l="en">English (한국어 배우기)</button><button class="btn" data-l="es">Español (한국어 배우기)</button><button class="btn" data-l="ko">한국어 (영어·스페인어 배우기)</button></div></div>');
     d.querySelectorAll("button").forEach(b=>b.onclick=()=>{d.remove();res(b.dataset.l)});document.body.appendChild(d);
   });
+}
+/* 의견 보내기: 서버 함수 submit_feedback (scripts/feedback.sql). 로그인한 사람만, 하루 10개까지 */
+$("#fbk").onclick=e=>{e.preventDefault();openFb()};
+function openFb(){
+  if(GUEST||!me||!me.id){alert(tr("의견을 보내려면 먼저 로그인해 주세요."));return}
+  const d=el('<div class="langask" id="fbm"><div style="text-align:left"><h2 style="text-align:center">💬 의견 보내기</h2><p class="sub">버그, 번역 오류, 바라는 기능을 알려 주세요. 큰 도움이 돼요!</p><label for="fbk-kind">종류</label><select id="fbk-kind"><option value="bug">버그·오류</option><option value="translation">번역·내용 오류</option><option value="idea">바라는 기능</option><option value="other">기타</option></select><label for="fbk-msg">내용</label><textarea id="fbk-msg" rows="5" maxlength="1000" placeholder="어떤 화면에서 무엇이 문제였는지 적어 주세요"></textarea><div class="err" id="fbk-err" role="alert"></div><button class="btn" id="fbk-send" type="button">보내기</button><button class="btn alt" id="fbk-x" type="button">닫기</button></div></div>');
+  document.body.appendChild(d);$("#fbk-x").onclick=()=>d.remove();$("#fbk-msg").focus();
+  $("#fbk-send").onclick=async()=>{
+    const msg=$("#fbk-msg").value.trim(),err=$("#fbk-err");err.textContent="";
+    if(msg.length<3){err.textContent="내용을 3자 이상 적어 주세요.";return}
+    $("#fbk-send").disabled=true;
+    const r=await db.rpc("submit_feedback",{p_kind:$("#fbk-kind").value,p_message:msg,p_lang:UI,p_platform:(matchMedia("(display-mode: standalone)").matches?"app":"web")});
+    if(r.error){$("#fbk-send").disabled=false;err.textContent=/too many/.test(r.error.message||"")?"오늘은 더 보낼 수 없어요. 내일 다시 보내 주세요.":"지금은 보내지 못했어요. 잠시 뒤에 다시 해 주세요.";return}
+    d.remove();bToast("🙏 의견을 보냈어요. 고마워요!");
+  };
 }
 $("#delacct").onclick=async e=>{
   e.preventDefault();
@@ -1706,7 +1722,12 @@ const TRL=[
 ["체험 모드에는 삭제할 계정이 없어요. 가입한 계정은 로그인한 뒤 삭제할 수 있어요.","There is no account to delete in guest mode. Sign in first to delete a registered account.","En el modo de prueba no hay cuenta que eliminar. Inicia sesión para eliminar una cuenta registrada."],["대화로 이해하고, 배움으로 연결되다","Understand through conversation, connect through learning","Entiende conversando, aprende conectando"],
 ["이름","Name","Nombre"],["내 모국어","My native language","Mi lengua materna"],["이메일","Email","Correo electrónico"],
 ["비밀번호 (6자 이상)","Password (6+ characters)","Contraseña (mín. 6 caracteres)"],
-["로그인","Log in","Iniciar sesión"],["또는","or","o"],["Google로 계속하기","Continue with Google","Continuar con Google"],["소리 켜기/끄기","Sound on/off","Sonido sí/no"],["가입하기","Sign up","Registrarse"],
+["로그인","Log in","Iniciar sesión"],["또는","or","o"],["의견 보내기","Send feedback","Enviar comentarios"],["💬 의견 보내기","💬 Send feedback","💬 Enviar comentarios"],["의견을 보내려면 먼저 로그인해 주세요.","Please log in first to send feedback.","Inicia sesión primero para enviar comentarios."],
+["버그, 번역 오류, 바라는 기능을 알려 주세요. 큰 도움이 돼요!","Tell us about bugs, translation errors or features you'd like. It helps a lot!","Cuéntanos errores, fallos de traducción o funciones que quieres. ¡Nos ayuda mucho!"],
+["종류","Type","Tipo"],["버그·오류","Bug / error","Error / fallo"],["번역·내용 오류","Translation / content error","Error de traducción / contenido"],["바라는 기능","Feature request","Función deseada"],["기타","Other","Otro"],["내용","Message","Mensaje"],
+["어떤 화면에서 무엇이 문제였는지 적어 주세요","Describe which screen and what went wrong","Describe en qué pantalla y qué falló"],["보내기","Send","Enviar"],["닫기","Close","Cerrar"],
+["내용을 3자 이상 적어 주세요.","Please write at least 3 characters.","Escribe al menos 3 caracteres."],["오늘은 더 보낼 수 없어요. 내일 다시 보내 주세요.","You can't send more today. Please try again tomorrow.","Hoy no puedes enviar más. Inténtalo mañana."],
+["지금은 보내지 못했어요. 잠시 뒤에 다시 해 주세요.","Couldn't send it right now. Please try again in a moment.","No se pudo enviar ahora. Inténtalo de nuevo en un momento."],["🙏 의견을 보냈어요. 고마워요!","🙏 Feedback sent. Thank you!","🙏 Comentarios enviados. ¡Gracias!"],["Google로 계속하기","Continue with Google","Continuar con Google"],["소리 켜기/끄기","Sound on/off","Sonido sí/no"],["가입하기","Sign up","Registrarse"],
 ["처음이세요? 가입하기","New here? Sign up","¿Eres nuevo? Regístrate"],
 ["이미 계정이 있어요","I already have an account","Ya tengo una cuenta"],
 ["체험 모드 · 내 모국어","Trial mode · My native language","Modo de prueba · Mi lengua materna"],
